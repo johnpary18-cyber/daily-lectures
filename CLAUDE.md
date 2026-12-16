@@ -16,6 +16,15 @@ He wants the real material, technical and not a beginner tour, but with more int
 
 When explaining a formula, say variables out in words ("the speed squared over the speed of light squared"), never one-letter names. This matters even more in audio.
 
+## Two hosts
+Every episode is a dialogue between two hosts, an American woman (`af_heart`) and a British man (`bm_george`). It is still a lecture, not a chatty podcast: one host teaches, the other is the listener's stand-in.
+- **The lecturer (A)** carries the content, about 70 to 75 percent of the words.
+- **The co-host (B)** is a sharp student who asks what JP would ask: "wait, why does that follow?", "what would that look like with actual numbers?", "so is it like...?". B restates ideas in plain words, raises the obvious objection, and now and then states a tempting misconception so A can correct it. That is the most useful thing B does, because it is how the intuition gets built.
+- Every B turn must do work: a question, a restatement, an objection, or a request for an example. No filler ("Great question!", "Wow, fascinating"), no fake laughter, no banter about themselves. Neither host uses a name.
+- Keep turns short enough to feel like conversation: A speaks a few paragraphs at most before B comes in; B's turns are usually one to three sentences.
+- The roles swap by series so the two series sound different: **morning**, A = `af_heart` and B = `bm_george`; **afternoon**, A = `bm_george` and B = `af_heart`.
+- Format: start a paragraph with `[A]` or `[B]` when the speaker changes. The tag is not spoken, and the speaker stays the same for the following paragraphs until the next tag.
+
 ## Two series
 The scheduled task that runs you says which series you are making. Both share this repo, one episode numbering sequence, and the same steps below.
 - **Morning (STEM: CS, math, quant):** technical STEM weighted toward computer science, applied math, probability and statistics, and the math behind finance. Only pick from the morning section of the backlog in `log.md`.
@@ -28,11 +37,11 @@ Set `"series"` in episodes.json to `"morning"` or `"afternoon"`. The feed labels
 3. Write the script to `scripts/NNN-slug.txt` (three-digit number, next in sequence).
    - About 3,500 words, which is about 20 minutes at 1.2x speed.
    - Depth over breadth. Pick 2 core ideas (3 at most) and build each one slowly, in this order: the problem it solves and an intuitive picture or analogy; a worked example with small, concrete, round numbers; the formal version, with variables said in words; a restatement in one plain sentence; then how it connects to the next idea or to something he already knows. Cut tangents, name-drops, and lists of papers, dates and figures; a single historical anecdote per idea is plenty. If a backlog topic is too big for that, cover one slice of it and leave the rest for a later episode.
-   - Spoken lecture style: a hook, a roadmap, 3-4 parts, a recap, then exactly 5 quiz questions read aloud at the end. Questions should test mechanisms and "why", not recall of numbers, and should only ask about what the episode actually built up carefully.
+   - Written as the two-host dialogue described above. Structure: a hook, a roadmap, 3-4 parts, a recap (B summarizes in plain words and A corrects or sharpens it), then exactly 5 quiz questions read aloud by A at the end. Questions should test mechanisms and "why", not recall of numbers, and should only ask about what the episode actually built up carefully.
    - Write for the ear, and vary the rhythm so the TTS sounds less flat: mix short and long sentences, use real questions and turns ("Here is the catch."), and avoid long runs of same-length declarative sentences.
    - Spell out units and symbols ("microseconds", "ten to the minus nine"), keep numbers sparse and rounded, no lists or markdown, and separate paragraphs with blank lines (each paragraph is rendered separately).
    - Accuracy matters more than color. Only state specific figures or history you are confident in, and look up anything uncertain with web search. If a popular claim is oversimplified, say so and explain the real version.
-4. Render with the series voice at 1.2x speed: morning `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 af_heart 1.2`, afternoon the same with `bm_george`. This takes about 1.7x real time on CPU (~35 min for 20 min of audio), so run it in the foreground with long timeouts, or in the background while polling, but do not end the turn before it finishes.
+4. Render at 1.2x speed, giving voice A then voice B: morning `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 af_heart bm_george 1.2`, afternoon `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 bm_george af_heart 1.2`. This takes about 1.7x real time on CPU (~35 min for 20 min of audio), so run it in the foreground with long timeouts, or in the background while polling, but do not end the turn before it finishes.
 5. Add the entry to `episodes.json` (number, slug, title, series, date = today's date in Mountain time, a 1-2 sentence summary, and the 5 questions), then `python3 -I tools/build_feed.py`.
 6. Add a row to the Episodes table in `log.md` (quiz result: "pending").
 7. Commit, then rebase onto anything the other series pushed since you cloned, then push: `git add -A && git commit -m "Episode NNN: title" && git pull --rebase --depth 50 origin main && git -c push.negotiate=true push origin main`. If the rebase conflicts in `episodes.json`, `feed.xml` or `log.md`, keep both sides' entries, rerun `tools/build_feed.py`, and continue.

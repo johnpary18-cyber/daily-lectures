@@ -4,6 +4,7 @@ The nightly run reads this before choosing a topic and appends to it after every
 
 ## Listener feedback (standing)
 - 2026-12-16: setup. Wants about 20 minutes, lecture-style, on finance, quant, CS, economics and the law of money. Wants more intuition than a textbook: a picture or analogy before each formal idea, plain-language definitions of terms, and a one-sentence restatement after (see CLAUDE.md, "The listener"). We will correct after a few episodes.
+- 2026-12-16: wants a back-and-forth between the American woman and British man voices to make it more engaging. Format is now two hosts: a lecturer and a co-host who asks the questions he would ask (see CLAUDE.md, "Two hosts").
 
 ## Topic backlog: afternoon series (finance, economics, law of money; pick, don't repeat; rotate lanes)
 Markets and investing: LTCM, from Nobel models to a Fed-brokered rescue; the efficient markets debate, Fama vs Shiller, and what the evidence says; Bogle and the index fund revolution, and whether passive is now too big; the 2008 crisis plumbing (CDOs, AIG and collateral calls, repo runs); Thorp, Kelly betting, and the first quant; the factor zoo, p-hacking in finance, and what replicates; the 2010 Flash Crash and how modern market structure works; GameStop 2021, payment for order flow and clearinghouse margin; Archegos and total return swaps; Buffett's actual edge (float, insurance, leverage) vs the folklore.
