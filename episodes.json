@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "number": 1,
+  "slug": "001-electricity-merit-order",
+  "title": "Why Electricity Prices Spike: The Merit Order and Hedging",
+  "series": "afternoon",
+  "date": "2026-12-16",
+  "summary": "Why power cannot be stored, how plants are stacked cheapest-first so the last one needed sets the price for everyone, and why that makes prices spike. Then how generators and retailers hedge with forwards, the spark spread and cap options.",
+  "questions": [
+   "In our toy grid, demand rises from nine hundred megawatts to eleven hundred megawatts. Why does the price rise by more than the rise in demand would suggest, and which plant sets the price at the end?",
+   "A wind farm with near-zero marginal cost is paid thirty dollars per megawatt hour when coal is the marginal plant. Give two reasons the market pays the clearing price instead of each plant's own bid.",
+   "Why does the fact that most customers pay a fixed price and never see the wholesale price make price spikes bigger?",
+   "A gas plant has a heat rate of seven, gas costs four dollars, and power sells for fifty. What is the spark spread, and what would the owner do in the forward markets to lock it in?",
+   "A retailer buys a flat forward for a hundred megawatts, but on the coldest evening its customers want two hundred. Why is that mismatch especially dangerous, and what contract could cover it?"
+  ]
+ }
+]

@@ -3,7 +3,6 @@
 The nightly run reads this before choosing a topic and appends to it after every episode and every quiz reply.
 
 ## Requests (one-off; take before the backlog, delete when made)
-- Afternoon: energy trading, markets lane. JP is most interested in the economics and market side. Suggested slice: how wholesale electricity is priced and traded (why power is unlike other commodities because it can't be stored cheaply, the merit order and marginal-price clearing, why prices spike, and how generators and traders hedge with forwards and spreads). Pick 2 core ideas from that and build them slowly; leave the rest for later episodes in the backlog.
 
 ## Listener feedback (standing)
 - 2026-12-16: especially interested in economics and markets, energy trading in particular.
@@ -25,3 +24,4 @@ Add new topics here as they come up.
 ## Episodes
 | # | Date | Series | Topic | Quiz result | Weak spots to revisit |
 |---|------|--------|-------|-------------|-----------------------|
+| 1 | 2026-12-16 | afternoon | Wholesale electricity: merit order, price spikes, forwards and spark spread (energy trading request; more energy topics remain in backlog) | pending | |

@@ -10,6 +10,29 @@
     <image><url>https://johnpary18-cyber.github.io/daily-lectures/cover.png</url><title>JP's Daily Lecture</title><link>https://johnpary18-cyber.github.io/daily-lectures/</link></image>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>PM 001. Why Electricity Prices Spike: The Merit Order and Hedging</title>
+      <description>Why power cannot be stored, how plants are stacked cheapest-first so the last one needed sets the price for everyone, and why that makes prices spike. Then how generators and retailers hedge with forwards, the spark spread and cap options.
 
+Quiz (reply in that episode's Daily Lecture chat):
+1. In our toy grid, demand rises from nine hundred megawatts to eleven hundred megawatts. Why does the price rise by more than the rise in demand would suggest, and which plant sets the price at the end?
+2. A wind farm with near-zero marginal cost is paid thirty dollars per megawatt hour when coal is the marginal plant. Give two reasons the market pays the clearing price instead of each plant's own bid.
+3. Why does the fact that most customers pay a fixed price and never see the wholesale price make price spikes bigger?
+4. A gas plant has a heat rate of seven, gas costs four dollars, and power sells for fifty. What is the spark spread, and what would the owner do in the forward markets to lock it in?
+5. A retailer buys a flat forward for a hundred megawatts, but on the coldest evening its customers want two hundred. Why is that mismatch especially dangerous, and what contract could cover it?</description>
+      <itunes:summary>Why power cannot be stored, how plants are stacked cheapest-first so the last one needed sets the price for everyone, and why that makes prices spike. Then how generators and retailers hedge with forwards, the spark spread and cap options.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In our toy grid, demand rises from nine hundred megawatts to eleven hundred megawatts. Why does the price rise by more than the rise in demand would suggest, and which plant sets the price at the end?
+2. A wind farm with near-zero marginal cost is paid thirty dollars per megawatt hour when coal is the marginal plant. Give two reasons the market pays the clearing price instead of each plant's own bid.
+3. Why does the fact that most customers pay a fixed price and never see the wholesale price make price spikes bigger?
+4. A gas plant has a heat rate of seven, gas costs four dollars, and power sells for fifty. What is the spark spread, and what would the owner do in the forward markets to lock it in?
+5. A retailer buys a flat forward for a hundred megawatts, but on the coldest evening its customers want two hundred. Why is that mismatch especially dangerous, and what contract could cover it?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/001-electricity-merit-order.mp3" length="6867453" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-001-electricity-merit-order</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:19:04</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+    </item>
   </channel>
 </rss>
