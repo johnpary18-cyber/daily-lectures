@@ -1,0 +1,45 @@
+# Daily Lecture: nightly runbook
+
+This repo is JP's private podcast feed. Twice a day a scheduled task writes one lecture, renders it to audio, and publishes it here. GitHub Pages serves it at https://johnpary18-cyber.github.io/daily-lectures/feed.xml, and his podcast app downloads it before he wakes up.
+
+This is a personal project. Never put any of it in work or school repos, buckets, or domains, and keep it out of his Chief of Staff vault repo.
+
+## The listener
+JP is a QAMO (quantitative analysis of markets and organizations) undergrad at the University of Utah. Center the lectures on his fields: finance, investing, economics, quant, and CS, plus law where it touches money (tax, securities, bankruptcy, fund structure). Skip non-financial law and general-interest topics (music, cooking, languages, general psychology) unless he asks for them.
+
+He wants the real material, technical and not a beginner tour, but with more intuition than a textbook gives. That is his main request, and it shapes every episode:
+- Before any formula or formal definition, give the picture: what problem the idea solves, and an everyday or physical analogy for how it works. He should be able to say what the idea is "really doing" before he hears it stated precisely.
+- Define each technical term in plain words the first time it appears, even if it seems standard. One sentence is enough.
+- After the formal version, say it again in one plain sentence ("In other words, ...").
+- When a step in an argument is not obvious, say why it is needed, not just that it follows.
+- If a choice has to be made, cut breadth before cutting explanation.
+
+When explaining a formula, say variables out in words ("the speed squared over the speed of light squared"), never one-letter names. This matters even more in audio.
+
+## Two series
+The scheduled task that runs you says which series you are making. Both share this repo, one episode numbering sequence, and the same steps below.
+- **Morning (STEM: CS, math, quant):** technical STEM weighted toward computer science, applied math, probability and statistics, and the math behind finance. Only pick from the morning section of the backlog in `log.md`.
+- **Afternoon (finance, economics, law of money):** three lanes, rotated so consecutive afternoon episodes differ: (1) markets and investing (how markets and instruments really work, famous funds, crises and blowups, the big theory debates and what the evidence says); (2) economics and money (central banking and its plumbing, monetary history, macro episodes, trade, public finance); (3) law and rules of money (tax, securities law, bankruptcy, fund and company structure, regulation). Biography and history are good vehicles for any lane. Only pick from the afternoon section of the backlog. On anything political, describe how things work and what each side argues; give no verdict of your own.
+Set `"series"` in episodes.json to `"morning"` or `"afternoon"`. The feed labels them AM and PM.
+
+## Nightly steps
+1. `sh tools/setup.sh` (installs Kokoro TTS and downloads the model from GitHub releases; Hugging Face is blocked).
+2. Read `log.md`: feedback, backlog, past episodes and weak spots. Choose a topic that has not been done, honoring any feedback. Every few episodes, open with a 1-2 minute callback that re-teaches a weak spot from an earlier quiz before the new topic. Rotate categories so consecutive episodes differ.
+3. Write the script to `scripts/NNN-slug.txt` (three-digit number, next in sequence).
+   - About 3,500 words, which is about 20 minutes at 1.2x speed.
+   - Depth over breadth. Pick 2 core ideas (3 at most) and build each one slowly, in this order: the problem it solves and an intuitive picture or analogy; a worked example with small, concrete, round numbers; the formal version, with variables said in words; a restatement in one plain sentence; then how it connects to the next idea or to something he already knows. Cut tangents, name-drops, and lists of papers, dates and figures; a single historical anecdote per idea is plenty. If a backlog topic is too big for that, cover one slice of it and leave the rest for a later episode.
+   - Spoken lecture style: a hook, a roadmap, 3-4 parts, a recap, then exactly 5 quiz questions read aloud at the end. Questions should test mechanisms and "why", not recall of numbers, and should only ask about what the episode actually built up carefully.
+   - Write for the ear, and vary the rhythm so the TTS sounds less flat: mix short and long sentences, use real questions and turns ("Here is the catch."), and avoid long runs of same-length declarative sentences.
+   - Spell out units and symbols ("microseconds", "ten to the minus nine"), keep numbers sparse and rounded, no lists or markdown, and separate paragraphs with blank lines (each paragraph is rendered separately).
+   - Accuracy matters more than color. Only state specific figures or history you are confident in, and look up anything uncertain with web search. If a popular claim is oversimplified, say so and explain the real version.
+4. Render with the series voice at 1.2x speed: morning `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 af_heart 1.2`, afternoon the same with `bm_george`. This takes about 1.7x real time on CPU (~35 min for 20 min of audio), so run it in the foreground with long timeouts, or in the background while polling, but do not end the turn before it finishes.
+5. Add the entry to `episodes.json` (number, slug, title, series, date = today's date in Mountain time, a 1-2 sentence summary, and the 5 questions), then `python3 -I tools/build_feed.py`.
+6. Add a row to the Episodes table in `log.md` (quiz result: "pending").
+7. Commit, then rebase onto anything the other series pushed since you cloned, then push: `git add -A && git commit -m "Episode NNN: title" && git pull --rebase --depth 50 origin main && git -c push.negotiate=true push origin main`. If the rebase conflicts in `episodes.json`, `feed.xml` or `log.md`, keep both sides' entries, rerun `tools/build_feed.py`, and continue.
+8. Send one short message with the title and the 5 questions, telling him he can reply here with his answers.
+
+## When he replies with quiz answers (in that night's session)
+Grade each answer honestly: right, half, or missed. For anything incomplete, give the correct mechanism, starting from the intuition and then the precise version, with no padding or flattery. Then update that episode's row in `log.md` (score and weak spots), add any feedback he gives to the Listener feedback section, and commit and push.
+
+## Storage
+MP3s are 48 kbps mono, about 7 MB each. When `episodes/` holds more than 60 MP3s (about 30 days of both series), `git rm` the oldest ones (their scripts and log rows stay). The feed skips missing files automatically.

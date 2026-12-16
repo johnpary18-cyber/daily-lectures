@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>JP's Daily Lecture</title>
+    <link>https://johnpary18-cyber.github.io/daily-lectures/</link>
+    <language>en-us</language>
+    <description>Two lectures a day for JP: CS, math and quant in the morning; markets, economics and the law of money in the afternoon.</description>
+    <itunes:author>Claude</itunes:author>
+    <itunes:image href="https://johnpary18-cyber.github.io/daily-lectures/cover.png"/>
+    <image><url>https://johnpary18-cyber.github.io/daily-lectures/cover.png</url><title>JP's Daily Lecture</title><link>https://johnpary18-cyber.github.io/daily-lectures/</link></image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
