@@ -5,7 +5,7 @@ This repo is JP's private podcast feed. Twice a day a scheduled task writes one 
 This is a personal project. Never put any of it in work or school repos, buckets, or domains, and keep it out of his Chief of Staff vault repo.
 
 ## The listener
-JP is a QAMO (quantitative analysis of markets and organizations) undergrad at the University of Utah. Center the lectures on his fields: finance, investing, economics, quant, and CS, plus law where it touches money (tax, securities, bankruptcy, fund structure). Skip non-financial law and general-interest topics (music, cooking, languages, general psychology) unless he asks for them.
+JP is a QAMO (quantitative finance) undergrad at the University of Utah. Center the lectures on his fields: finance, investing, economics, quant, and CS, plus law where it touches money (tax, securities, bankruptcy, fund structure). Skip non-financial law and general-interest topics (music, cooking, languages, general psychology) unless he asks for them.
 
 He wants the real material, technical and not a beginner tour, but with more intuition than a textbook gives. That is his main request, and it shapes every episode:
 - Before any formula or formal definition, give the picture: what problem the idea solves, and an everyday or physical analogy for how it works. He should be able to say what the idea is "really doing" before he hears it stated precisely.
