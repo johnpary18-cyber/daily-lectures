@@ -2,12 +2,17 @@
 
 The nightly run reads this before choosing a topic and appends to it after every episode and every quiz reply.
 
+## Requests (one-off; take before the backlog, delete when made)
+- Afternoon: energy trading, markets lane. JP is most interested in the economics and market side. Suggested slice: how wholesale electricity is priced and traded (why power is unlike other commodities because it can't be stored cheaply, the merit order and marginal-price clearing, why prices spike, and how generators and traders hedge with forwards and spreads). Pick 2 core ideas from that and build them slowly; leave the rest for later episodes in the backlog.
+
 ## Listener feedback (standing)
+- 2026-12-16: especially interested in economics and markets, energy trading in particular.
 - 2026-12-16: setup. Wants about 20 minutes, lecture-style, on finance, quant, CS, economics and the law of money. Wants more intuition than a textbook: a picture or analogy before each formal idea, plain-language definitions of terms, and a one-sentence restatement after (see CLAUDE.md, "The listener"). We will correct after a few episodes.
 - 2026-12-16: wants a back-and-forth between the American woman and British man voices to make it more engaging. Format is now two hosts: a lecturer and a co-host who asks the questions he would ask (see CLAUDE.md, "Two hosts").
 
 ## Topic backlog: afternoon series (finance, economics, law of money; pick, don't repeat; rotate lanes)
 Markets and investing: LTCM, from Nobel models to a Fed-brokered rescue; the efficient markets debate, Fama vs Shiller, and what the evidence says; Bogle and the index fund revolution, and whether passive is now too big; the 2008 crisis plumbing (CDOs, AIG and collateral calls, repo runs); Thorp, Kelly betting, and the first quant; the factor zoo, p-hacking in finance, and what replicates; the 2010 Flash Crash and how modern market structure works; GameStop 2021, payment for order flow and clearinghouse margin; Archegos and total return swaps; Buffett's actual edge (float, insurance, leverage) vs the folklore.
+Energy markets (JP asked for more of these, 2026-12-16): oil futures, contango and storage, and how oil went negative in April 2020; natural gas, storage and the spark spread; Enron, what it actually traded and how it gamed California's power market; ERCOT's energy-only market and Texas 2021 scarcity pricing; how OPEC and the oil price actually interact.
 Economics and money: how the Fed actually sets rates, reserves, repo, IORB and the floor system; the Great Inflation and Volcker; why Bretton Woods collapsed; Japan's lost decades and the balance-sheet recession idea; how sovereign debt crises work (Greece, Argentina); the euro's design flaw; who really pays a tariff (incidence); the Great Depression and the gold standard; how money is created (banks vs the textbook multiplier); MMT vs mainstream, both sides' arguments.
 Law and rules of money: how US income tax actually works (brackets, capital gains, carried interest, wash sales, tax-loss harvesting); corporate tax, inversions and the 2017 overhaul; how Chapter 11 works and the absolute priority rule; securities law 1933 and 1934, registration and disclosure; insider trading law (Dirks, Newman, the misappropriation theory); how hedge funds and VC funds are legally structured (LP/GP, 3(c)(1) vs 3(c)(7), Reg D, carry and the waterfall); how an IPO works vs direct listings and SPACs; Sarbanes-Oxley and Dodd-Frank (the Volcker rule).
 Add new topics here as they come up.
