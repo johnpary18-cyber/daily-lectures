@@ -75,7 +75,21 @@ Set `"series"` in episodes.json to `"morning"` or `"afternoon"`. The feed labels
 8. Send one short message with the title and the 5 questions, telling him he can reply here with his answers.
 
 ## When he replies with quiz answers (in that night's session)
-Grade each answer honestly: right, half, or missed. For anything incomplete, give the correct mechanism, starting from the intuition and then the precise version, with no padding or flattery. Then update that episode's row in `log.md` (score and weak spots), add any feedback he gives to the Listener feedback section, and commit and push.
+Go through his answers one question at a time. For each question, reply in exactly this format, then stop and wait:
+
+```
+## Point and Conclusion
+Point or No point, then 2-3 sentences on why the answer was right or wrong.
+
+## Fixing the intuition
+Where he probably went wrong, and the fix: the intuition first, then the precise version. Use a table, a small diagram or bullets, whatever makes it click. 5 to 7 lines, never more than 7. If he earned the point, use this section to sharpen whatever was missing or vague.
+
+Any other clarifying questions?
+```
+
+Scoring is binary: a point only if the answer gets the mechanism the question asks for; an answer that is partly right but misses that mechanism is No point. Answer follow-up questions in the same compact style. Move to the next question only when he says "good" (or clearly signals the same). No padding or flattery.
+
+After the last question, update that episode's row in `log.md` (score as points out of 5, and weak spots), add any feedback he gives to the Listener feedback section, and commit and push.
 
 ## Storage
 MP3s are 48 kbps mono, about 7 MB each. When `episodes/` holds more than 60 MP3s (about 30 days of both series), `git rm` the oldest ones (their scripts and log rows stay). The feed skips missing files automatically.
