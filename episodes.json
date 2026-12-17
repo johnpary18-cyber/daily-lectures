@@ -13,5 +13,20 @@
    "A gas plant has a heat rate of seven, gas costs four dollars, and power sells for fifty. What is the spark spread, and what would the owner do in the forward markets to lock it in?",
    "A retailer buys a flat forward for a hundred megawatts, but on the coldest evening its customers want two hundred. Why is that mismatch especially dangerous, and what contract could cover it?"
   ]
+ },
+ {
+  "number": 2,
+  "slug": "002-random-walks-ito",
+  "title": "Why Randomness Breaks Calculus: Random Walks and Ito's Lemma",
+  "series": "morning",
+  "date": "2026-12-17",
+  "summary": "Why a random path moves like the square root of time and its squared moves add up to time itself. Then Ito's lemma, the extra convexity term, and why a stock's typical growth is its drift minus half its volatility squared.",
+  "questions": [
+   "A random walk takes a thousand coin-flip steps. Why is its typical distance from the start only about thirty steps, rather than a thousand? Explain using variance.",
+   "Why can't you throw away the squared change in a random path the way ordinary calculus does? What's different about the size of a random step?",
+   "You apply the function position squared to a random walk with no preference for direction. Why does the average of that function grow steadily over time, and what property of the function causes it?",
+   "A stock has an average return of ten percent a year and a volatility of thirty percent. Roughly what yearly growth does a typical long-run path experience, and why is it lower than ten percent?",
+   "A fund promises twice the daily return of an index. Why can it lose money over a year even if the index ends the year unchanged, and what does doubling the leverage do to the size of the drag?"
+  ]
  }
 ]

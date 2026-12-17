@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AM 002. Why Randomness Breaks Calculus: Random Walks and Ito's Lemma</title>
+      <description>Why a random path moves like the square root of time and its squared moves add up to time itself. Then Ito's lemma, the extra convexity term, and why a stock's typical growth is its drift minus half its volatility squared.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A random walk takes a thousand coin-flip steps. Why is its typical distance from the start only about thirty steps, rather than a thousand? Explain using variance.
+2. Why can't you throw away the squared change in a random path the way ordinary calculus does? What's different about the size of a random step?
+3. You apply the function position squared to a random walk with no preference for direction. Why does the average of that function grow steadily over time, and what property of the function causes it?
+4. A stock has an average return of ten percent a year and a volatility of thirty percent. Roughly what yearly growth does a typical long-run path experience, and why is it lower than ten percent?
+5. A fund promises twice the daily return of an index. Why can it lose money over a year even if the index ends the year unchanged, and what does doubling the leverage do to the size of the drag?</description>
+      <itunes:summary>Why a random path moves like the square root of time and its squared moves add up to time itself. Then Ito's lemma, the extra convexity term, and why a stock's typical growth is its drift minus half its volatility squared.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A random walk takes a thousand coin-flip steps. Why is its typical distance from the start only about thirty steps, rather than a thousand? Explain using variance.
+2. Why can't you throw away the squared change in a random path the way ordinary calculus does? What's different about the size of a random step?
+3. You apply the function position squared to a random walk with no preference for direction. Why does the average of that function grow steadily over time, and what property of the function causes it?
+4. A stock has an average return of ten percent a year and a volatility of thirty percent. Roughly what yearly growth does a typical long-run path experience, and why is it lower than ten percent?
+5. A fund promises twice the daily return of an index. Why can it lose money over a year even if the index ends the year unchanged, and what does doubling the leverage do to the size of the drag?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/002-random-walks-ito.mp3" length="7325949" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-002-random-walks-ito</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>00:20:20</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+    </item>
+    <item>
       <title>PM 001. Why Electricity Prices Spike (new voices: Michael and Heart)</title>
       <description>Why power cannot be stored, how plants are stacked cheapest-first so the last one needed sets the price for everyone, and why that makes prices spike. Then how generators and retailers hedge with forwards, the spark spread and cap options.
 

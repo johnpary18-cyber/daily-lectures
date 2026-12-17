@@ -1,0 +1,269 @@
+[A] Here's a rule you learned in your first calculus class, and have probably never questioned. If you take a tiny number and square it, it basically vanishes. Take one thousandth. Square it, and you get one millionth. Thousand times smaller. So when you're doing calculus, you throw the squared terms away.
+
+[B] Right. That's the whole trick behind derivatives.
+
+[A] It is. And today's episode is about a world where that rule is false. Where squaring a tiny wiggle does not make it vanish, and where throwing it away gives you the wrong answer for how a stock price grows.
+
+[B] The wrong answer by how much?
+
+[A] By enough that a stock with a positive average return can have a long-run growth rate of nearly zero. Stick around, because that one fact explains a lot of finance.
+
+[beat]
+
+[A] So here's the plan. Two ideas, built slowly. First, how randomness accumulates. It turns out a random path has a strange speed limit, and the way it breaks ordinary calculus comes straight out of that. Second, the fix, a result called Ito's lemma, which is calculus with one extra term bolted on. I'm not going to throw jargon at you. Each piece gets a plain meaning the first time it shows up. And there are five questions at the end.
+
+[B] And the stock price thing, that comes at the end?
+
+[A] It's the payoff of the second idea. Let's start with the first.
+
+[A] Picture a drunk man leaving a bar. Every second he takes one step, and each step is a coin flip. Heads, one step east. Tails, one step west. He has no memory and no destination. Where is he after a hundred seconds?
+
+[B] On average, back at the bar?
+
+[A] Yes, on average he's at the bar. That's the average over many drunks. But any single drunk is almost never exactly at the bar. So the real question is, how far away does he typically end up?
+
+[B] A hundred steps, a hundred meters? If he's unlucky?
+
+[A] Only if every coin lands the same way, which almost never happens. Think about it. For him to end up a hundred steps east, he needs a hundred heads in a row. Typically, the heads and tails mostly cancel each other out.
+
+[B] So less than a hundred.
+
+[A] Much less. Typically about ten steps away. The square root of a hundred.
+
+[B] Wait, why the square root? That feels like it came from nowhere.
+
+[A] It does, so let me build it. Here's the picture. Each step is a little push, and the pushes are independent. Some push east, some push west. When two independent pushes combine, they don't simply add their sizes. Sometimes they help each other and sometimes they fight, so they only partly add up.
+
+[B] Okay.
+
+[A] Now here's the precise version. The right measure of how spread out something is turns out to be its variance, which means the average of the squared distance from the middle. And variance has a lovely property. When you add up independent random things, their variances add. Just add. No cancellation to track.
+
+[B] So one step has what variance?
+
+[A] One step is plus one or minus one. Square it, either way you get one. So the variance of one step is one. A hundred independent steps, a hundred ones added together, variance of a hundred.
+
+[B] And the typical distance is the square root of the variance.
+
+[A] Exactly. Square root of a hundred is ten. That's the typical distance, and it's called the standard deviation. Variance grows in a straight line with the number of steps. Distance grows like the square root.
+
+[beat]
+
+[B] Give me another number so I can feel it.
+
+[A] Ten thousand steps. Variance ten thousand, so typical distance a hundred. You took a hundred times more steps and only got ten times farther. Randomness is slow. It has a speed limit that gets worse with time.
+
+[B] That's why a random walk wanders around the same neighborhood for ages.
+
+[A] Right. In other words, the spread of a random walk grows with the square root of time, not with time.
+
+[A] Now let's turn this into something for markets. Real prices don't move in steps once a second. They jiggle constantly. So imagine making the steps smaller and faster. Let's say we chop one second into a thousand pieces, and take a tiny step each piece. How big should each tiny step be?
+
+[B] Smaller. Obviously.
+
+[A] How much smaller, though? This is the question that matters. Suppose we want the walk after one full second to still wiggle by about one unit, same as before. So the total variance after one second has to stay equal to one. We've got a thousand steps. If each step has the same variance, what must it be?
+
+[B] One over a thousand.
+
+[A] Good. And the size of the step is the square root of that. So each step is about one over the square root of a thousand, roughly three hundredths. Not a thousandth. Three hundredths.
+
+[B] So the steps shrink, but not as fast as the time slices shrink.
+
+[A] That's the whole thing. Time slice, one thousandth. Step, about thirty times bigger than that. In symbols, if the length of a time slice is called delta time, each step is plus or minus the square root of delta time.
+
+[B] Okay, and that's what breaks the calculus rule?
+
+[A] It's about to. Because now watch what happens when you square a step.
+
+[beat]
+
+[A] Take one tiny step, size square root of delta time. Square it. You get delta time. Not delta time squared. Just delta time. The square of a step is the same size as the time slice itself.
+
+[B] Which means it doesn't vanish.
+
+[A] Right. In ordinary calculus, if you move a distance proportional to the time slice, say you drive at a steady speed, your step is speed times delta time. Square that and you get delta time squared, a much smaller number. That one disappears. But a random step is the square root of delta time, and its square is just delta time. Same size as the thing you're already keeping track of.
+
+[B] So you can't throw it away.
+
+[A] You can't. Let me make it concrete with the drunk man. Add up the squares of all his steps. Each square is exactly one. After a hundred steps, the sum of the squares is a hundred. After a thousand steps, a thousand. Notice something. That total is not random at all. It doesn't depend on which way the coins landed. It's just the number of steps.
+
+[B] Because every step is plus or minus one, and squaring kills the sign.
+
+[A] Exactly. Squaring erases the direction and keeps only the size. And if every step has the same size, the sum of squares is completely predictable. This quantity has a name, quadratic variation, which means the running total of squared moves along a path. And for a random walk, it just equals elapsed time.
+
+[B] So the path is wildly unpredictable, but the sum of its squared moves is dead predictable.
+
+[A] That's the idea. And it's the strangest, most useful fact in the subject. In other words, over any stretch of time, the squared wiggles of a random path add up to exactly the length of that stretch.
+
+[beat]
+
+[B] Is this real for stock prices, or just a toy?
+
+[A] It's close to real, and it's actually how people estimate volatility. You take the daily changes in a stock, square them, add them up, and you get an estimate of how much variance the stock has. That's called realized variance, and it works precisely because the sum of squares is stable even though the individual moves aren't.
+
+[B] Okay, I see why they'd use it.
+
+[A] One small historical note. The continuous limit of this walk, where the steps shrink forever, is called Brownian motion. It's named for a botanist, Robert Brown, who in eighteen twenty-seven watched pollen grains jiggle in water under a microscope. The physics took decades to explain. Finance borrowed the math later.
+
+[B] And the symbol for it?
+
+[A] We'll write the random wiggle over one time slice as d W, the change in a Brownian motion. And the rule we just found is this. d W squared equals d t. In words, the squared wiggle equals the time slice.
+
+[B] Not approximately? Equals?
+
+[A] In the sense that matters, equals. When you add up thousands of these, the randomness in the squares averages out and what's left is the time. Keep that rule in your pocket. The next part uses it.
+
+[A] Let's pause and name what we've got, because the recap comes later and this is the first of two pillars. Pillar one. A random path moves like the square root of time. And its squared moves add up to time itself. Those are the same fact seen from two sides.
+
+[B] The first says the spread grows slowly. The second says the squares don't vanish.
+
+[A] Yes. Now let's see what that does to calculus.
+
+[A] Start with a plain question. Suppose you know where the drunk man is, call it his position. And suppose you care about something built from it, say his position squared. Maybe it's a bet that pays more the farther he drifts from the bar, in either direction. How does that bet change when he takes a step?
+
+[B] That's a function of his position.
+
+[A] Right. In ordinary calculus you'd use the chain rule. For position squared, the change is two times position times the change in position. A tiny nudge in position gets magnified by the slope.
+
+[B] The slope of position squared being two times position.
+
+[A] Yes. Now picture it as a curve. You're standing on a bowl-shaped curve, and you nudge your position a tiny bit. The height changes by the slope times the nudge. Plus a correction for the curve bending, which is the nudge squared times a measure of how much the curve bends. In ordinary calculus that correction is so small you ignore it.
+
+[B] Because the nudge squared vanishes.
+
+[A] That's the rule from the start of the episode. Now plug in our random nudge. What's the nudge squared?
+
+[B] It's the time slice. Doesn't vanish.
+
+[A] It does not. So the correction stays. Let me do the numbers with the bet. Position squared. Start at the bar, position zero. Take one random step to plus one or minus one. Position squared is one either way. It went from zero to one. Every time.
+
+[B] Wow, so it always goes up.
+
+[A] It always goes up. Take another step. From plus one you go to two or back to zero. Squares are four or zero. From minus one, to minus two or zero, same squares. So after two steps the squared position is four half the time and zero half the time. Average two.
+
+[B] After one step the average is one, after two the average is two.
+
+[A] After a hundred steps, average a hundred. The bet grows by one every step, on average, even though the drunk man has no preference for any direction. Where does that steady growth come from?
+
+[B] From the squaring. It bends away from the bar, so the upside counts more than the downside.
+
+[beat]
+
+[A] That's it, you've said the whole idea. The curve bends upward. So when the position wiggles, the up wiggles get rewarded more than the down wiggles get punished. A symmetric random wiggle produces a steady gain. It's called convexity, a curve that bends upward, and the gain it produces is exactly that second correction term.
+
+[B] And ordinary calculus would have missed it.
+
+[A] Ordinary calculus would say the bet has no tendency to grow, because the position has no tendency to move. It would be wrong by exactly one per step. So here's the formal version, and I'll say each variable in words.
+
+[A] The change in a function of the position equals, first, the slope of the function times the change in position. Second, one half times the bending of the function, which is its second derivative, times the change in position squared. And here is the new rule. The change in position squared is just the time slice. So the second piece becomes one half times the bending, times the time slice.
+
+[B] So there's a steady drift hiding in there, one half times the bending.
+
+[A] Yes. For position squared, the bending is two. Half of two is one. One per time slice. That's the one we computed by hand. In symbols you'd write d of position squared equals two times position times d W, plus d t. The first piece is the random part. The second is the hidden drift. In other words, when you apply a curved function to a random path, you get a free drift proportional to how much the curve bends.
+
+[B] Is that the lemma?
+
+[A] That's Ito's lemma. It's named for Kiyosi Ito, a Japanese mathematician who built this calculus in the nineteen forties. The statement is the chain rule from calculus, plus the one half bending term, because squared wiggles don't vanish.
+
+[beat]
+
+[B] So where does it matter for money?
+
+[A] Here it is. Let's go back to the stock price. Take a stock at one hundred dollars. A simple story about how it moves is that each day it changes by some percent. On average it grows, and around that average it wiggles randomly. The average growth rate, we call the drift. The size of the wiggle, we call the volatility, which means the typical size of the random percent moves, scaled to a year. Say the drift is eight percent a year and the volatility is twenty percent a year.
+
+[B] So in a year the stock grows eight percent on average, give or take twenty.
+
+[A] Right, roughly. Now here's the question that hides the trap. If the average yearly return is eight percent, what's the typical growth rate of one actual stock path, over a long time? Like, if I hold it for fifty years, what yearly growth rate would I actually experience?
+
+[B] Eight percent?
+
+[A] That's what everybody says. And it's wrong. Let me show you with a tiny example, no calculus. A stock starts at one hundred. In year one it goes up fifty percent. In year two it goes down fifty percent.
+
+[B] Up to one fifty. Then down to seventy five.
+
+[A] Right. The average of plus fifty and minus fifty is zero. So the average return is zero. But you lost a quarter of your money.
+
+[B] Because the loss is bigger in dollars. Fifty percent of a bigger number.
+
+[A] Yes, and also the second move applies to a bigger base. Sequences of percent moves multiply. They don't add. And multiplying a wiggly sequence always grows slower than averaging it suggests. The measure that matches what you actually experience is the geometric average, the constant yearly rate that would produce the same ending wealth. Here that's about minus thirteen percent a year, even though the plain average is zero.
+
+[B] So wiggles cost you growth.
+
+[A] They do. Let's get the exact size. And that's where Ito's lemma earns its keep.
+
+[A] The setup. Let the stock price move by drift times price times the time slice, plus volatility times price times the random wiggle. In words, the percent change over a time slice equals the drift times the time slice, plus the volatility times the wiggle. That's it. Drift and noise, in percent terms.
+
+[B] And we want the growth rate of a single path.
+
+[A] To get it, we look at the log of the price. The natural logarithm. Because the log turns multiplication into addition. If wealth multiplies by one point one, then by point nine, then by one point two, the log of the wealth just adds up the three logs. Logs are the tool for percent moves.
+
+[B] Okay, so why does Ito come in?
+
+[A] Because the log is a curved function of the price. It bends. Specifically, the log bends downward, it's concave, like a hill. So take the stock's random wiggle and push it through a hill-shaped curve. What does the lemma say happens to the drift?
+
+[B] It should go down. Opposite of the bowl.
+
+[A] Yes, and now I want you to do the step. The bending of the log is minus one over the price squared. The extra term is one half times the bending, times the squared wiggle. Squared wiggle of the price is volatility squared times price squared times the time slice. Multiply it through. What's left?
+
+[B] The prices cancel. Half times minus volatility squared times the time slice.
+
+[A] That's it. The change in the log of the price equals the drift minus one half times the volatility squared, all times the time slice, plus volatility times the random wiggle. So the growth rate of an actual path is not the drift. It's the drift minus half the volatility squared.
+
+[beat]
+
+[B] Put numbers on it.
+
+[A] Drift eight percent, volatility twenty percent. Volatility squared is point zero four, as a fraction. Half of that is point zero two, two percent. So the long-run growth of a single path is eight minus two, six percent a year. The average return is eight. The growth you actually live is six.
+
+[B] Two percent lost to wiggling. Just from the noise.
+
+[A] Yes. Often called volatility drag. And notice it grows with the square of the volatility. Double the volatility, to forty percent, and the drag is half of point one six, which is eight percent. At forty percent volatility, an eight percent drift gives you zero long-run growth.
+
+[B] That's the nearly zero from the start.
+
+[A] That's it. A stock that is expected to go up eight percent a year, and that wiggles forty percent, does not grow for any one investor over the long run. The average comes from rare, huge winners that you probably won't hold.
+
+[B] Wait, the average is still eight percent though?
+
+[A] Yes, and this is subtle, so let me say it carefully. The average over all possible futures is still eight percent growth. But the typical path grows slower, because the average is pulled up by a small chance of enormous outcomes. The mean and the typical outcome come apart. That's the lesson of a skewed distribution, which means one with a long tail on one side.
+
+[B] So average and typical are different things.
+
+[A] In other words, the stock's expected value grows at the drift, but a typical single path grows at the drift minus half the volatility squared.
+
+[A] Let me connect this to something you've seen. Why does a leveraged fund, say one that promises triple the daily return of an index, so often disappoint over long periods?
+
+[B] Because leverage multiplies the volatility.
+
+[A] Right. Triple the volatility means nine times the volatility squared. So the drag is nine times as big. A triple fund can lose money over a year even when the index it follows ends the year flat. It isn't a trick or a fee. It's the half volatility squared term, nine times over.
+
+[B] That's the same math as the up fifty, down fifty example.
+
+[A] Exactly the same. Just with a continuous wiggle.
+
+[beat]
+
+[A] Time for the recap. Two ideas. B, go ahead, say it back in your own words.
+
+[B] Okay. First idea. A random path doesn't go far. It moves like the square root of time. And the squares of its little moves don't shrink away, they add up to time itself. So the usual calculus rule, drop the squared terms, fails.
+
+[A] Good. One sharpening. They add up to time itself in the sense of the sum of squares being predictable. The path itself is still random. Go on.
+
+[B] Second idea. Ito's lemma. When you run a curved function through a random path, you get an extra drift, one half times the bending times the volatility squared. For the log of a stock price that bending is negative, so the typical growth is the drift minus half the volatility squared.
+
+[A] Right. And one more link. The extra drift is just the convexity effect, upward bending gets a bonus from wiggling, downward bending pays a cost.
+
+[B] So the stock example and the squared position example are the same thing.
+
+[A] They are. One bends up and one bends down. Same lemma.
+
+[A] Five questions. Take your time, and answer in your own words. I care about the why.
+
+[A] Question one. A random walk takes a thousand coin-flip steps. Why is its typical distance from the start only about thirty steps, rather than a thousand? Explain using variance.
+
+[A] Question two. Why can't you throw away the squared change in a random path the way ordinary calculus does? What's different about the size of a random step?
+
+[A] Question three. You apply the function position squared to a random walk with no preference for direction. Why does the average of that function grow steadily over time, and what property of the function causes it?
+
+[A] Question four. A stock has an average return of ten percent a year and a volatility of thirty percent. Roughly what yearly growth does a typical long-run path experience, and why is it lower than ten percent?
+
+[A] Question five. A fund promises twice the daily return of an index. Why can it lose money over a year even if the index ends the year unchanged, and what does doubling the leverage do to the size of the drag?
