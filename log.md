@@ -25,4 +25,4 @@ Add new topics here as they come up.
 ## Episodes
 | # | Date | Series | Topic | Quiz result | Weak spots to revisit |
 |---|------|--------|-------|-------------|-----------------------|
-| 1 | 2026-12-16 | afternoon | Wholesale electricity: merit order, price spikes, forwards and spark spread (energy trading request; re-rendered same day with Michael and Heart under the new pacing rules) | pending | |
+| 1 | 2026-12-16 | afternoon | Wholesale electricity: merit order, price spikes, forwards and spark spread (energy trading request; re-rendered same day with Michael and Heart under the new pacing rules) | 2/5 (Q1 right, Q2 half, Q3 missed, Q4 half, Q5 missed) | Why inelastic demand (fixed retail prices) makes spikes bigger: nobody cuts back, so price climbs the steep end of the supply curve. Second reason for uniform pricing: the gap over marginal cost (inframarginal rent) pays back construction. Hedging mechanics: lock a spark spread by selling power forward and buying gas forward (also slipped on 50 minus 28). Volume risk: demand and price peak together, so the uncovered extra is bought at the spike; covered by a cap (call option). |
