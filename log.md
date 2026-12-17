@@ -25,4 +25,4 @@ Add new topics here as they come up.
 ## Episodes
 | # | Date | Series | Topic | Quiz result | Weak spots to revisit |
 |---|------|--------|-------|-------------|-----------------------|
-| 1 | 2026-12-16 | afternoon | Wholesale electricity: merit order, price spikes, forwards and spark spread (energy trading request; more energy topics remain in backlog) | pending | |
+| 1 | 2026-12-16 | afternoon | Wholesale electricity: merit order, price spikes, forwards and spark spread (energy trading request; re-rendered same day with Michael and Heart under the new pacing rules) | pending | |

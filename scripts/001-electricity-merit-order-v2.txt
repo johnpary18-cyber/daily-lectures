@@ -1,0 +1,207 @@
+[A] Here's a strange fact about electricity. On a normal afternoon in Texas, power sells for maybe forty dollars a megawatt hour. On a bad afternoon, the same power, from the same plants, in the same hour, can sell for several thousand. Nothing about the plants changed. So what did?
+
+[B] My first guess is greed.
+
+[A] Everyone's first guess is greed. It's actually arithmetic. And once you see the arithmetic, the spike stops looking like a scandal and starts looking almost inevitable.
+
+So here's the plan. Two ideas today, and I'm going to take them slowly. First, how the price of electricity actually gets set, and why it spikes. Second, what the people exposed to that spike do about it, which is hedge, with forward contracts and something called the spark spread. I'm not going to throw a pile of market jargon at you. Every term gets a plain meaning the moment it shows up. And there are five questions at the end. Let's start with the problem.
+
+[A] Picture a restaurant with no refrigerator, no pantry and no warming tray. Every plate has to be cooked at the exact moment someone eats it. Ten people order, the kitchen cooks ten plates, right now. Ten thousand order, it cooks ten thousand, right now. And if the kitchen falls behind, the whole restaurant goes dark. Not just the unlucky tables. Everyone.
+
+[B] That sounds like a terrible restaurant.
+
+[A] It's the electric grid. Electricity is a service delivered in real time, and today you still can't store it cheaply at scale. Batteries are growing fast, but they hold hours of power, not weeks. So every second, the grid has to make exactly what everyone is using. If it falls short, the frequency of the whole system drifts, equipment trips offline, and you get blackouts.
+
+[B] But can't the grid operator just turn up more plants when demand goes up? Why is that a pricing problem and not an engineering problem?
+
+[A] Because the plants are not equal. Turning up a wind farm costs almost nothing. Turning up an old, inefficient gas turbine costs a lot, because it burns much more fuel for each unit of power. So every extra bit of demand gets served by a more expensive machine than the last one. And that raises the real question. What do you pay everybody?
+
+[B] I'd guess each plant just gets paid what it asked for.
+
+[A] Most people guess that. Most wholesale power markets don't work that way.
+
+[beat]
+
+[A] Picture a line of farmers at a market. Each one holds up a card with the lowest price they'd accept for a crate of apples. You need a certain number of crates, so you start with the cheapest card and walk down the line, buying from each farmer until you have enough. The last farmer you need, the most expensive one you actually bought from, sets the price. And then you pay every farmer that same price. The one on the last card.
+
+[B] Wait. So the cheap farmers get paid more than they asked for?
+
+[A] Yes.
+
+[B] That seems like a bug.
+
+[A] It's the whole design, and I'll show you why. Numbers first.
+
+[A] Here's a toy grid with five plants. For each one I'll give you its marginal cost. Marginal cost means the extra cost of making one more unit of electricity from a plant that's already running. Mostly, that's fuel. And the unit is the megawatt hour.
+
+[B] Quick check on the unit. A megawatt hour is one megawatt of power, running for one hour?
+
+[A] Exactly. The megawatt is the rate, the megawatt hour is the amount. Like speed and distance.
+
+[A] Plant one, wind. Two hundred megawatts, marginal cost about zero, because the wind is free. Plant two, nuclear. Three hundred megawatts, about ten dollars. Plant three, coal. Two hundred megawatts, thirty dollars. Plant four, an efficient gas plant. Three hundred megawatts, forty dollars. And plant five, a peaker.
+
+[B] A peaker?
+
+[A] An older, less efficient gas turbine that's kept around for the hardest hours of the year. Two hundred megawatts, one hundred twenty dollars. Add it up and the grid can make twelve hundred megawatts. Line the plants up from cheapest to most expensive and you get what's called the merit order. Wind, nuclear, coal, efficient gas, peaker. That ordering is the backbone of everything today.
+
+Now let demand show up. A quiet spring night, and the grid needs six hundred megawatts. Walk down the line. Wind covers the first two hundred. Nuclear covers the next three hundred, so we're at five hundred. We still need one more hundred, and coal is next. Coal is the last plant we needed, so coal is the marginal plant, and the price is thirty dollars.
+
+[B] And everyone gets thirty.
+
+[A] Everyone who runs gets thirty. The wind farm gets thirty for energy that cost it nothing. Nuclear gets thirty for energy that cost it ten.
+
+[A] Now you walk the line. A cold weekday evening, demand rises to nine hundred.
+
+[B] Wind, nuclear and coal get me to seven hundred. I still need two hundred, so the efficient gas plant comes on. Gas is the last one I needed, so the price is forty.
+
+[A] Exactly. Demand went up by half, and the price went up by about a third. Not bad.
+
+Now keep turning. A bitter evening, demand eleven hundred. The first four plants are all at full output, and that's only a thousand. We need one hundred more. The peaker switches on, and the price is one hundred twenty.
+
+[B] Hold on. Demand went from a thousand to eleven hundred, about ten percent more, and the price tripled?
+
+[A] Tripled compared with the gas hour. That's the shape I want you to remember. The price curve is flat for a long stretch, and then it climbs like a hockey stick. Each step up in demand pulls in a more expensive plant, and the steps get steeper as you run out of cheap options.
+
+[beat]
+
+[B] So what happens past twelve hundred? There's no sixth plant.
+
+[A] That's where electricity gets truly strange. Say demand is twelve hundred and fifty, and the grid can only make twelve hundred. There's nothing left to turn on. So something has to give. Either the operator cuts power to someone, which is a rolling blackout, or the price rises until enough customers choose to use less. That second one is called demand response.
+
+But here's the catch. Most customers never see the wholesale price. You pay a fixed rate on your monthly bill. When the price spikes at six in the evening, nothing in your house tells you, so you don't turn anything down. Economists say demand is inelastic, which just means it barely moves when the price moves. Draw it on a graph and the demand curve is almost a vertical line.
+
+[B] So supply is a hockey stick, demand is a wall, and when the wall slides onto the blade of the stick, the price can go basically anywhere.
+
+[A] That's a better picture than the one in most textbooks. A vertical demand line sliding along a steep supply curve means tiny shifts in demand cause enormous swings in price. A heat wave, or three plants tripping offline at once, can take the price from one hundred twenty into the thousands.
+
+[A] Now let me say it precisely. In each interval, say every five minutes, the market clearing price equals the marginal cost of the most expensive plant needed to meet demand. Every plant that runs is paid that one price. That's called uniform price clearing, or marginal pricing. Which plants run is decided by the merit order, cheapest first, until the amount supplied equals the amount demanded.
+
+[B] So in other words, the price of electricity is whatever it costs to make the very last unit you needed.
+
+[A] Exactly that.
+
+[beat]
+
+[B] Okay, but I want to push back, because the farmer thing still bugs me. If I own the wind farm, my cost is zero and I'm getting paid thirty, or a hundred twenty, or thousands. That sounds like consumers paying cheap plants a lot of money for nothing.
+
+[A] That's the most common objection to this whole system, and it deserves a real answer. There are two reasons it's built this way. The first is honesty. Suppose instead each plant got paid whatever it bid. Then nobody would bid their real cost. The wind farm wouldn't bid zero, it would try to guess what the last plant will charge and bid just under that, thirty dollars minus a penny. Running a plant would turn into a guessing game about everyone else.
+
+[B] Huh. So pay-as-bid doesn't actually save money. It just makes everyone lie.
+
+[A] Right. Under a single clearing price, your best move is simple. Bid your true cost. If the price ends up above your cost, you run and you profit. If it ends up below, you stay off and lose nothing. Lying can't help you. So the bids reveal what every plant really costs, and that's what makes the merit order mean something.
+
+The second reason is building costs. That wind farm has a marginal cost of zero, but it cost hundreds of millions of dollars to build. A nuclear plant can cost billions. If plants were only ever paid their running cost, they'd never earn back the money it took to build them, and nobody would build another one. The gap between the clearing price and a plant's own marginal cost is called its inframarginal rent, which is a mouthful for "the margin that pays off the construction." And the peaker is the extreme case. It might run a few dozen hours a year. It has to earn its whole year's keep in those few hours.
+
+[B] So the spike is the peaker's paycheck.
+
+[A] The spike is the peaker's whole paycheck. It's not a glitch. It's the reward for being there when you're needed, and the signal that it's worth building more.
+
+[beat]
+
+[B] Does any market actually run purely on that signal?
+
+[A] Texas does. It's what's called an energy-only market. Plants aren't paid separately just for being available. They earn their living from the energy price alone, scarcity hours included. And to keep that from going to infinity, there's a cap. In February of twenty twenty-one, the cap was nine thousand dollars per megawatt hour.
+
+[B] Against a normal price of what, thirty or forty?
+
+[A] Twenty to fifty on a normal day. So the system is designed to shout when power is scarce. Other regions take a different route and pay plants separately for capacity, meaning just for being ready. Whether capped energy prices alone bring in enough money to pay for the plants you need is called the missing money problem, and honestly, that debate is still open. Different regions answer it differently.
+
+[B] Let me try the first idea back in plain words. Power can't be stored, so the grid makes exactly what's used, every second. Plants line up from cheapest to most expensive, and you switch them on in order until demand is met. Whoever's last in line sets the price for everyone. And because almost nobody reacts to the price, the last few plants can be very expensive, so the price bends upward sharply and small changes in demand cause huge swings.
+
+[A] That's the whole idea. One thing to sharpen. The price is set by the most expensive plant that's running, not the most expensive plant that exists. The peaker exists every hour of the year, but it only sets the price in the hours we need it. That's why the price is usually boring and occasionally enormous.
+
+[A] Okay. Idea two. Who gets hurt by that hockey stick, and what do they do about it?
+
+[B] I'm guessing whoever promised a fixed price.
+
+[A] That's the one. Take a retail electricity company. It sells power to homes at a fixed price, say sixty dollars a megawatt hour, but it buys that power on the wholesale market at the spot price, which just means the price right now. If the spot price jumps to a few thousand for a few hours, the retailer can lose more in an afternoon than it earns in months. Retailers have gone bankrupt exactly this way.
+
+[B] And the power plant has the opposite problem. If it's windy all week and prices sit near zero, the gas plant earns nothing.
+
+[A] Right. Both sides want the same thing, certainty. And the tool for that is the forward contract. Picture a farmer in spring agreeing to sell the autumn harvest to a baker at a price they fix today. The farmer gives up the chance of a great price. The baker gives up the chance of a cheap one. Both of them stop worrying.
+
+[beat]
+
+[A] In power, it looks like this. The retailer and the gas plant agree today on a contract for next January. A hundred megawatts, every hour, at fifty dollars a megawatt hour. Whatever the spot price turns out to be, the plant receives fifty and the retailer pays fifty for that hundred megawatts. If January's spot price ends up at two hundred, the retailer looks brilliant.
+
+[B] And if it ends up at twenty, the plant looks brilliant.
+
+[A] And neither of them cares, because the goal was never to guess right. The goal was to know the price.
+
+[B] So a forward doesn't predict anything. It just moves the risk.
+
+[A] Exactly. Often to a third party, too. Traders, banks and funds take the other side when a plant and a retailer don't match up perfectly, and on average they get paid for carrying that risk.
+
+[beat]
+
+[B] Okay, but the gas plant has a second problem. It sells power, but it buys gas. If it locks in the power price and then gas gets expensive, it still loses money.
+
+[A] That's exactly the right next question, and it gets us to the spark spread. Think of a gas plant as a bakery. It buys flour, which is the gas, and it sells bread, which is the power. A bakery doesn't really care about the price of bread, or the price of flour. It cares about the gap between them. If a loaf sells for five dollars and the flour in it costs three, the bakery makes two. For a gas plant, that gap is called the spark spread.
+
+[B] And you get the price of the flour from the heat rate?
+
+[A] Right. The heat rate is how much gas the plant burns to make one megawatt hour. It's measured in millions of British thermal units, which is just a unit of heat. Think of it as the plant's fuel economy, written backwards. A lower heat rate means a more efficient plant. So the spark spread is the price of power, minus the price of gas times the heat rate. An efficient gas plant has a heat rate of about seven. Gas costs four dollars per million British thermal units. Power sells for fifty. You do it.
+
+[B] Seven times four is twenty-eight, so twenty-eight dollars of gas for every megawatt hour. Power sells for fifty, so the spread is fifty minus twenty-eight. Twenty-two dollars a megawatt hour. And that's profit?
+
+[A] That's the gross margin, before the plant's other running costs and before paying back the cost of building it. In other words, the spark spread is what the plant sells, minus what it burns.
+
+[beat]
+
+[B] So if I owned that plant, I'd lock in both ends. Sell power forward at fifty, buy gas forward at four.
+
+[A] Exactly. Do both, and that twenty-two dollar margin is locked in for January, no matter what happens to power or gas in the meantime. Before the hedge, your profit depended on two prices you can't control. After it, you've traded them for one number you know. Traders even quote the spark spread as a single contract, so one trade covers both sides.
+
+[B] This sounds almost too clean. What can't a forward protect you from?
+
+[A] Two things. The first is volume. A forward fixes the price on a fixed amount, say a hundred megawatts around the clock. But the retailer's customers don't use a flat hundred. On the coldest evening of the winter, they might want two hundred, and that's precisely the hour when spot prices are at their worst. So the extra hundred gets bought at the spike.
+
+[B] So you need the most power at exactly the moment it's most expensive.
+
+[A] That's the nasty part. The quantity and the price move together, against you. The second gap is simpler. A plant that sold power forward might not be able to run. If it breaks down, it still owes the power, so it has to buy replacement power at the spot price to deliver. That's how forwards blow up in a crisis.
+
+[B] So how do you cover the hockey stick itself? The part you didn't hedge?
+
+[A] With an option. A cap contract, which works like a call option, gives the retailer the right, but not the obligation, to buy power at a fixed strike price, say one hundred fifty dollars. If the spot price stays below one fifty, the option is worthless and the retailer just buys at spot. If spot rockets to three thousand, the retailer buys at one fifty instead. It pays a premium up front for that right, like an insurance policy.
+
+[B] So a forward takes away both the upside and the downside, and an option only takes away the bad side.
+
+[A] That's the cleanest way to put it. A common setup is forwards for the steady base load and caps for the tail.
+
+[A] Now let me tell you how this goes wrong, because Texas ran the experiment for real. February twenty twenty-one. Winter Storm Uri pushes arctic air deep into Texas. Demand for heating soars. At the same time, the cold freezes gas wells, pipelines and power plants, so supply drops just as demand jumps. The demand wall slides right off the end of the hockey stick. The operator orders rolling blackouts, and the price goes to the nine thousand dollar cap and stays there for days.
+
+[B] Days? Not hours?
+
+[A] Days. Now look at who's holding what. A retailer that sold fixed-price power without matching hedges is buying at nine thousand and selling at sixty. Some of those retailers simply collapsed. And customers on plans that passed the wholesale price straight through to them got electric bills in the thousands of dollars.
+
+[B] Why would anyone sign up for a plan that passes the wholesale price straight through?
+
+[A] Because most of the time it's cheaper. When the hockey stick stays flat, you pay the boring low price and skip the premium everyone else is paying for certainty. It works beautifully, right up until the one week it doesn't. That's the trade every unhedged position makes.
+
+[beat]
+
+[B] So the system did what it was designed to do. It just did it to whoever wasn't hedged.
+
+[A] Exactly. The price shouted scarcity, as the theory says it should. The cost landed on the unhedged. And afterward there were real arguments, about whether a cap that high is fair, and how much a grid should lean on price signals instead of paying for spare capacity. Both sides have serious points, and I'll leave that debate to them.
+
+[beat]
+
+[B] Let me recap the whole thing. The price of electricity comes from the merit order. Cheapest plants first, and the last plant in line sets the price for everyone. Because demand barely reacts, prices spike when the cheap plants run out, and that spike is also what pays for building the expensive ones. To survive the spike, buyers and sellers lock in prices ahead of time with forwards, gas plants lock in the spark spread between power and gas, and buyers add options to cap the worst case.
+
+[A] That's it. Two things to sharpen. First, the spike isn't paid to the peaker alone. Every plant running in that hour gets the same high price, so wind, nuclear and coal all earn a big chunk of their year in those hours too. Second, a hedge doesn't make you money on average. It turns an uncertain profit into a certain one. Hedging is about sleeping at night, not about winning.
+
+[B] Sleeping at night, not winning. Got it.
+
+[A] Now the five questions. Think through each one, and reply with your answers.
+
+[A] Question one. In our toy grid, demand rises from nine hundred megawatts to eleven hundred megawatts. Explain, without a formula, why the price rises by more than the rise in demand would suggest, and which plant sets the price at the end.
+
+Question two. A wind farm has a marginal cost of nearly zero, yet it's paid thirty dollars per megawatt hour in an hour when coal is the marginal plant. Give two reasons the market pays it the clearing price instead of its own bid.
+
+Question three. Why does the fact that most customers pay a fixed price, and never see the wholesale price, make price spikes bigger than they'd otherwise be?
+
+Question four. A gas plant has a heat rate of seven, gas costs four dollars, and power sells for fifty. What's the spark spread, and what would the owner do in the forward markets to lock it in?
+
+Question five. A retailer has bought a flat forward for a hundred megawatts, but on the coldest evening its customers want two hundred. Why is that mismatch especially dangerous, and what contract could cover it?
+
+[B] That's the episode.
