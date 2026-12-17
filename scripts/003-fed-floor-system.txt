@@ -1,0 +1,228 @@
+[A] Here's something that sounds like a trick question. The Federal Reserve announces an interest rate, and within minutes, banks all over the country are lending to each other at almost exactly that rate. The Fed didn't pass a law. It didn't call every bank. So how does a number in a press release become a price that thousands of lenders actually obey?
+
+[B] I always figured the Fed buys and sells bonds until the rate lands where they want it.
+
+[A] That used to be roughly true. It stopped being true in 2008, and most explanations you'll read still describe the old machine.
+
+[beat]
+
+[A] So here's the plan. Two ideas today, and I'm going to build each one slowly. First, the floor: why a bank will not lend its cash below the rate the Fed pays it, and how that one fact pins down the whole short-term rate structure. Second, what happens when that floor stops being solid, using a real morning in September 2019 when an overnight loan rate spiked to more than double the Fed's target. I won't throw jargon at you. Every term gets a plain meaning when it shows up. And there are five questions at the end. Let's start with the problem.
+
+[A] The Fed wants one specific number to land in one specific place. That number is the rate banks charge each other for overnight loans of reserves. A reserve, in plain words, is a bank's balance in its own account at the Fed. It's the money banks use to settle debts with each other. When you pay a friend through a different bank, it's reserves that actually move between the two banks behind the scenes.
+
+[B] So reserves aren't the cash in the vault.
+
+[A] No, that's a different thing. Reserves are electronic balances at the Fed. Only banks and a few other institutions can hold them. You can't have one, I can't have one.
+
+[B] And the overnight rate is what a bank charges to lend some of that balance to another bank for one night.
+
+[A] Right. That's called the federal funds rate. Remember that name, because the whole episode is about how that rate gets nailed down.
+
+[A] Now let me describe the old machine, because the new one only makes sense as a repair of it. Before 2008, banks held very little in reserves. Think a few tens of billions of dollars in the whole system, which is tiny. And banks kept it that low on purpose, because the Fed paid no interest on reserves. A dollar sitting at the Fed earned nothing, so every bank sent its extra cash out to earn something.
+
+[B] So reserves were scarce.
+
+[A] Very scarce. Picture a parking garage with a hundred spaces and a hundred and one cars. Every evening, one driver is going to be circling the block, desperate, and that driver will pay almost anything for a spot. And a few evenings later, two spaces are free, and nobody cares what a spot costs. The price of parking swings wildly on tiny changes in how many spaces are open.
+
+[B] So how did the Fed steer in that?
+
+[A] It controlled the number of spaces. Every morning, the Fed's trading desk in New York would add or drain a few billion dollars of reserves. Buy a bit of government debt from a bank, and the bank's reserve balance goes up. Sell a bit, and it goes down. Nudge the supply a little, and the overnight rate moved a lot. That's your bond buying and selling story, and for decades it was exactly right.
+
+[B] So what broke it?
+
+[A] The financial crisis. In late 2008 and after, the Fed bought trillions of dollars of bonds to rescue the economy. We call that quantitative easing, which just means buying huge amounts of assets with newly created reserves. Every purchase pushed more reserves into the system. Reserves went from tens of billions to trillions.
+
+[B] Wait. So the parking garage went from a hundred spaces to a hundred thousand.
+
+[A] Yes. And now the old trick is useless. If every bank is already drowning in spare cash, adding or draining a few billion does nothing. Nobody is circling the block anymore. The overnight rate would sink toward zero and sit there, whatever the Fed's desk did.
+
+[B] So the Fed lost its steering wheel.
+
+[A] It needed a new one. And the new one is pretty clever, because it doesn't try to control the quantity at all. It posts a price instead.
+
+[B] Posting a price sounds weaker than controlling the supply.
+
+[A] It sounds weaker. It turns out to be stronger, and I'll show you why in a second.
+
+[beat]
+
+[A] Here's the picture. Imagine a neighborhood where one shop promises to buy back any bottle you return, always, for fifty cents. Always, no limit. Now ask yourself. Would you ever sell a bottle to a neighbor for forty cents?
+
+[B] No. I'd just take it to the shop.
+
+[A] Would anyone? Could the price of bottles between neighbors ever drop below fifty cents for long?
+
+[B] Not unless people are too lazy to walk to the shop.
+
+[A] Exactly. That buyback offer is a floor. It doesn't matter how many bottles are lying around. The floor holds anyway, because it's a price, not a quantity. That's the idea behind the Fed's new system.
+
+[B] So the Fed is the shop.
+
+[A] The Fed is the shop. Here's the real version. The Fed pays banks interest on the reserves they hold at the Fed. That rate is called the interest rate on reserve balances, or IORB. Any bank can leave its money there, overnight, with the safest borrower in the country, and collect that rate.
+
+[B] And that's the buyback price.
+
+[A] Now let me give you numbers, small and round, because the numbers are where this gets real. Say the Fed's target range for the overnight rate is four percent to four and a quarter percent. And say the Fed pays four point one five percent on reserves. Okay. A bank has a hundred million dollars of spare reserves. Another bank phones and says, I'll borrow that from you overnight at four point oh five percent. Should it accept?
+
+[B] It would get less than the Fed pays it. So no.
+
+[A] Why not? Walk me through the math.
+
+[B] Leaving it at the Fed earns four point one five. Lending earns four point oh five. So it loses a tenth of a percent for taking on a stranger's credit risk.
+
+[A] Right. And a tenth of a percentage point on a hundred million dollars is about a hundred thousand dollars a year. Per night, around three hundred dollars. Doesn't sound like much.
+
+[B] Then why would a bank bother refusing?
+
+[A] Because three hundred dollars is pure profit for doing nothing. Staying put is risk-free, and the loan is not. No sensible bank gives that up.
+
+[B] Okay, that's the trick. Nobody lends below what the Fed pays.
+
+[A] That's the floor. A bank will only lend if the borrower pays at least the IORB. So the overnight rate can't sink far below it, no matter how much cash is sloshing around.
+
+[beat]
+
+[A] Now there's a catch, and the catch is where your question is going, because the actual federal funds rate doesn't sit exactly at IORB. It sits a few hundredths of a point below it. Why?
+
+[B] Because some lenders can't go to the Fed's shop.
+
+[A] That's it. Not everyone with cash holds an account at the Fed that earns interest. Certain big mortgage-related institutions, the government-sponsored ones, hold lots of cash overnight but can't collect IORB. So they lend it out in the market for whatever they can get, a little under the Fed's rate. And banks borrow from them at that slightly lower rate and park the money at the Fed to pocket the difference.
+
+[B] So the borrowers are in the shop's line, and the lenders aren't.
+
+[A] Good way to say it. And that matters, because if those outsiders could be pushed all the way to zero, the market rate could slip well below the floor. So the Fed built a second shop for them. It's a facility where money market funds and similar institutions can lend cash to the Fed overnight, against Treasury securities, and earn a rate the Fed sets. It's called the overnight reverse repo facility. Reverse repo just means the Fed borrows your cash and hands you a Treasury as collateral until tomorrow.
+
+[B] So they get their own bottle buyback.
+
+[A] Set at the bottom of the target range. In our toy example, four percent. So now every lender, bank or not, has a place to go at four percent at least, and the banks have one at four point one five. The market rate lives in between.
+
+[B] And what stops it going up?
+
+[A] That's the ceiling, and it's the other half of the picture. Think of one more shop. This one will lend you a bottle, always, for fifty-five cents. Would you ever pay a neighbor sixty?
+
+[B] No. I'd go to the shop.
+
+[A] So the market rate is trapped. The Fed posts a lowest price it will pay and a highest price it will charge, and the overnight rate has nowhere to go but between them. A floor, a ceiling, and a market in the middle. People call that a corridor.
+
+[B] But it's a trap that depends on the posted prices holding.
+
+[A] Hold that thought, because that's exactly what the second half is about. First, one quick check of the ceiling with numbers. Say a bank is short a hundred million dollars at the end of the day and the market is asking four point five percent for overnight cash. The Fed's lending shop will lend against safe collateral at four and a quarter. What does the bank do?
+
+[B] It borrows from the Fed. Four and a quarter beats four and a half.
+
+[A] And so does everyone else who's short, which means nobody can charge four point five anymore. Lenders know it, so they stop asking for it. The ceiling holds without the Fed lending a single dollar, as long as everyone believes the shop is open.
+
+[B] Everyone believes it's open. That seems like the weak spot.
+
+[A] Hold that thought too.
+
+[beat]
+
+[A] Let me restate the first idea in plain words before we move. In other words, the Fed doesn't squeeze the quantity of money to hit a rate anymore. It announces a price it will pay on cash, and since nobody will lend for less than a risk-free, always-available offer, that price becomes the bottom of the market.
+
+[B] Okay, but if banks can earn four point one five percent for doing nothing, why would they ever lend to me?
+
+[A] This is the part people miss. They won't, unless I pay them more than four point one five percent, plus enough for the risk. So the Fed's rate isn't just the overnight rate. It's the starting line for everything else. A mortgage, a business loan, a credit card has to beat what the bank could earn risk-free by leaving cash at the Fed. The floor flows outward into every other rate. That's why a decision in a conference room reaches your car loan.
+
+[B] So banks aren't hoarding. They're comparing.
+
+[A] They're comparing, in both directions. And that's all it takes.
+
+[beat]
+
+[A] Now the pushback I promised. A floor that holds at any quantity sounds wonderful. It sounds almost too good. So let me complicate it with one picture, and then the story that shows why it matters.
+
+[A] The picture is a demand curve for reserves. A demand curve just plots how much of something a buyer wants at each price. Here the price is the overnight rate, and the quantity is the amount of reserves banks want to hold. When reserves are truly abundant, the picture looks like a table that runs flat. Banks want exactly as much as they have, and the price sits at the floor, IORB. Add more reserves, take some away, the price barely moves. That's the new world.
+
+[B] And when reserves get scarce?
+
+[A] The flat part ends, and the line suddenly turns upward, like the flat top of a table running into a wall. Past that edge, shaving off a bit of supply makes the price jump. It's the old parking garage again.
+
+[B] So the question is where the edge is.
+
+[A] Right. And think about why that's hard. Reserves are not spread evenly. A few big banks might sit on a mountain of cash, while another bank across town is a little short. The mountain doesn't help the short bank unless the owner is willing to lend it, and the owner may be saving it for its own safety.
+
+[B] So averages lie. The system can look abundant while the bank that needs a loan is stuck in line.
+
+[A] That's the right worry, yes. The averages lie.
+
+
+[A] That's the whole question. And here's the uncomfortable truth. Nobody knows exactly where it is until they walk into it. Which is what happened.
+
+[A] Rewind to 2019. After years of quantitative easing, the Fed had begun the reverse. It was letting its bond holdings shrink, which drains reserves out of the banking system. They called it balance sheet runoff, or quantitative tightening. Reserves peaked around two point eight trillion dollars in the middle of the decade, and by September 2019 they'd fallen to roughly half of that.
+
+[B] And they thought that was still plenty.
+
+[A] They believed reserves were abundant. Mid-September arrived. On one day, companies paid their quarterly taxes to the government, which pulls cash out of banks and into the Treasury's account. And on the same stretch of days, the government settled a large batch of newly issued Treasury bonds, which pulled cash out of banks again, as buyers paid for them. Reserves dropped sharply in a couple of days.
+
+[B] So the parking garage lost a bunch of spaces overnight.
+
+[A] And everyone suddenly wanted a spot. Now here's the funny part. Many banks still held plenty of reserves on paper. But their own rules and regulators' liquidity requirements treated much of that cash as committed, not free to lend. So the reserves that could actually be lent were fewer than the headline number suggested.
+
+[B] So abundant on paper, scarce in practice.
+
+[A] That's my reading, and I'd say economists still argue about how much each cause mattered. Anyway, on September seventeenth, the rate on overnight loans backed by Treasuries, the repo rate, shot up to about five and a quarter percent at its peak. The Fed's target range that week was two to two and a quarter percent.
+
+[B] Wait. Double the target?
+
+[A] More than double. Overnight cash against the safest collateral on earth, at a price that high. And the federal funds rate itself got pushed above the top of the range for a day.
+
+[B] Did anyone actually go without cash?
+
+[A] Not in the sense of a collapse. Trades settled, and the system kept working. But the Fed doesn't control a rate when it can double in a morning. That's the problem, and it's why they moved fast.
+
+[beat]
+
+[B] But didn't I just hear that the ceiling stops the rate rising above it?
+
+[A] Good catch. The ceiling is only as good as the number of people who actually use it. In 2019, the Fed's lending window was a place banks avoided, because borrowing there can look like a sign of weakness to the market. Economists call that stigma. If everyone is afraid to walk into the shop, the shop isn't really a ceiling.
+
+[B] So the ceiling leaked.
+
+[A] It leaked. And then the Fed did something it hadn't done in about a decade. It stepped into the repo market directly, offering to lend cash overnight against Treasuries, to push the rate back down. A few weeks later, it started buying short-term government bills again, to add reserves back and move away from the edge.
+
+[beat]
+
+[B] So that's the second idea. The flat floor only works while reserves are far from the wall.
+
+[A] Right, and it's worth putting it in plain words, because this is the crux. In other words, the floor system is a flat table, and the table has an edge. Nobody can see the edge in advance, so the Fed's job shifted from controlling the quantity of reserves each day to making sure it never gets close enough to find out.
+
+[B] Which is a weird job. You're steering by something you can only measure by crashing into it.
+
+[A] Nicely put. You can see it a little in the data beforehand. Rates inside the corridor start creeping up from the floor as scarcity approaches. Think of it as the first loose pebbles before the cliff.
+
+[A] Let me tie the two ideas into one picture, because the contrast is the whole lesson. Before 2008, the Fed controlled a quantity, and the rate was whatever the market produced. After 2008, the Fed sets prices, and the quantity is whatever the market wants, as long as it stays on the flat part. One is like controlling a river by opening and closing a dam. The other is like building a canal with a floor and banks, so the water finds its level on its own.
+
+[B] And the canal is cheaper to run day to day, but it only works when there's enough water.
+
+[A] Exactly. It costs the Fed something to run, too. Remember, it pays interest on trillions of dollars of reserves. When rates rise, that bill becomes large, and sometimes larger than the income from the bonds it holds. That's a legitimate argument in the policy debate, and I'll just say the two sides disagree. One side says the cost is a fair price for a system that controls rates reliably. The other says it's an expensive way to do something simpler systems did before. I don't have a verdict for you.
+
+[B] Okay, before we recap, let me check I can do the worked example myself. The Fed pays four point one five on reserves. A money market fund can earn four at the Fed's reverse repo facility. A hedge fund offers the money market fund four point oh two to borrow overnight against Treasuries. What does the fund do?
+
+[A] You tell me, and say why.
+
+[B] It takes the four point oh two, since that's more than the four it'd get at the Fed. But it wouldn't accept anything less than four. So the market rate for that kind of lending sits at or above four.
+
+[A] That's it exactly. For money funds, the reverse repo rate is the floor, and the repo market trades above it. Same logic, different shop.
+
+[A] Okay, let's go back through it, in order. B, give me the recap in plain words, and I'll sharpen it.
+
+[B] The Fed wants the overnight rate where it says. Before 2008, it did that by making reserves scarce and nudging the amount. After the crisis, reserves became abundant, so that stopped working. Now the Fed pays banks a rate on reserves, and since nobody lends for less than a risk-free offer, that sets a floor. There's a ceiling too, from the Fed's lending. And the market rate lives in the corridor.
+
+[beat]
+
+[A] Good. Two sharpenings. First, the floor leaks a bit, because some lenders can't earn the Fed's rate, which is why there's a second shop, the reverse repo facility, for them. Second, the whole thing depends on a flat part of the demand curve. In September 2019, reserves slid off the edge of it, and a ceiling that people were afraid to use did not catch the rate. That's the three ideas as a set. A floor from interest on reserves, a corridor from a floor and ceiling, and an edge where it breaks.
+
+[B] And the edge is the part nobody can see.
+
+[A] Right. Alright. Five questions. Take your time, say your answers out loud, and you can reply here in this session when you're ready.
+
+[A] Question one. Before 2008, the Fed steered the overnight rate by adding or draining a few billion dollars of reserves. Why did that same move stop working once reserves reached the trillions?
+
+[A] Question two. A bank holds a hundred million dollars in spare reserves, and the Fed pays more on reserves than a borrower is offering. Explain why the bank refuses the loan, and what that implies about how low the overnight rate can fall.
+
+[A] Question three. Some big lenders cannot earn the Fed's rate on reserves. Why does that let the market rate slip a little below it, and what extra tool does the Fed use to stop it going further down?
+
+[A] Question four. Why does a rise in the rate the Fed pays on reserves also raise the rate on a car loan, even though the car loan is a completely different kind of lending?
+
+[A] Question five. In September 2019 the overnight repo rate spiked far above the Fed's target range, even though the Fed had said there was a ceiling. Give two reasons the rate could jump, one about how many reserves could actually be lent and one about why the ceiling failed to hold.

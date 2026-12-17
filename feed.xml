@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>PM 003. The Fed's Floor: How an Interest Rate Gets Enforced</title>
+      <description>Why the Fed stopped steering the overnight rate by scarcity and now posts prices instead: interest on reserves as a floor, reverse repo and lending as the corridor around it. Then the September 2019 repo spike, when reserves hit the edge of the flat part of the demand curve.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Before 2008, the Fed steered the overnight rate by adding or draining a few billion dollars of reserves. Why did that same move stop working once reserves reached the trillions?
+2. A bank holds a hundred million dollars in spare reserves, and the Fed pays more on reserves than a borrower is offering. Explain why the bank refuses the loan, and what that implies about how low the overnight rate can fall.
+3. Some big lenders cannot earn the Fed's rate on reserves. Why does that let the market rate slip a little below it, and what extra tool does the Fed use to stop it going further down?
+4. Why does a rise in the rate the Fed pays on reserves also raise the rate on a car loan, even though the car loan is a completely different kind of lending?
+5. In September 2019 the overnight repo rate spiked far above the Fed's target range, even though the Fed had said there was a ceiling. Give two reasons the rate could jump, one about how many reserves could actually be lent and one about why the ceiling failed to hold.</description>
+      <itunes:summary>Why the Fed stopped steering the overnight rate by scarcity and now posts prices instead: interest on reserves as a floor, reverse repo and lending as the corridor around it. Then the September 2019 repo spike, when reserves hit the edge of the flat part of the demand curve.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Before 2008, the Fed steered the overnight rate by adding or draining a few billion dollars of reserves. Why did that same move stop working once reserves reached the trillions?
+2. A bank holds a hundred million dollars in spare reserves, and the Fed pays more on reserves than a borrower is offering. Explain why the bank refuses the loan, and what that implies about how low the overnight rate can fall.
+3. Some big lenders cannot earn the Fed's rate on reserves. Why does that let the market rate slip a little below it, and what extra tool does the Fed use to stop it going further down?
+4. Why does a rise in the rate the Fed pays on reserves also raise the rate on a car loan, even though the car loan is a completely different kind of lending?
+5. In September 2019 the overnight repo rate spiked far above the Fed's target range, even though the Fed had said there was a ceiling. Give two reasons the rate could jump, one about how many reserves could actually be lent and one about why the ceiling failed to hold.</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/003-fed-floor-system.mp3" length="6997341" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-003-fed-floor-system</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:19:26</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+    </item>
+    <item>
       <title>AM 002. Why Randomness Breaks Calculus: Random Walks and Ito's Lemma</title>
       <description>Why a random path moves like the square root of time and its squared moves add up to time itself. Then Ito's lemma, the extra convexity term, and why a stock's typical growth is its drift minus half its volatility squared.
 
