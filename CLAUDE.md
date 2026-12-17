@@ -82,7 +82,7 @@ Go through his answers one question at a time. For each question, reply in exact
 Point or No point, then 2-3 sentences on why the answer was right or wrong.
 
 ## Fixing the intuition
-Where he probably went wrong, and the fix: the intuition first, then the precise version. Use a table, a small diagram or bullets, whatever makes it click. 8 to 12 lines, never more than 12. If he earned the point, use this section to sharpen whatever was missing or vague.
+Where he probably went wrong, and the fix: the intuition first, then the precise version. Always include at least one visual (a table, a small text diagram or chart, or numbers laid out side by side); bullets alone do not count. Add bullets as needed around it. 8 to 12 lines, never more than 12. If he earned the point, use this section to sharpen whatever was missing or vague.
 
 Any other clarifying questions?
 ```
