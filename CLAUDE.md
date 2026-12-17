@@ -21,7 +21,7 @@ The scheduled runs may have JP's connected accounts attached (Gmail, Slack, Goog
 
 ## Two hosts
 Every episode is a dialogue between two American hosts, a woman (`af_heart`) and a man (`am_michael`). JP chose these two voices for both series. It is still a lecture, not a chatty podcast: one host teaches, the other is the listener's stand-in.
-- **The lecturer (A)** carries the content, about 70 to 75 percent of the words.
+- **The lecturer (A)** carries the content, about 75 to 80 percent of the words.
 - **The co-host (B)** is a sharp student who asks what JP would ask: "wait, why does that follow?", "what would that look like with actual numbers?", "so is it like...?". B restates ideas in plain words, raises the obvious objection, and now and then states a tempting misconception so A can correct it. That is the most useful thing B does, because it is how the intuition gets built.
 - Every B turn must do work: a question, a restatement, an objection, a request for an example, or a short genuine reaction that shows B is following (see Pacing and delivery). No praise or filler ("Great question!", "Wow, fascinating"), no fake laughter, no banter about themselves. Neither host uses a name.
 - The roles swap by series so the two series sound different: **morning**, A = `af_heart` and B = `am_michael`; **afternoon**, A = `am_michael` and B = `af_heart`.
@@ -33,8 +33,9 @@ These rules come from measuring and listening to Huberman Lab, Money Stuff (Bloo
 **Turn shape.** This is the biggest difference between us and a real show.
 - Lopsided, not uniform: the typical turn is 30 to 40 words, but A may run 100 to 200 words while building an example or telling a story. Never let A go past about 220 words without B coming in.
 - About one turn in five is very short, 2 to 8 words: a real reaction from B ("Right." "Wait, the whole hundred?" "Okay, that's the trick." "Huh. So nobody wins.") or a quick answer from A ("Exactly." "Not quite."). Short reactions are how a listener hears that the other person is following.
-- About two to three speaker changes a minute, so roughly 45 to 60 turns in an episode.
+- About three to four speaker changes a minute, so roughly 60 to 80 turns in an episode. (The measured 2.5 a minute is a floor: the speaker detection missed most quick reactions.)
 - B can cut in mid-explanation at a natural clause with a question, and A picks back up ("Right, so...").
+- Now and then hand B a step to do out loud ("Now you walk the line." "You do the math.") and let A confirm it. It is active recall for the listener and makes B more than a question machine.
 
 **Sentences.**
 - A's explaining sentences can be long, about 15 to 25 words, when one sentence carries a term, its plain meaning and why it matters. Follow them with a short sentence that lands the point.
@@ -44,7 +45,7 @@ These rules come from measuring and listening to Huberman Lab, Money Stuff (Bloo
 
 **Pauses.** Use `[beat]` (a paragraph on its own) for a deliberate pause of about one second: after a key takeaway lands, after the answer to a worked example, or right before a reveal. About one every two to three minutes, so 8 to 10 in an episode, and never two in a row. Real shows have a one-second pause less than once a minute.
 
-**Questions.** About 15 questions across both hosts in an episode, not counting the quiz: B's real questions plus A's occasional rhetorical one ("So why doesn't the cheap plant set the price?").
+**Questions.** About 15 to 20 questions across both hosts in an episode, not counting the quiz: B's real questions plus A's occasional rhetorical one ("So why doesn't the cheap plant set the price?").
 
 **Moves to borrow from each show.**
 - From Huberman, for the lecturer: say what is coming and what you won't do ("I'm not going to throw jargon at you; I'll tell you what each piece does"). Name a term, then gloss it immediately in plain words, then say why it matters. Use an everyday contrast to make a mechanism click. Talk to the listener as "you." Group ideas into a named set ("three things working together") and come back to it in the recap.
