@@ -1,0 +1,243 @@
+[A] Here's a puzzle. Two traders look at the same stock. One thinks it's going to the moon. The other thinks it's going to crater. They both want to price the same bet on where the stock ends up in a year. And the formula that prices that bet gives them the same answer, even though they disagree completely about where the stock is headed.
+
+[B] That can't be right. If I think it's going up, a bet on it going up is worth more to me.
+
+[A] It's worth more to you as a gamble. But the price you can actually trade it at is set by something else. And by the end of today, you'll be able to say exactly what that something else is.
+
+[B] Okay, I'm skeptical, but go on.
+
+[A] Good, stay skeptical. Today is the Black-Scholes formula. It prices options, and it's probably the most famous formula in finance. I'm not going to throw jargon at you. Each term gets a plain meaning the first time it shows up, and a picture before any math.
+
+[beat]
+
+[A] Two ideas, built slowly. First, an option can be copied. You can build the same payoff out of ordinary shares and a loan, and the cost of building the copy is the price. That idea fits on a napkin with a stock that has only two possible futures. Second, what happens when you stretch that napkin into continuous time, where the last episode's strange rules about random wiggles do the heavy lifting. Then a short coda on what broke in 1987. And five questions at the end.
+
+[B] And the skeptical thing I just said, that gets answered in the first idea?
+
+[A] It does. Let's start.
+
+[A] First, what is an option. A call option is a contract that gives you the right, but not the obligation, to buy a stock at a fixed price on a fixed date. The fixed price is called the strike, and the date is called the expiry. Say a stock trades at one hundred dollars today. You hold a call with a strike of one hundred, expiring in one year.
+
+[B] So if the stock ends at one hundred and thirty, I buy at one hundred, and I'm up thirty.
+
+[A] Right. You buy at one hundred, the market says it's worth one hundred thirty, so the contract is worth thirty. And if the stock ends at seventy?
+
+[B] I don't buy. It's worth nothing.
+
+[A] It's worth nothing, but you didn't lose more than what you paid for the contract. So the payoff is the stock price minus the strike if that's positive, and zero otherwise. The question is, what should you pay for that contract today?
+
+[B] Some probability times the payoff. Expected value.
+
+[A] That's the natural guess, and it's the one that sounds obviously right. It turns out to be the wrong way to find the price. Let me show you why with the simplest world I can build.
+
+[beat]
+
+[A] In this world, the stock is at one hundred dollars today, and in one year it's either one hundred twenty or eighty. Only two outcomes. And to keep the arithmetic clean, pretend interest rates are zero, so a dollar today is a dollar next year.
+
+[B] Two outcomes. That's very simple.
+
+[A] On purpose. The call, strike one hundred, pays twenty dollars if the stock goes to one hundred twenty, and nothing if it goes to eighty. Now here's the picture. You're a shop that wants to sell this call to a customer. You collect some money from the customer today. A year later you owe the customer twenty dollars or nothing. How do you make sure you can pay without gambling?
+
+[B] Buy the stock?
+
+[A] That's the right instinct. If you buy one share, and the stock goes to one hundred twenty, you've gained twenty. But you also would have gained twenty on a share if you owed nothing, which is too much. So buy only some of the share.
+
+[B] How much?
+
+[A] Look at the two outcomes. In the good case you owe twenty, in the bad case you owe zero. The stock moves from eighty to one hundred twenty, a swing of forty. Your debt moves from zero to twenty, a swing of twenty. So you want your holdings to swing by twenty when the stock swings by forty.
+
+[B] Half a share.
+
+[A] Half a share. That number, how many shares you hold per option sold, has a name. It's called delta. Delta is the sensitivity of the option's value to the stock, in plain words, how many dollars the option moves when the stock moves one dollar. Here, delta is one half.
+
+[B] Okay. But half a share costs fifty dollars, and I don't need fifty dollars.
+
+[A] Right, so check what half a share does in each case. At one hundred twenty, half a share is worth sixty. You owe twenty. So you're sixty minus twenty, forty dollars ahead of what you owe. At eighty, half a share is worth forty, you owe nothing, so you're forty ahead there too.
+
+[B] Same surplus in both cases. Forty.
+
+[A] Exactly. The surplus is forty no matter what. Which means you could have borrowed forty dollars at the start, and paid it back from the surplus at the end, with nothing left over either way. So here's the recipe. Buy half a share, costing fifty dollars. Borrow forty. Your net cost today is ten dollars. And at the end, in both worlds, that portfolio is worth exactly what the call pays.
+
+[beat]
+
+[B] So the call costs ten.
+
+[A] Ten. And here's the part that matters. Why must the call cost ten? Because if it sold for twelve, you'd sell the call for twelve, build the copy for ten, and pocket two dollars with no risk, because the copy covers your debt in every possible future. And if it sold for eight, you'd do the reverse, buy the call and short the copy. This kind of free money is called arbitrage, a trade that makes a profit in every possible future with no risk. Traders pounce on those instantly, so prices get pushed back to ten.
+
+[B] Hang on. Where did the probability go? You never said how likely the stock is to go up.
+
+[A] That's the whole point. Look back at the recipe. Half a share, borrow forty. Did we use the chance of going up anywhere?
+
+[B] No. Only the two prices, one twenty and eighty.
+
+[A] Only those. So suppose a bull thinks the stock goes up with ninety percent probability, and a bear thinks ten percent. Both of them can build the same copy. Both of them see that it costs ten dollars. The price of the option does not depend on whose forecast is right, because the copy works in either world.
+
+[B] So that's the puzzle from the top. The moon guy and the crater guy get the same price.
+
+[A] Same price. Because the price is the cost of the copy, not the average payoff of the gamble.
+
+[B] Okay, but then what does it mean that the probability doesn't matter? Is there some probability that gives ten?
+
+[A] Good question, and there is. Ask what chance of going up makes the average payoff come to ten. Twenty times the chance. That needs a fifty percent chance. And that's also the chance that makes the stock's own average equal today's price, because fifty percent on one hundred twenty and fifty percent on eighty averages to one hundred. This special probability is called the risk-neutral probability.
+
+[B] Why risk-neutral? Nobody thinks the stock is fifty-fifty.
+
+[A] Right, and that's the trap in the name. It's not anyone's real belief. It's a bookkeeping device. It's the probability you'd need if everyone were indifferent to risk, and it's the unique one that makes prices consistent with no free lunch. So the pricing rule is: take the average payoff under that made-up probability. It gives the same answer as the copy, and it's often easier to compute.
+
+[B] So it's a trick for finding the copy's cost without building the copy.
+
+[A] That's all it is. In other words, the price of an option is the cost of the portfolio that copies it, and the real-world chance of going up never enters.
+
+[beat]
+
+[B] But that only works with two outcomes. Stocks don't do that.
+
+[A] Right. And here's how we get from two outcomes to a real stock. Chop the year into many small steps. In each little step, the stock either ticks up a bit or ticks down a bit. Inside each step, the same trick works. You hold some fraction of a share, funded by a loan, and it copies the option's value one step ahead. The fraction changes from step to step, because as the stock moves, the option's sensitivity changes.
+
+[B] So you keep adjusting the half share. Like it's half now, then maybe seventy percent if the stock rises.
+
+[A] Right. If the stock climbs well above the strike, the call is nearly certain to pay off, so it behaves almost like owning a whole share, and delta rises toward one. If the stock sinks far below the strike, the call is nearly worthless and delta falls toward zero. Making the steps smaller and smaller, you get a smooth, continuous version. That's the second idea, and it's where the real Black and Scholes work lives.
+
+[A] A quick note on history. Fischer Black and Myron Scholes published this in 1973, and Robert Merton wrote a companion derivation at the same time. The Chicago Board Options Exchange opened that same year, which is why it caught on so fast. Scholes and Merton shared the Nobel in 1997. Black had died in 1995, and the Nobel isn't given posthumously, though the committee mentioned him.
+
+[B] And what did they actually add to the napkin?
+
+[A] They made it continuous, which needs the tool from last episode. So let's build it.
+
+[beat]
+
+[A] Recall the picture from last time. A stock moving randomly in tiny steps. We learned that the stock's random wiggle has a strange property. The wiggle over a small time slice is about as big as the square root of that slice. So when you square the wiggle, you don't get something that vanishes. You get something proportional to the time slice itself, and the sizes are predictable.
+
+[B] The squared wiggle is not random anymore.
+
+[A] Right. A single wiggle is random. The square of the wiggle is not. It's the stock price squared, times the volatility squared, times the time slice. And volatility here means how violently the stock jitters, measured as the typical percentage move per square root of a year. Say the stock has a volatility of twenty percent. That means a typical yearly move of about twenty percent.
+
+[B] So where does this go?
+
+[A] Into the option. Think of the option's value as a function of two things, the stock price and the time left. If the stock jiggles by a small amount and a small slice of time passes, how does the option's value change? Calculus says three pieces. One, delta times the stock's move. Two, a time piece, how much value bleeds away as the expiry gets closer, which is called theta. And three, the one that normally disappears, a correction involving the squared wiggle.
+
+[B] And that's where Ito's lemma comes in.
+
+[A] It is. The third piece is one half times something called gamma, times the squared wiggle. Gamma is how fast delta changes as the stock moves, in plain words, how curved the option's value is as a function of the stock price. Normally you'd throw the squared wiggle away. Here you keep it, and since the squared wiggle is predictable, that piece is not random.
+
+[B] Wait, it's not random? That matters because...
+
+[A] Because of what we do next. Here's the trick. You're the shop that sold the option. You hold delta shares against it. Now look at the combined position, minus one option plus delta shares. When the stock moves, the option loses or gains delta times the move. The shares gain or lose delta times the move. They cancel. The random part is gone.
+
+[B] That's the half share thing, but done every instant.
+
+[A] Done every instant, adjusting delta continuously. And what's left of the combined position after the cancellation? Only the non-random pieces. The time bleed, and the curvature term. Both are predictable. So the combined position, over the next instant, has a known, riskless change in value.
+
+[beat]
+
+[B] And a riskless gain has to earn what? The bank rate?
+
+[A] Exactly. That's the step that's easy to miss, so let me say why it's needed. If a position is riskless over the next instant, then it competes with a bank account. If it earned more than the bank, everybody would take it and borrow to the hilt. If it earned less, you'd do the reverse. So it has to earn exactly the risk-free rate, which is the interest rate on a safe deposit. Writing that out gives a condition the option's value must obey.
+
+[B] Can you say it in words? I can't hear an equation.
+
+[A] Sure. The time bleed, plus one half times the volatility squared times the stock price squared times gamma, plus the risk-free rate times the stock price times delta, minus the risk-free rate times the option's value, all of that equals zero. That's the Black-Scholes equation.
+
+[B] And what is it saying, really?
+
+[A] In plain words, the value of an option has to balance the bleed from time passing, the curvature gain from jiggling, and the cost of funding the hedge, so that the hedged position earns exactly the safe rate. In other words, the price is whatever number stops anyone from beating the bank with a riskless hedge.
+
+[B] Okay, but look at that. The stock's expected return isn't in there. Your two guys.
+
+[A] Not anywhere. It disappears for the same reason as before. When you hold delta shares against the option, the stock's average drift cancels along with its random push. The only property of the stock that survives is how violently it jiggles, the volatility. The bull and the bear can argue about the drift all day. The option doesn't care. The only thing they must agree on, to agree on a price, is the volatility.
+
+[B] So it's the same as the two-outcome case. In that one, what mattered was the gap between one twenty and eighty. Here it's the size of the jitter.
+
+[A] Right. A wider gap, a bigger volatility. That's the exact same role.
+
+[beat]
+
+[B] Does the equation have a solution you can write down?
+
+[A] It does, and it's the famous formula. In words: the price of a call equals the stock price times a number between zero and one, minus the strike price discounted back to today times another number between zero and one.
+
+[B] What are those two numbers?
+
+[A] They come from the bell curve, but here's the meaning. Both are probabilities, loosely. The second number is the chance, under the made-up risk-neutral world, that the stock finishes above the strike. So the second term is the strike you expect to pay, weighted by the chance you actually exercise, then discounted. The first number, the one on the stock, is delta. It's how many shares your copy holds.
+
+[B] That's the same recipe as the napkin. Half a share, minus a loan.
+
+[A] It's exactly the napkin. Shares times delta, minus a loan. In the napkin, delta was one half and the loan was forty. In the formula, delta and the loan come out of the bell curve and depend on the stock price, the strike, the time left, the interest rate, and the volatility.
+
+[B] Five inputs.
+
+[A] Five inputs. Stock price, strike, time left, interest rate, and volatility. Four of them you can look up on a screen. The fifth, volatility, you can't.
+
+[B] Because it's about the future.
+
+[A] Right. It's the size of the jitter between now and expiry, which nobody knows. So how do traders use a formula with an unknown input? They flip it around. The option's price is on the screen, set by the market. They ask, what volatility would I have to plug in to make the formula spit out that price? That number is called implied volatility.
+
+[B] So the option price is telling you the market's guess about future jitter.
+
+[A] That's the idea. Traders quote options in volatility the way a car dealer might quote in monthly payments. It's a unit translation, from dollars to jitter.
+
+[beat]
+
+[A] Now the coda. Let me give you a puzzle. Suppose the model were perfect, and the stock's jitter were the same size regardless of price. Then if you took options on the same stock, same expiry, but different strikes, and computed the implied volatility for each, what should you see?
+
+[B] The same number for all of them.
+
+[A] The same number. A flat line. And before October 1987, that's roughly what traders saw, at least for equity index options. Then, on October nineteenth, 1987, the stock market fell about twenty percent in a single day. And afterward, the picture changed permanently.
+
+[B] What did it look like?
+
+[A] Options that protect against a crash, puts with strikes well below today's price, started trading at much higher implied volatility than options near today's price. Plot implied volatility against strike, and instead of a flat line you get a slope, or a smile, tilting upward on the low strikes. That shape is called the volatility smile, or skew for equity indexes.
+
+[B] So the market is saying the model is wrong.
+
+[A] It's saying something specific. Remember what the derivation assumed. The stock moves continuously, no jumps. And its volatility stays constant. If the stock can gap down twenty percent overnight, then the hedge can't be adjusted fast enough. You can't rebalance between a closing price and the next opening price, and the whole riskless-hedge argument leaks.
+
+[B] So the extra price for low strikes is insurance against the hedge failing.
+
+[A] That's one honest way to say it. The formula's central argument, that you can hedge perfectly by trading continuously, fails exactly when it matters most. And markets price that failure by charging more for crash protection.
+
+[B] Did the formula cause the crash? I've heard that.
+
+[A] It's debated, and I'll be careful. A strategy called portfolio insurance, which tried to copy a put option by selling stock index futures as the market fell, was popular in 1987. That's the napkin recipe in reverse. The Brady Commission, which studied the crash for the government, argued that this selling made the fall worse. Other economists think its effect was smaller and that the crash had several causes. I think the honest summary is that nobody has settled it.
+
+[B] So the model survived, but with a patch.
+
+[A] It survived as a language. People still quote options in implied volatility, even though they know the model isn't literally true. The formula became a translator between price and risk, and the smile shows where the translation breaks.
+
+[beat]
+
+[A] Let's recap. Two ideas. Give me the first one in your own words.
+
+[B] An option's price is the cost of building a copy out of shares and a loan. The chance the stock goes up doesn't matter, because the copy works whichever way the stock goes.
+
+[A] Right. And what's the piece you'd want to add? Where does the copy's size come from?
+
+[B] Delta. How many shares you hold for each option. You get it from the gap in payoffs divided by the gap in stock prices.
+
+[A] Good. Now the second.
+
+[B] Make the steps tiny, and keep adjusting delta. The random push cancels between the shares and the option. What's left is the curvature term, which isn't random, because the squared wiggle is predictable. So the hedged position has to earn the bank rate, and that gives the price.
+
+[A] That's close. One sharpening. The curvature term is predictable because squaring the wiggle gives something proportional to time, not because the wiggle itself is small. That's the same fact from last episode, doing the work. And the stock's average return drops out entirely, leaving volatility as the one thing you have to supply.
+
+[B] And the smile?
+
+[A] The smile is the market admitting the hedge can fail in a crash, so crash protection costs more than a flat volatility would say.
+
+[B] So the formula is a language, not a truth.
+
+[A] That's a fair summary.
+
+[beat]
+
+[A] Five questions. Take your time.
+
+[A] Question one. In the two-outcome example, the stock goes to one hundred twenty or eighty, and the call costs ten. Explain why the price stays at ten whether the chance of going up is ten percent or ninety percent. What exactly makes the probability irrelevant?
+
+[A] Question two. In that same example, what does the shop hold to cover a sold call, and why does that holding cancel out the risk of the stock's move?
+
+[A] Question three. In the continuous version, the random push of the stock cancels between the option and the delta shares. Why does the curvature term survive, and why is the surviving term not random?
+
+[A] Question four. Why must the hedged position earn exactly the bank rate, no more and no less? And what does that tell you about why the stock's expected return does not appear in the formula?
+
+[A] Question five. Before 1987, implied volatility across strikes was roughly flat. After the crash, low strikes became pricier. Which assumption of the model does that point to, and why does the failure of that assumption make crash protection worth more than the formula says?

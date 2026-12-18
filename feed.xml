@@ -11,6 +11,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AM 004. Black-Scholes: Pricing an Option by Copying It</title>
+      <description>Why an option's price is the cost of a portfolio that copies it, so the chance of going up never matters. Then the continuous version, where the squared wiggle from Ito's lemma makes the hedge riskless, and what the 1987 crash did to the volatility smile.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the two-outcome example, the stock goes to one hundred twenty or eighty, and the call costs ten. Explain why the price stays at ten whether the chance of going up is ten percent or ninety percent. What exactly makes the probability irrelevant?
+2. In that same example, what does the shop hold to cover a sold call, and why does that holding cancel out the risk of the stock's move?
+3. In the continuous version, the random push of the stock cancels between the option and the delta shares. Why does the curvature term survive, and why is the surviving term not random?
+4. Why must the hedged position earn exactly the bank rate, no more and no less? And what does that tell you about why the stock's expected return does not appear in the formula?
+5. Before 1987, implied volatility across strikes was roughly flat. After the crash, low strikes became pricier. Which assumption of the model does that point to, and why does the failure of that assumption make crash protection worth more than the formula says?
+</description>
+      <itunes:summary>Why an option's price is the cost of a portfolio that copies it, so the chance of going up never matters. Then the continuous version, where the squared wiggle from Ito's lemma makes the hedge riskless, and what the 1987 crash did to the volatility smile.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the two-outcome example, the stock goes to one hundred twenty or eighty, and the call costs ten. Explain why the price stays at ten whether the chance of going up is ten percent or ninety percent. What exactly makes the probability irrelevant?
+2. In that same example, what does the shop hold to cover a sold call, and why does that holding cancel out the risk of the stock's move?
+3. In the continuous version, the random push of the stock cancels between the option and the delta shares. Why does the curvature term survive, and why is the surviving term not random?
+4. Why must the hedged position earn exactly the bank rate, no more and no less? And what does that tell you about why the stock's expected return does not appear in the formula?
+5. Before 1987, implied volatility across strikes was roughly flat. After the crash, low strikes became pricier. Which assumption of the model does that point to, and why does the failure of that assumption make crash protection worth more than the formula says?
+</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/004-black-scholes.mp3" length="7335165" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-004-black-scholes</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>00:20:22</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+    </item>
+    <item>
       <title>PM 003. The Fed's Floor: How an Interest Rate Gets Enforced</title>
       <description>Why the Fed stopped steering the overnight rate by scarcity and now posts prices instead: interest on reserves as a floor, reverse repo and lending as the corridor around it. Then the September 2019 repo spike, when reserves hit the edge of the flat part of the demand curve.
 

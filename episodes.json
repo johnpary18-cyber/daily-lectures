@@ -43,5 +43,20 @@
    "Why does a rise in the rate the Fed pays on reserves also raise the rate on a car loan, even though the car loan is a completely different kind of lending?",
    "In September 2019 the overnight repo rate spiked far above the Fed's target range, even though the Fed had said there was a ceiling. Give two reasons the rate could jump, one about how many reserves could actually be lent and one about why the ceiling failed to hold."
   ]
+ },
+ {
+  "number": 4,
+  "slug": "004-black-scholes",
+  "title": "Black-Scholes: Pricing an Option by Copying It",
+  "series": "morning",
+  "date": "2026-12-18",
+  "summary": "Why an option's price is the cost of a portfolio that copies it, so the chance of going up never matters. Then the continuous version, where the squared wiggle from Ito's lemma makes the hedge riskless, and what the 1987 crash did to the volatility smile.",
+  "questions": [
+   "In the two-outcome example, the stock goes to one hundred twenty or eighty, and the call costs ten. Explain why the price stays at ten whether the chance of going up is ten percent or ninety percent. What exactly makes the probability irrelevant?",
+   "In that same example, what does the shop hold to cover a sold call, and why does that holding cancel out the risk of the stock's move?",
+   "In the continuous version, the random push of the stock cancels between the option and the delta shares. Why does the curvature term survive, and why is the surviving term not random?",
+   "Why must the hedged position earn exactly the bank rate, no more and no less? And what does that tell you about why the stock's expected return does not appear in the formula?",
+   "Before 1987, implied volatility across strikes was roughly flat. After the crash, low strikes became pricier. Which assumption of the model does that point to, and why does the failure of that assumption make crash protection worth more than the formula says?\n"
+  ]
  }
 ]
