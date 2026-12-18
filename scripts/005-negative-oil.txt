@@ -1,0 +1,215 @@
+[A] On the twentieth of April, 2020, the price of a barrel of American crude oil closed at negative thirty-eight dollars. Not down thirty-eight percent. Negative. If you owned a contract for oil that day, you would have had to pay someone about thirty-eight dollars a barrel to take the oil off your hands.
+
+[B] That sounds like a typo. How does a barrel of oil have a negative price?
+
+[A] It's not a typo, and it's not magic. It's what happens when two ordinary rules collide, and both of them are rules you can understand with a little arithmetic.
+
+[beat]
+
+[A] So here's the plan. Two ideas today, and I'll build each one slowly. First, why the price of oil for delivery later is tied to the price today, and what role a plain steel tank plays in that. Second, what a futures contract really is on its last day, because the last day is where the paper turns back into barrels. Then we put them together and walk through that Monday in April. I'm not going to throw jargon at you. Each term gets a plain meaning when it first shows up. And there are five questions at the end.
+
+[B] Okay. Start with the tank.
+
+[A] Right. Start with a problem. A refinery buys oil and turns it into gasoline and diesel. It wants to know, today, what it will pay for oil three months from now, so it can promise prices to its customers. An oil producer has the opposite worry. It wants to lock in what it will get. So the two of them agree on a price today for delivery later. That agreement is called a forward contract, and a futures contract is the same idea, standardized and traded on an exchange.
+
+[B] So the price for later is just somebody's guess about what oil will cost then?
+
+[A] That's the tempting picture, and it's mostly wrong. Think about a different kind of price. Suppose you run a parking garage and a customer asks, what will you charge me to hold my car for three months, starting today? You don't guess the future. You look at what it costs you to hold the car: the space, the insurance, the money tied up. The price is tied to the cost of holding, not to a forecast.
+
+[B] And oil is like the car?
+
+[A] Oil is like the car. It's a physical thing, and it can be stored. That one fact gives us a rule, and I want to show it with numbers before I state it.
+
+[A] Say oil costs twenty dollars a barrel today. Say it costs one dollar a month to keep a barrel in a tank. Now a trader is looking at a futures contract that promises delivery of a barrel in three months at a price of twenty-six dollars. What does the trader do?
+
+[B] Buy a barrel today for twenty, put it in a tank?
+
+[A] Go on. Then what?
+
+[B] Sell the contract at twenty-six, deliver the barrel in three months. Twenty-six minus twenty is six. Minus three for the tank.
+
+[A] Three dollars, locked in, no risk. The trader knows the final price today, the storage fee is known, and the barrel is in hand. Free money.
+
+[B] So everyone does it.
+
+[A] Everyone does it. And as traders pile in, they buy oil today, which pushes the price today up, and they sell the three-month contract, which pushes that price down. They keep going until the gap is just the three dollars of storage. At twenty-three dollars, the free money is gone. So there's a ceiling.
+
+[B] A ceiling on the future price. Based on the price today plus holding costs.
+
+[A] Exactly. Here's the formal version. The price for delivery later cannot sit above the price today, plus the cost of storing the oil until then, plus the interest on the money you tied up buying it. That gap has a name: the cost of carry. Carry is just the cost of holding something until later. And when the future price is above today's price, the market is said to be in contango.
+
+[B] Contango. Okay. Future above today.
+
+[A] Future above today, and the gap can't be bigger than the cost of carry. In other words, the price for later is the price today plus the bill for keeping the oil in the meantime.
+
+[beat]
+
+[beat]
+
+[B] Wait. You said the ceiling works because the trader buys the barrel and stores it. What if the future is cheap instead? Can't you run the trick backwards?
+
+[A] Good test. Walk it. Say the three-month future is only eighteen dollars while oil today is twenty. What's the backwards trick?
+
+[B] Sell a barrel today for twenty. Buy the contract at eighteen. Collect the barrel in three months. Two dollars profit.
+
+[A] Except where did you get the barrel to sell today?
+
+[B] Oh. I don't have one.
+
+[A] Only someone who already holds oil in a tank can do it. And that holder has to want to sell it now and go without it for three months. Usually refineries hold oil because they need it to run. So the backwards trick is weak. That means a future can sit well under today's price if oil is scarce right now. That's called backwardation, and it has no firm floor of the same kind. The ceiling is firm. The floor is soft.
+
+[B] So it's lopsided. The ceiling is an arbitrage, and the floor is just a shortage.
+
+[A] Right. Hold on to that, because the ceiling has a hidden assumption, and the whole story today lives inside it. The ceiling says the future can't exceed today's price plus the cost of storage. But that depends on there being a tank for the trader to rent, at a price you can know. What happens to the storage price when every tank is full?
+
+[B] It goes up. A lot, I guess.
+
+[A] It has no upper limit. Think of the last empty seat on a flight on the Wednesday before Thanksgiving. The seat doesn't cost much to provide. But when the plane is nearly full, the price of that seat is whatever the most desperate passenger will pay. The cost of storage works the same way. When tanks are nearly full, the cost of finding the last tank is set by whoever needs it the most.
+
+[B] And the ceiling goes up with it.
+
+[A] The ceiling goes up with it. So a contango gap that is normally a dollar or two per month can balloon, and the market can show you how much by pricing the future far above today. That's the first idea. Let me say it in one sentence. The price of oil for later is capped by the price today plus the cost of storing it, and when storage is scarce, that cost can be enormous.
+
+[B] Got it. Storage is a price, and it can spike like any other price.
+
+[beat]
+
+[A] Second idea. What is a futures contract, really? Because everyone says the word, and most people picture a bet on a number.
+
+[B] Isn't it a bet on the price? You buy, the price goes up, you sell, you make money.
+
+[A] That's how most people use it, and it's how it behaves almost all the time. But it's not what it is. Picture a concert ticket. Before the show, the ticket's price floats around: people think the band will be great, the ticket goes up, you can sell it to a friend. But on the night of the show, the ticket has one job. It lets you walk through the door. If you can't walk through the door that night, your ticket is worth nothing, or less than nothing if you paid for parking.
+
+[B] So a futures contract is the ticket, and the door is the oil.
+
+[A] Close. The standard American oil contract is for one thousand barrels. It names a grade, West Texas Intermediate, and a place, a town called Cushing, Oklahoma, where a lot of pipelines meet and a lot of big tanks sit. And it names a month. The holder on the long side, the buyer, is promising to take one thousand barrels delivered at Cushing during that month. The short side, the seller, is promising to deliver them.
+
+[B] Real barrels. Real oil. Even though almost nobody ever sees them.
+
+[A] Almost nobody sees them, because almost everyone closes the position before the end. If you bought a contract, you sell one back before the last trading day, and the two cancel. You pocket the price difference and never touch oil. That's why it looks like a bet.
+
+[B] But what if you forget to close?
+
+[A] Then you're holding a ticket at the door. Let me show you what the ticket is worth at that moment. On the last trading day, the contract is one thing only: a claim to a barrel of oil at Cushing next month. So its price has to be what that barrel is worth to the person who has to take it. And that is not the same as what oil is worth in general. It's what the oil is worth to you, given that you must receive a thousand barrels in a tank you may not have.
+
+[B] So what's it worth?
+
+[A] Here's a worked example with round numbers. You hold the contract at the door. You take delivery, and a month later you can sell that oil for twenty dollars a barrel. So the oil itself is worth twenty. But you have no tank. You have to rent space for a month, and everyone's tanks are full, so the best space you can find costs sixty dollars a barrel for the month. What did the contract do to you?
+
+[B] You get twenty from the oil, but you pay sixty for the tank. Minus forty.
+
+[A] Minus forty. So what's the most you'd pay to hold that contract?
+
+[B] Nothing. You'd have to be paid forty dollars a barrel to take it.
+
+[A] And that's the price. The formal version: on the last day, the contract's price equals the value of the oil you receive, minus the cost of dealing with it, and nothing says that number has to be positive. In other words, a contract at expiry isn't a bet on oil, it's a duty to take oil, and if the duty costs more than the oil is worth, the price goes below zero.
+
+[B] So the negative price isn't a statement that oil is worthless. It's a price on the hassle.
+
+[beat]
+
+[A] The hassle, yes. A better word is the price of the tank. Alright, the two ideas are on the table. Let's go back to that spring.
+
+[beat]
+
+[A] Setup. In the first months of 2020, oil sold for about sixty dollars a barrel. Then two things happened at once. A virus shut down travel across the world, and people simply stopped driving and flying. Demand for oil dropped by something like a fifth or more, a collapse nobody had seen in modern times. At the same time, in March, Saudi Arabia and Russia had a quarrel over production cuts, and both sides opened the taps. So you had more oil coming out and much less oil being used.
+
+[B] Where does the extra oil go?
+
+[A] Into storage. And that's the whole story. Oil kept being pumped for a while, because wells and pipelines don't turn off instantly. It piled up in tanks. By April, the tanks at Cushing were filling quickly, and the people who watch these things said the working space was getting close to full. I'd call it roughly three-quarters used by that month, and the question was how fast the rest would go.
+
+[B] Which means the cost of the last tank was climbing.
+
+[A] Climbing, exactly, and that's why the futures market was in a deep contango. The contract for oil delivered in May was trading around twenty dollars in the days before. The contracts for later months were higher, because the market was saying: oil today is flooded and nobody has room, but by the winter it should be better. Remember the ceiling rule. A big gap between now and later means the cost of storing in between is large. The market was shouting that tanks were scarce.
+
+[B] And that's where the oil trader with money and a tank could make real money.
+
+[A] Right. If you had tank space, you could buy cheap oil now, sell it forward at a higher price, and pocket the gap. Some traders chartered supertankers and parked them at sea to do exactly that. But people without a tank couldn't. And here's a piece of the story that surprised a lot of people. A lot of the money in the oil futures was not from oil companies. It was from funds and from individual investors, including people trading on phone apps, who had bought oil futures or funds that hold them because oil looked cheap.
+
+[B] People who'd never touch a barrel.
+
+[A] Never planned to. One big fund that tracked the oil price held the near contract, then sold it before expiry and bought the next one, a routine called rolling. Many of those holders had already moved out of May by then, but not everyone had. And some holders had simply not thought about the door.
+
+[B] So who's at the door on Monday, April twentieth?
+
+[A] The last trading day for the May contract was Tuesday the twenty-first. So Monday was the last full day. Anyone still holding a May contract had to sell it, or they'd be handed a thousand barrels at Cushing in May. Now think about who is on the other side of that trade. Who would buy a May contract for delivery at Cushing on that Monday?
+
+[B] Only someone with a tank.
+
+[A] Only someone who had arranged tank space and pipeline capacity for May, which, with everything full, had mostly been booked for weeks. The people who could take delivery had already bought what they needed. The people who wanted out were many. So the buyers were few and the sellers were many, and the sellers had a deadline.
+
+[B] And a deadline against a shortage means the price falls until somebody says yes.
+
+[A] Until somebody says yes. And somebody did, at a price I want you to hear again. The contract fell below zero in the afternoon and settled at about negative thirty-eight dollars. A seller was effectively saying, I'll pay you thirty-eight dollars a barrel, that's thirty-eight thousand dollars per contract, to take this off me, because getting rid of it is worth that much to me.
+
+[beat]
+
+[B] Okay, but then why did the next month's contract not go negative? The June contract, I mean.
+
+[A] Because of the first idea. The June contract was for delivery a month later, and by then more space would have opened up, or more oil would have been used, or more producers would have shut their wells. On that same Monday, June closed at around twenty dollars. So that single day had a price of minus thirty-eight for one month and plus twenty for the next. A gap of almost sixty dollars between two neighboring months.
+
+[B] That's the contango rule, but with the ceiling blown off.
+
+[A] That's the contango rule, exactly. The ceiling said the future can't be more than today's price plus carry. Here, the nearby contract wasn't tied to ordinary carry anymore, because there was no spare room to rent at any ordinary price. The arbitrage that normally bounds the gap needs a tank, and there were no tanks. So the bound did not hold.
+
+[B] Hm. So when somebody says oil went negative, it's really a statement about one contract, one place, one day.
+
+[A] One contract, at one location, on its last day. The international benchmark, Brent, didn't go negative, and a lot of that's because Brent oil is at sea, on ships, and ships are easier to find than a tank at Cushing. Oil on the water can be sent somewhere else. Oil in an Oklahoma pipeline can't. Geography matters.
+
+[B] So Cushing is an inland bathtub, and the drain was blocked.
+
+[A] That's a good picture. A bathtub with no overflow.
+
+[beat]
+
+[A] Now the second half of that Monday, which people tend to skip, and which matters for you as a future quant. A lot of risk systems and a lot of pricing models had one quiet assumption built in, that the price of oil can't go below zero. Remember the lectures on how option prices are built from lognormal movements. In that world, a price moves by percentages, and a percentage move from a positive number can never reach zero.
+
+[B] Because ten percent of a number never gets you to below zero.
+
+[A] Right. Take ten percent off, ten percent off, it shrinks but never crosses. The model has no way to say minus thirty-eight. Now, as I understand it, the exchange had told its member firms earlier that month that it was getting ready to price options at negative values, and moved to a different model that allows it, one that adds a random dollar amount rather than a random percentage. Whether every firm was ready is a different question. Plenty of software wasn't.
+
+[B] And what about people holding contracts they bought long?
+
+[A] Here's the leverage point. When you buy a futures contract, you put down a small deposit, called margin, a fraction of the value, and the broker holds it as a guard against losses. If you buy a thousand barrels at ten dollars, the contract is worth ten thousand, and your deposit might be a couple of thousand. Now it falls to minus thirty-eight. How much did you lose per barrel?
+
+[B] From ten to minus thirty-eight. Forty-eight dollars.
+
+[A] Forty-eight thousand dollars on a contract you put maybe two thousand down on. You didn't just lose your deposit, you owe the rest. A stock can only go to zero, so the most you lose buying a share is what you paid. A future with no floor has no such limit. I believe at least one broker ate losses of around a hundred million dollars from customers who couldn't cover, though I wouldn't swear to the exact figure.
+
+[B] So the ticket-at-the-door picture also tells you the risk. Zero isn't a floor when you're holding the duty.
+
+[A] Right. The danger wasn't being wrong about the oil price. It was misunderstanding what you owned.
+
+[beat]
+
+[B] Hang on, though. Why didn't somebody just build more tanks, or wait? Or sell the oil to a refinery?
+
+[A] Different time scales. Building a tank takes a year or more. Refineries had cut back too, because nobody was buying fuel. The answer on a Monday afternoon is that the only way to resolve it is price. And negative price does a job that nothing else could: it tells every well owner with oil that costs more to bring up than it's worth, in effect, stop pumping. Producers shut in a lot of wells in the weeks after.
+
+[B] So the negative price was the market working, not breaking.
+
+[A] That's the more accurate reading, I think. It was brutal for people caught holding the wrong thing, but it passed the right message at the right time, and the price recovered within days. The next day, the same contract expired back in positive territory.
+
+[B] And since then, the funds changed how they roll.
+
+[A] They did. After that week, the big funds spread their holdings across several months and moved out of the near contract much earlier. The rule they learned is the one in the second idea: never be the one holding the ticket when the door closes, unless you have a way to go through it.
+
+[A] Alright. Let me pull this together as a set. Two ideas, and a third thing that comes from them together. One, the price for later is capped by the price today plus the cost of storage. Two, a futures contract at expiry is a duty to take physical oil, not a bet. And three, when storage runs out, the cap on the price gap disappears, the duty becomes a burden, and the price can go below zero. Can you say it back?
+
+[B] The price for later is tied to what it costs to store. A contract at the end is a promise to take real barrels. And when there's nowhere to put the barrels, the promise is worth less than nothing, because you'd have to pay to get rid of the oil.
+
+[A] That's right. One sharpening. It wasn't that oil was worthless. The June oil was worth twenty dollars. It was the right to deliver that specific barrel to that specific bathtub in that specific month that carried the minus sign. The oil kept its value. The location and the month lost it.
+
+[B] So the lesson is that the thing you own is the contract, not the oil.
+
+[A] And the contract has its own terms. Okay. Five questions. Take your time, say your answers out loud, and you can reply here in this session when you're ready.
+
+[A] Question one. A trader buys a barrel today for twenty dollars, pays three dollars for storage, and can sell a contract for delivery in three months at twenty-six. Explain why this opportunity does not last, and what happens to the two prices as traders exploit it.
+
+[A] Question two. Why can a future price sit well below today's price when oil is scarce, but it cannot sit far above today's price plus storage when oil is plentiful? What is different about the two directions?
+
+[A] Question three. Explain what a futures contract on its last day really is, and why that makes its price depend on the cost of dealing with the oil, not only on the value of the oil.
+
+[A] Question four. In the worked example, the oil is worth twenty dollars next month but the only tank available costs sixty. What price would the holder accept to take the contract, and why does that number come out negative?
+
+[A] Question five. On that same Monday, the contract for May was far below zero while the contract for June was around twenty dollars. Why did the ceiling rule from the first idea stop working for May, and why could a buyer with a futures position lose more than they put down?

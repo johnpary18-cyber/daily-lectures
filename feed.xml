@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>PM 005. Oil at Negative Thirty-Eight Dollars</title>
+      <description>Why the price of oil for later is capped by today's price plus the cost of storage, and why a futures contract on its last day is a duty to take real barrels. Together they explain how the May 2020 WTI contract went below zero.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A trader buys a barrel today for twenty dollars, pays three dollars for storage, and can sell a contract for delivery in three months at twenty-six. Explain why this opportunity does not last, and what happens to the two prices as traders exploit it.
+2. Why can a future price sit well below today's price when oil is scarce, but it cannot sit far above today's price plus storage when oil is plentiful? What is different about the two directions?
+3. Explain what a futures contract on its last day really is, and why that makes its price depend on the cost of dealing with the oil, not only on the value of the oil.
+4. In the worked example, the oil is worth twenty dollars next month but the only tank available costs sixty. What price would the holder accept to take the contract, and why does that number come out negative?
+5. On that same Monday, the contract for May was far below zero while the contract for June was around twenty dollars. Why did the ceiling rule from the first idea stop working for May, and why could a buyer with a futures position lose more than they put down?</description>
+      <itunes:summary>Why the price of oil for later is capped by today's price plus the cost of storage, and why a futures contract on its last day is a duty to take real barrels. Together they explain how the May 2020 WTI contract went below zero.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A trader buys a barrel today for twenty dollars, pays three dollars for storage, and can sell a contract for delivery in three months at twenty-six. Explain why this opportunity does not last, and what happens to the two prices as traders exploit it.
+2. Why can a future price sit well below today's price when oil is scarce, but it cannot sit far above today's price plus storage when oil is plentiful? What is different about the two directions?
+3. Explain what a futures contract on its last day really is, and why that makes its price depend on the cost of dealing with the oil, not only on the value of the oil.
+4. In the worked example, the oil is worth twenty dollars next month but the only tank available costs sixty. What price would the holder accept to take the contract, and why does that number come out negative?
+5. On that same Monday, the contract for May was far below zero while the contract for June was around twenty dollars. Why did the ceiling rule from the first idea stop working for May, and why could a buyer with a futures position lose more than they put down?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/005-negative-oil.mp3" length="7106205" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-005-negative-oil</guid>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:19:44</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+    </item>
+    <item>
       <title>AM 004. Black-Scholes: Pricing an Option by Copying It</title>
       <description>Why an option's price is the cost of a portfolio that copies it, so the chance of going up never matters. Then the continuous version, where the squared wiggle from Ito's lemma makes the hedge riskless, and what the 1987 crash did to the volatility smile.
 

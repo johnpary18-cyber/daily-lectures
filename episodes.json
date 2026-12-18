@@ -58,5 +58,20 @@
    "Why must the hedged position earn exactly the bank rate, no more and no less? And what does that tell you about why the stock's expected return does not appear in the formula?",
    "Before 1987, implied volatility across strikes was roughly flat. After the crash, low strikes became pricier. Which assumption of the model does that point to, and why does the failure of that assumption make crash protection worth more than the formula says?\n"
   ]
+ },
+ {
+  "number": 5,
+  "slug": "005-negative-oil",
+  "title": "Oil at Negative Thirty-Eight Dollars",
+  "series": "afternoon",
+  "date": "2026-12-18",
+  "summary": "Why the price of oil for later is capped by today's price plus the cost of storage, and why a futures contract on its last day is a duty to take real barrels. Together they explain how the May 2020 WTI contract went below zero.",
+  "questions": [
+   "A trader buys a barrel today for twenty dollars, pays three dollars for storage, and can sell a contract for delivery in three months at twenty-six. Explain why this opportunity does not last, and what happens to the two prices as traders exploit it.",
+   "Why can a future price sit well below today's price when oil is scarce, but it cannot sit far above today's price plus storage when oil is plentiful? What is different about the two directions?",
+   "Explain what a futures contract on its last day really is, and why that makes its price depend on the cost of dealing with the oil, not only on the value of the oil.",
+   "In the worked example, the oil is worth twenty dollars next month but the only tank available costs sixty. What price would the holder accept to take the contract, and why does that number come out negative?",
+   "On that same Monday, the contract for May was far below zero while the contract for June was around twenty dollars. Why did the ceiling rule from the first idea stop working for May, and why could a buyer with a futures position lose more than they put down?"
+  ]
  }
 ]
