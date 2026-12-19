@@ -31,3 +31,4 @@ Add new topics here as they come up.
 | 4 | 2026-12-18 | morning | Black-Scholes: option price as the cost of a replicating portfolio, delta hedging, the equation, implied volatility and the 1987 smile | pending | |
 | 5 | 2026-12-18 | afternoon | Negative oil, April 2020: cost of carry and contango, futures as a duty to take delivery, Cushing storage (markets and energy lane) | pending | |
 | 6 | 2026-12-19 | morning | Public-key cryptography: clock arithmetic as a one-way street, Diffie-Hellman, RSA, signatures, quantum threat | pending | |
+| 7 | 2026-12-19 | afternoon | Chapter 11 and the absolute priority rule: the creditor stampede and automatic stay, the bucket waterfall, plans, class votes and cramdown, equity as a call option, Jevic (law of money lane) | pending | |

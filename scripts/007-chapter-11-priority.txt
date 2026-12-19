@@ -1,0 +1,245 @@
+[A] In 2008, a New Jersey trucking company called Jevic went bankrupt, and about eighteen hundred of its drivers were told, essentially overnight, that they were out of work. A court later agreed the company owed them money. Years after that, a deal was struck to wrap up the case. The lenders got paid. The lawyers got paid. Other creditors lower down the line got paid. And the drivers, who stood ahead of those other creditors, got nothing.
+
+[B] That sounds like it should be illegal.
+
+[A] In the end, the Supreme Court said, more or less, yes. But the interesting part is that everyone in that room thought the deal was sensible. And to see why, you need to understand the rule they were bending.
+
+[B] Which is?
+
+[A] The rule that decides who gets paid first when a company can't pay everybody. It's called the absolute priority rule, and it sits at the center of how a bankruptcy works.
+
+[beat]
+
+[A] So here's the plan. Two ideas today, and I'll build each one slowly. First, why bankruptcy exists at all, and what problem it solves. It turns out to be a problem about a crowd rushing a door. Second, how a bankruptcy decides who gets what, using a simple picture of buckets and water. Then we'll watch the two ideas collide in the Jevic case, and we'll see why shareholders in a failing company behave like gamblers. I'm not going to throw jargon at you. Each legal term gets a plain meaning when it first shows up. And there are five questions at the end.
+
+[B] Okay. Start with the crowd.
+
+[A] Right. Picture a theater with one small exit, and someone yells fire. Everyone runs for the door. Now, if the crowd walked out in an orderly way, everybody would make it. But each person knows the others are running, so each person runs too. And the crush at the door is what hurts people.
+
+[B] So the panic is the problem, not the fire.
+
+[A] Exactly. Now put a company in the theater. Say a company owes money to a bank, to a bondholder, to a few suppliers, to a landlord. The company has a bad quarter, and it can't pay everyone. Each creditor can go to court and seize something: the trucks, the cash in the bank account, the inventory. The first one there gets paid in full. The last one gets nothing.
+
+[B] So every creditor sprints to the courthouse.
+
+[A] And think about what that sprint does. Suppose the company, as a working business, is worth a hundred. Its trucks and warehouses and customer contracts, all operating together, are worth a hundred. But if every creditor grabs a piece, the trucks get sold off one by one at auction, the warehouse sits empty, the customer contracts lapse. The pieces might fetch sixty in total. Forty of value just evaporated, and nobody wanted that.
+
+[B] Even the creditors.
+
+[A] Especially the creditors. They'd all be better off if they had agreed to wait. But no creditor can trust the others to wait. It's the same trap as the theater. So the law steps in and does the thing a good usher would do. It stands at the door and says, nobody moves, we'll sort out who gets what in an orderly way.
+
+[B] And that's what bankruptcy is?
+
+[A] That's the core of it. The formal name for the usher is the automatic stay. A stay just means a halt. The moment a company files for bankruptcy, the law freezes almost every creditor in place. They can't seize assets, they can't sue to collect, they can't even send a collection letter. Everyone has to wait and be sorted by the court.
+
+[B] Okay, but does a freeze solve it? The creditors still want their money.
+
+[A] Good, so the freeze buys time, and then the next question is how to divide up what there is. And there are two different ways to proceed. One is called Chapter Seven. That's a straight liquidation: the company stops, a trustee sells everything, and the money gets divided. The other is Chapter Eleven, which is a reorganization: the company keeps running, under a court's supervision, while everyone negotiates a deal about who gets what. Names come from chapters of the federal bankruptcy code.
+
+[B] Why would you keep a failing company running?
+
+[A] Because of that forty. If the business is worth a hundred as a going concern, meaning a working company that keeps operating, and only sixty in pieces, then keeping it running keeps the extra forty alive. That extra is called going concern value. It's the difference between a working car and the same car sold for scrap.
+
+[B] So Chapter Eleven is the usher plus a repair shop.
+
+[A] That's a fair way to hold it. Here's the formal version. Bankruptcy solves a collective action problem: a situation where each person, acting in their own interest, makes the whole group worse off. The stay stops the race, and Chapter Eleven tries to preserve the going concern value that the race would destroy. In other words, bankruptcy is a rule that stops creditors from trampling each other so the pie doesn't get smashed.
+
+[beat]
+
+[B] Fine, the pie stays whole. But then the fight is how to cut it.
+
+[A] That is the whole second half of the story. So let's build the cutting rule. And here I want a picture before a definition. Imagine a row of buckets standing side by side, each one a bit lower than the one before, like a set of steps. You turn a tap on above the highest bucket. Water fills the first bucket. Only when it's completely full does it overflow into the second. Only when the second is full does it spill into the third. Nothing reaches a lower bucket until every bucket above it is full.
+
+[B] That's the order of who gets paid.
+
+[A] That's the order. The buckets are the creditors, ranked. The water is the value of the company. And the rule is that the water flows strictly downward.
+
+[B] Who's in the first bucket?
+
+[A] The first bucket belongs to secured creditors. Secured means the loan is backed by specific property: a bank lends money against the trucks, and if it isn't repaid, it has a legal claim on those trucks first. Like a mortgage on a house. Next come a few special claims the law bumps up, such as unpaid wages up to a limit, and the costs of running the bankruptcy itself. Then comes the big middle bucket, the general unsecured creditors: bondholders, suppliers, the landlord, anyone who lent without taking specific property as backing. And at the very bottom is the shareholders, the owners, who have the final claim on whatever is left.
+
+[B] Owners at the bottom. That makes sense. They're last in line.
+
+[A] And that's also the price of their upside. When a company thrives, the owners keep the extra. When it fails, they absorb the loss first. Now let me make this concrete with small round numbers, because this is where it clicks.
+
+[A] A company owes a bank forty million dollars, and the loan is secured by the trucks and equipment. It also owes fifty million to unsecured creditors: thirty million in bonds and twenty million to suppliers. It has shareholders. The company files for bankruptcy. Here's the question: what are the assets worth?
+
+[B] Depends. Sold for parts, or running?
+
+[A] That's exactly the question. Say sold for parts, they fetch fifty million. Say as a working company, they're worth eighty. Let's do the liquidation first. You pour fifty million into the tap. What does the first bucket take?
+
+[B] The bank's forty. All of it, since they're secured.
+
+[A] Forty goes to the bank. Ten million is left. Who's next?
+
+[B] The unsecured. But they're owed fifty and only ten is left.
+
+[A] So how much do they get per dollar they're owed?
+
+[B] Ten over fifty. Twenty cents on the dollar.
+
+[A] Twenty cents on the dollar. The bondholders get six million, the suppliers get four, and the shareholders get nothing, because the water never reached their bucket.
+
+[B] That's rough for the bondholders.
+
+[A] Now do it with the company running. Eighty million of value goes in. Bank gets forty. Forty left. The unsecured creditors are owed fifty. How much on the dollar?
+
+[B] Forty over fifty. Eighty cents.
+
+[A] Eighty cents. Four times better than in liquidation, same creditors, same debts. And the shareholders still get nothing, because forty million can't fill a fifty-million bucket. So here is the picture. The size of the pie matters enormously, and the order of the buckets decides who eats.
+
+[beat]
+
+[B] So the unsecured creditors would clearly vote to keep the company running.
+
+[A] They would. And you've just rediscovered why Chapter Eleven exists. Now, the formal version. The absolute priority rule says that a class of creditors must be paid in full before any class below it receives anything. Not mostly, not a fair share, in full. In other words, the water flows strictly downhill, and no lower bucket gets a drop until the one above it is full.
+
+[B] Why call it absolute?
+
+[A] Because it admits no trade. You might think a judge could say, the owners ran this company for twenty years, let them keep a little. The rule says no. If the unsecured creditors haven't been paid in full, the owners get zero. The reason is that creditors lent money on the understanding of that ranking, and the ranking is part of what they were charging for. A senior lender accepts a low interest rate precisely because it stands first in line. A junior lender charges more because it stands behind. If the order could be rewritten after the fact, the whole pricing of credit would wobble.
+
+[B] Okay. But in your example you just told me the company is worth eighty. Who says that in real life?
+
+[A] That's the crux. In a real bankruptcy, the value of the company is itself a fight. Everybody argues for the number that favors them. The senior lender says the company is worth only sixty, because that way it's repaid in full and everyone below gets scraps. The junior creditors say it's worth a hundred and twenty, because that way their bucket gets filled. And the owners argue for the biggest number of all, because the owners only get something if the water climbs high enough to spill past everyone.
+
+[B] So every group's argument about value is really an argument about their own bucket.
+
+[A] Exactly. Valuation is where the lawyers and experts earn their fees.
+
+[beat]
+
+[A] Okay. So we have the usher, and we have the buckets. The next question is how a Chapter Eleven case actually ends. Because there's no judge who simply announces who gets what. Instead the company, usually, proposes a plan of reorganization. A plan is a written proposal that says: here is what each class of creditors will receive, in cash or new stock or new debt, and here is how the company will operate afterward.
+
+[B] And the creditors just have to accept it?
+
+[A] They vote. Creditors with similar claims are grouped into classes, so the secured bank is one class, the bondholders are another, the suppliers another, the shareholders another. Each class votes. A class approves if, among those who vote, at least two thirds of the dollars owed and more than half of the number of creditors say yes. That's the rule. Two thirds in money, a majority in headcount.
+
+[B] Okay, but what if a class says no?
+
+[A] Here's the part I find the most interesting. If every class says yes, the plan goes through, and the water can be divided any way they all agreed to. Even a way that bends the buckets. If everybody consents, the court isn't going to second-guess them.
+
+[B] But if one says no?
+
+[A] Then the court can force the plan on the dissenting class anyway. That power has a vivid name: cramdown. The plan is crammed down the throat of the class that voted no. But there's a catch, and the catch is the absolute priority rule. For a cramdown to work, the plan has to be, in the law's words, fair and equitable to the dissenting class. And what fair and equitable means, for a dissenting class of creditors, is the rule we just built: no class below them may receive anything unless they get paid in full.
+
+[B] So the rule is the price of forcing people.
+
+[A] That's the tradeoff. You can bend the order if everyone agrees. If anyone refuses, you must respect it.
+
+[B] Huh. So the default protects whoever says no.
+
+[A] It does. A class can use the rule as a shield. In other words, the priority order is a veto in the hands of the class that would be skipped, unless it's paid or it agrees to be skipped.
+
+[beat]
+
+[B] Wait, I want to test this. In our example, the company is worth eighty. The bank gets forty, the unsecured creditors get eighty cents on the dollar, and the shareholders get nothing. Suppose the shareholders say, let us keep ten percent of the new company. Is that allowed?
+
+[A] You tell me. Walk the line.
+
+[B] The unsecured creditors aren't paid in full. They get eighty cents. So the shareholders can't receive anything, unless the unsecured creditors agree.
+
+[A] That's it. If the unsecured class votes yes, the shareholders can keep their ten percent. If they vote no, the plan can't be crammed down on them while shareholders keep anything. And that's exactly where the owners lose most of their leverage, and where a lot of the real bargaining happens: the shareholders try to buy a small piece by contributing something, and the creditors decide whether it's worth it.
+
+[B] So it's a negotiation in the shadow of the rule.
+
+[A] Exactly. Most of this law is that, a negotiation conducted with the rule in the background. Let me restate the whole second idea in one sentence. The value of the company gets poured down a ranked series of buckets, each must be full before the next receives anything, the ranking can be bent only if the affected class agrees, and the class that says no is protected by the ranking.
+
+[beat]
+
+[A] Now for the part that surprised me when I first understood it. Let's go back to the shareholders, who sit in the bottom bucket with nothing, in our example. What do you think they want the company to do?
+
+[B] Survive?
+
+[A] Not necessarily, and here's why. Think about the shareholders' position. The company is worth eighty. The debts total ninety: forty to the bank and fifty to the unsecured creditors. The shareholders own whatever is left after the debts are paid. How much is that?
+
+[B] Eighty minus ninety. Negative ten. So zero.
+
+[A] Zero, because shareholders can't owe money; the most they can lose is their stake. That's called limited liability. Now picture this from the shareholders' side. They have a claim that pays off only if the company ends up worth more than ninety. If the company ends up worth eighty or fifty or ten, they get the same nothing. The claim only pays above a threshold, and it pays more the higher the value goes.
+
+[B] That sounds like an option.
+
+[A] It is exactly an option. A stock in a company with debt is a call option on the company's total value, where the strike price is the amount of the debt. Remember a call option pays you the amount by which the underlying exceeds the strike, and zero otherwise. Here the underlying is the value of the company and the strike is the ninety million owed. The shareholders hold the right to the upside above the debt, and nothing below it.
+
+[B] And options like volatility.
+
+[A] And options like volatility. Here's why. An option is worth more when the underlying is more uncertain, because the bad outcomes cost you nothing extra, since you were already at zero, while the good outcomes pay you real money. So let's put numbers on it. The company is worth eighty. Management says there's a new project, a coin flip. Heads, the company is worth a hundred and twenty. Tails, it's worth forty. What's the average outcome?
+
+[B] A hundred and twenty plus forty is a hundred sixty. Half of that is eighty. Same as now.
+
+[A] The same eighty on average. The project doesn't create any value on average. Now, what do the shareholders get in each case? Remember the debt is ninety.
+
+[B] Heads, a hundred twenty minus ninety. Thirty million. Tails, nothing.
+
+[A] So their average is?
+
+[B] Half of thirty. Fifteen million. Compared to zero if they do nothing.
+
+[A] Fifteen million versus zero. A project that is worth nothing on average makes the shareholders fifteen million dollars richer, on paper. Who pays for that?
+
+[B] The creditors. In tails, the creditors only get forty, not eighty.
+
+[A] Right. In heads, the creditors are still just paid their ninety. They can't gain more than they're owed. In tails they lose. So the shareholders took a gamble where all the downside lands on the creditors. The gamble transfers value from the lenders to the owners. People sometimes call it gambling for resurrection: a drowning owner who has nothing to lose bets the company.
+
+[B] Okay, so that's why creditors want to take control when a company gets close to the edge.
+
+[A] And you've just explained loan covenants, which are the restrictions lenders write into loan contracts, things like limits on new risky ventures. They exist precisely because the shareholders' option payoff pulls toward risk. In other words, once a company is deeply in debt, the owners have a reason to bet it, and the creditors are the ones who pay if the bet loses.
+
+[A] And keeping owners at the bottom of the line is what takes away their reward for gambling with other people's money.
+
+[B] Right.
+
+[beat]
+
+[A] Now let's go back to Jevic, because we have all the tools. I'm going to tell it in order. First the setup. Jevic was a trucking company that had been bought, in 2006, by a private equity firm, using a lot of borrowed money. That's a leveraged buyout, a purchase paid mostly with debt that the company itself then has to carry. Two years later, the company ran out of cash and filed for Chapter Eleven.
+
+[B] And the drivers?
+
+[A] The drivers were laid off, and they sued, claiming the company hadn't given them the advance notice that a federal law requires for mass layoffs. They won a judgment, and part of it carried priority, meaning it ranked above the general unsecured creditors in the buckets. I'll say that part is a little simplified, but that's the shape of it. Meanwhile, a committee representing the unsecured creditors had sued the private equity firm and the lenders, arguing the leveraged buyout had been set up in a way that unfairly drained the company.
+
+[B] So there's a lawsuit that might bring in some money.
+
+[A] A little money. Not much cash was left in the bankruptcy. So the lenders, the committee and the private equity firm reached a settlement. The settlement would end the lawsuit and dismiss the bankruptcy case. And in dismissing it, they'd divide the little money that existed. Some for the secured lender. Some to pay the committee's lawyers. And some for the general unsecured creditors. And nothing for the drivers.
+
+[B] Why not the drivers? They were ahead of the unsecured creditors.
+
+[A] That's the question. The drivers' priority claim would have taken the available money first, and then the settlement would have collapsed, because the other parties wouldn't have settled for nothing. So everyone else said, we get a deal, they get nothing, and the case is over. The lower court approved it, reasoning that the alternative was an even worse outcome: no money for anyone, a pointless fight, and a dead case.
+
+[B] Okay, but that's exactly the bucket problem. They skipped a bucket.
+
+[A] They skipped a full bucket and filled one below it. In the end, in 2017, the Supreme Court said no. The settlement was a structured dismissal, which is a way to end a bankruptcy case while also fixing who gets what. The Court held that you can't do that, and skip over a higher-priority creditor, unless that creditor agrees. The vote was five to three. And the logic was the one we built. The priority order is the default. You can bend it only with consent. Here the drivers hadn't consented.
+
+[B] But did that leave the drivers better off? If the deal collapsed, they might get nothing anyway.
+
+[A] I think that's a fair worry, and I don't know the full answer. The honest version is that the Court was protecting the ranking as a rule, even though in this particular case enforcing it might not have put money in the drivers' pockets. The reasoning is that if courts allowed exceptions whenever it looked practical, the exception would swallow the rule, and the creditors would stop trusting the order of the buckets.
+
+[B] So it's the same idea as the veto. Skipping the drivers needed their yes.
+
+[beat]
+
+[A] Let me pull it together, and I'll ask you to do the recap.
+
+[B] Okay. Bankruptcy exists because when a company can't pay everyone, the creditors race to grab assets, and the race destroys value. So the law freezes them with a stay. Chapter Eleven keeps the company running to preserve the extra going concern value, and Chapter Seven sells it for parts.
+
+[A] Good. Keep going.
+
+[B] Then the value gets divided in order. Secured creditors first, then the unsecured, then the shareholders. Each bucket has to be full before the next gets any. That's the absolute priority rule. A plan gets voted on by class. If a class says no, the court can still force it, but only if the plan respects the order.
+
+[A] One sharpening. The order can be broken, but only with the consent of the class that would be skipped. The rule is the default, and the class that says no is protected by it.
+
+[B] And shareholders hold an option. So when the company is in trouble, they want risk, because the creditors eat the losses and they keep the upside. That's why lenders write covenants, and why the order has to be firm.
+
+[A] That's right. And Jevic is the picture. A settlement that skipped a higher bucket, and the Supreme Court said you can't without consent.
+
+[B] So the whole thing is about the order mattering even when it's inconvenient.
+
+[A] The order is what lets credit exist. Okay, five questions. Take your time, say your answers out loud, and you can reply here in this session when you're ready.
+
+[A] Question one. Explain why creditors of a failing company, each acting in their own interest, can make themselves collectively worse off, and how the automatic stay fixes that.
+
+[A] Question two. In the example with a bank owed forty million, and fifty million owed to unsecured creditors, explain why the unsecured creditors receive twenty cents on the dollar in liquidation but eighty cents when the company keeps running. What is the extra value, and where does it come from?
+
+[A] Question three. State the absolute priority rule in your own words, and explain why a class of creditors that votes no has the power to block a plan that gives shareholders anything.
+
+[A] Question four. Why is a share of stock in a heavily indebted company like a call option on the company's value, and why does that make shareholders want to take a risky project even when it creates no value on average?
+
+[A] Question five. In the Jevic case, why did the settlement violate the priority rule, and why did the Supreme Court enforce the rule even though enforcing it might not have put money in the drivers' pockets?

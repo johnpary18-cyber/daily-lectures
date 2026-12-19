@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>PM 007. Buckets Under a Tap: Chapter 11, the Absolute Priority Rule and Jevic</title>
+      <description>Why bankruptcy exists (a stampede of creditors destroys value), how a ranked waterfall of claims divides what is left, how plans, class votes and cramdown work, and why shareholders in a failing firm hold a call option and want risk. Ends with the Jevic case, where the Supreme Court enforced priority.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Explain why creditors of a failing company, each acting in their own interest, can make themselves collectively worse off, and how the automatic stay fixes that.
+2. In the example with a bank owed forty million and fifty million owed to unsecured creditors, why do the unsecured creditors receive twenty cents on the dollar in liquidation but eighty cents when the company keeps running? What is the extra value and where does it come from?
+3. State the absolute priority rule in your own words, and explain why a class of creditors that votes no has the power to block a plan that gives shareholders anything.
+4. Why is a share of stock in a heavily indebted company like a call option on the company's value, and why does that make shareholders want a risky project even when it creates no value on average?
+5. In the Jevic case, why did the settlement violate the priority rule, and why did the Supreme Court enforce the rule even though enforcing it might not have put money in the drivers' pockets?</description>
+      <itunes:summary>Why bankruptcy exists (a stampede of creditors destroys value), how a ranked waterfall of claims divides what is left, how plans, class votes and cramdown work, and why shareholders in a failing firm hold a call option and want risk. Ends with the Jevic case, where the Supreme Court enforced priority.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Explain why creditors of a failing company, each acting in their own interest, can make themselves collectively worse off, and how the automatic stay fixes that.
+2. In the example with a bank owed forty million and fifty million owed to unsecured creditors, why do the unsecured creditors receive twenty cents on the dollar in liquidation but eighty cents when the company keeps running? What is the extra value and where does it come from?
+3. State the absolute priority rule in your own words, and explain why a class of creditors that votes no has the power to block a plan that gives shareholders anything.
+4. Why is a share of stock in a heavily indebted company like a call option on the company's value, and why does that make shareholders want a risky project even when it creates no value on average?
+5. In the Jevic case, why did the settlement violate the priority rule, and why did the Supreme Court enforce the rule even though enforcing it might not have put money in the drivers' pockets?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/007-chapter-11-priority.mp3" length="8049117" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-007-chapter-11-priority</guid>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:22:21</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+    </item>
+    <item>
       <title>AM 006. Locks Everyone Can See: Diffie-Hellman, RSA and the Quantum Threat</title>
       <description>How clock arithmetic gives a one-way street, letting two strangers agree on a secret in public (Diffie-Hellman), and how multiplying two primes gives RSA, a lock anyone can close and only the key holder can open. Then digital signatures and why quantum computers threaten both.
 
