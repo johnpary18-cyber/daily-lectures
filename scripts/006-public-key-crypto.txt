@@ -1,0 +1,241 @@
+[A] Here's a puzzle. You and I have never met. We can only talk through a channel that everyone can hear, a room full of people, all listening. And somehow, by the end of a short conversation, you and I share a secret number that nobody else in that room knows.
+
+[B] That sounds impossible. If everyone hears everything we say, they hear the secret too.
+
+[A] That's exactly the intuition that held for thousands of years. Secrets had to be shared in advance, in a codebook, in a courier's bag, in a handshake. And then in the nineteen seventies, two ideas broke that rule. Today is those ideas.
+
+[B] And this is what's behind the little lock icon in my browser.
+
+[A] It is. Every time you log in to your bank, this happens before the page loads.
+
+[beat]
+
+[A] So here's the roadmap. I'm not going to throw jargon at you. Each piece gets a plain meaning the first time it shows up, and a picture before any math. Two ideas, built slowly. First, the one-way street: arithmetic on a clock, where going forward is easy and going backward is brutally hard. We'll use it to build the trick where two strangers agree on a secret in public. Second, RSA, where the lock and the key are different things, so you can hand out the lock to the whole world and keep the key. Then a short coda on why quantum computers threaten both, and what replaces them. And five questions at the end.
+
+[B] Two ideas, one coda, five questions. Okay.
+
+[A] Let's start with the clock.
+
+[A] Picture a clock with twenty-three hours instead of twelve. If it's nine o'clock and you add fifteen hours, you don't get twenty-four o'clock. You wrap around and land on one. That wrapping is called modular arithmetic, and the number you wrap at, here twenty-three, is called the modulus. We write the answer as "mod," so twenty-four mod twenty-three is one.
+
+[B] So it's just remainders. Divide, and keep what's left over.
+
+[A] Exactly. Remainders. And here's the thing that makes this useful: multiplication on the clock behaves well. Multiply two numbers, wrap, and you get the same answer as wrapping each first and then multiplying. So you can keep numbers small the whole way through.
+
+[B] Why does that matter?
+
+[A] Because of the move we need next, which is repeated multiplication. Take a base, say five, and multiply five by itself six times, then wrap on the twenty-three clock. Five to the sixth power is fifteen thousand, six hundred twenty-five. Divide by twenty-three, and the remainder is eight. So five to the sixth, mod twenty-three, is eight.
+
+[B] Okay. Six in, eight out.
+
+[A] Now here's the question that everything hangs on. I give you the base, five, the clock size, twenty-three, and the answer, eight. Can you tell me the exponent?
+
+[B] I'd just try them. Five once, five twice, five three times, until I hit eight.
+
+[A] And with a clock of twenty-three, that works fine. You'd find it in a few tries. So what happens if the clock has six hundred digits?
+
+[B] I can't try that many exponents. There are too many.
+
+[A] There are more than atoms in the universe. And that's the whole idea. Going forward, raising five to a power on the clock, is fast, even for enormous numbers. Going backward, finding the exponent from the answer, has no known fast method. That's what's called a one-way function: easy one direction, hard the other.
+
+[B] Wait, but you said going forward is fast. Five to the power of some six-hundred-digit number is a huge computation.
+
+[A] Good objection. You don't multiply five by itself that many times. You square, and square again. Five squared, then that squared, then that squared, so each step doubles the exponent. After about two thousand steps you've covered an exponent with six hundred digits. Think of it like folding a piece of paper: forty folds and you've reached the moon, even though you only did forty things.
+
+[B] So the forward direction takes a number of steps about equal to the number of digits, not the size of the number.
+
+[A] Right. Steps grow with the length of the number, not the number itself. While the backward direction, as far as anyone knows, grows with the number itself. That gap is what we'll build on.
+
+[beat]
+
+[A] Now, the paint picture. Imagine you and I each have a bucket, and there's a public can of yellow paint that everyone can see. I secretly pick my own private color, say a dash of red, mix it into yellow, and hand you the mixture, openly, across the room. You do the same with your own secret color, blue, and hand me yours. Everyone in the room sees both mixtures.
+
+[B] Okay. And then?
+
+[A] Then I take your mixture and add my secret red. You take mine and add your secret blue. We both end up with yellow plus red plus blue. Same color, even though we added in different orders. And anyone watching has two mixtures but no way to un-mix paint to pull out my red or your blue.
+
+[B] Because un-mixing is the hard direction.
+
+[A] That's the one-way street, in paint. Now we replace the paint with the clock. Public pieces: the clock size, twenty-three, and the base, five. I pick a secret exponent, six. You pick a secret exponent, fifteen. I send you five to the sixth, mod twenty-three, which we computed, and it's eight. You send me five to the fifteenth, mod twenty-three. Same kind of calculation, and it comes out nineteen.
+
+[B] So the room hears eight and nineteen. And the clock size and the base.
+
+[A] Exactly. Nothing else. Now I take your nineteen and raise it to my secret exponent, six. Nineteen is the same as minus four on this clock, since nineteen plus four is twenty-three. Minus four to the sixth is four thousand ninety-six, and that wraps to two.
+
+[B] And I take your eight and raise it to my fifteen. Eight to the fifteenth.
+
+[A] Walk it. Eight is two cubed.
+
+[B] So eight to the fifteenth is two to the forty-fifth. Hmm. How do I wrap that?
+
+[A] Find a shortcut. What's two to the eleventh?
+
+[B] Two thousand forty-eight. Divide by twenty-three. Twenty-three times eighty-nine is two thousand forty-seven. So it's one.
+
+[A] Right. So every eleven twos is a one on this clock. Forty-five is four elevens, plus one.
+
+[B] So it's one, four times, times a single two. The answer is two.
+
+[A] Two. And I got two. We now share the number two, without ever saying it aloud.
+
+[beat]
+
+[A] Let's pause on why that worked, because it's the part people accept without feeling. My number was five to the fifteenth, then raised to my six. Yours was five to the six, then raised to your fifteen. Both are five to the power of six times fifteen. The order of multiplying exponents doesn't matter, and that's the whole reason the two of us end up in the same place.
+
+[B] So the secret is five to the power of the two exponents multiplied. And the room has five to the one and five to the other, but can't multiply the exponents without knowing them.
+
+[A] Exactly. In other words, each of us builds half of the secret from our own private number, we swap halves in public, and each of us finishes using the half only we know.
+
+[B] But hold on. With a clock of twenty-three, the listener can just try all the exponents and find six, right?
+
+[A] They can. Which is why this is a toy. Real systems use clocks with hundreds of digits, so the trying is out of reach. Quick history: Whitfield Diffie and Martin Hellman published this in nineteen seventy-six, with Ralph Merkle contributing a related idea. And it wasn't a code to hide a message. It was a way for two strangers to agree on a key, a secret number they can then feed into an ordinary fast cipher.
+
+[B] Okay. But that only solves half the problem. Agreeing on a key is nice, but what if I want to send you a message when you're not around?
+
+[A] That's the second idea.
+
+[A] Let me set up the problem with a different picture. A padlock. Suppose I mail you an open padlock, one I made, and I keep the only key. You put your message in a box, snap my padlock shut, and mail it back. Anyone who intercepts it sees a locked box, and a padlock design they already had in hand.
+
+[B] But a padlock that anyone can close and only you can open. Is that actually possible in math?
+
+[A] That's the question Diffie and Hellman posed, without answering. A year later, three people at MIT, Ron Rivest, Adi Shamir and Leonard Adleman, did. It's called RSA, after their initials. And the funny footnote is that a British government cryptographer, Clifford Cocks, had found the same idea in nineteen seventy-three, but it was secret until the nineteen nineties.
+
+[B] So the lock is public. What's the lock actually made of?
+
+[A] Two prime numbers. A prime is a number that divides evenly only by one and itself, like seven or eleven. Pick two big primes, and multiply them. The product is public. The two primes are the private key.
+
+[B] Why does that give you a one-way street?
+
+[A] Because multiplying two primes is easy, and going back is not. Multiply a three-hundred-digit prime by another three-hundred-digit prime, and a laptop does it instantly. Hand someone the six-hundred-digit product, and ask for the two primes. The best known methods would take far longer than the age of the universe.
+
+[B] Easy to multiply, hard to factor.
+
+[A] Right. That's the second one-way street. Now we need the machinery that turns it into a lock and a key. Let me use small numbers so you can follow every step. Take the primes five and eleven. Their product is fifty-five. That's the public clock size. Call it the modulus.
+
+[B] And fifty-five is small enough that I can factor it in my head.
+
+[A] You can, and so the toy has the same weakness as before. Now the second number we need. It's called the totient, and it's a count: how many numbers from one up to fifty-five share no factor with fifty-five. For a product of two primes there's a shortcut. Take each prime, subtract one, and multiply. Four times ten is forty.
+
+[B] Forty. Why do I care about that count?
+
+[A] Here's the reason it's needed, and I'll give the picture first. On this fifty-five clock, if you take a number that shares no factor with fifty-five and multiply it by itself over and over, you eventually come back to one. And a theorem of Euler says that raising it to the power of the totient, here forty, always lands exactly on one. Think of it as a loop of fixed length: walk forty steps around, and you're back at the start.
+
+[B] So any exponent that's a multiple of forty is like not moving at all.
+
+[A] Exactly that. A full lap does nothing. So an exponent of forty-one is the same as an exponent of one. An exponent of eighty-one is also the same as an exponent of one. And that's the trick. We want two exponents that undo each other, a locking exponent and an unlocking exponent, whose product is one more than a whole number of laps.
+
+[B] Like, lock by going three steps, unlock by going twenty-seven, and three times twenty-seven is eighty-one, which is two laps plus one.
+
+[A] You just did it. Three times twenty-seven is eighty-one, which is twice forty, plus one. So the public locking exponent is three, and the private unlocking exponent is twenty-seven. You publish fifty-five and three. You keep twenty-seven.
+
+[B] Okay, let me lock something. A message that's a number. Let's say seven.
+
+[A] Raise seven to the third, mod fifty-five.
+
+[B] Seven cubed is three hundred forty-three. Fifty-five times six is three hundred thirty. So the remainder is thirteen. The locked message is thirteen.
+
+[A] And now I unlock it. Thirteen to the twenty-seventh, mod fifty-five. I'll check it by working in each prime separately, since fifty-five is five times eleven. Mod five, thirteen is three, and the powers of three cycle with length four. Twenty-seven leaves a remainder of three when divided by four. So three cubed, twenty-seven, mod five, is two. Seven mod five is two. Matches.
+
+[B] And mod eleven?
+
+[A] Thirteen is two, mod eleven. Powers of two cycle with length ten, so twenty-seven acts like seven. Two to the seventh is one hundred twenty-eight, and mod eleven that's seven. And seven mod eleven is seven. Matches.
+
+[B] So both match, and that determines the number mod fifty-five. The answer is seven.
+
+[A] Seven. We recovered the message, using only the private exponent.
+
+[beat]
+
+[A] Now, why can't an eavesdropper do the same? They know fifty-five, and three, and thirteen. To compute the unlocking exponent, they'd need the totient, forty. And to get the totient, they need to know the two primes, so they have to factor fifty-five. With big primes, that's the wall.
+
+[B] So the security is that knowing the product doesn't tell you the totient, unless you can factor.
+
+[A] That's the exact claim. In other words, RSA is a lock whose design is public, and whose key can only be cut by someone who knows how the clock size was made.
+
+[B] But is it proven that factoring is hard? Or does nobody know a fast way?
+
+[A] Nobody knows a fast way, and nobody has proven that one doesn't exist. I'd put it this way: it's a bet, one that has held for decades, against some of the best mathematicians alive. And there's a subtlety. It hasn't even been proven that breaking RSA is as hard as factoring. It might be that there's a shortcut that never needs the primes.
+
+[B] That's less comforting than the lock icon suggests.
+
+[A] It's honest. Now, one more thing, so you don't walk away with a wrong picture. What I just showed is called textbook RSA, and nobody uses it raw. It's deterministic: the same message always gives the same locked box, so an attacker can guess messages and check. Real systems add random padding before locking. And in practice, RSA usually just carries a short secret key, which then drives a fast ordinary cipher for the actual data.
+
+[B] So it's the handshake, not the conversation.
+
+[A] Exactly. The slow, clever tools set up the fast, simple one.
+
+[beat]
+
+[B] How big are the real numbers, though? You keep saying hundreds of digits.
+
+[A] A typical RSA modulus today is two thousand forty-eight bits long, which is about six hundred decimal digits. Think of the weak point this way: the attacker's job is to factor, and the best known methods get slower very fast as the number grows, though not quite as badly as trying every possible divisor. That's why the recommended size crept up over the years. Each time computers got faster, the standard moved, the way you buy a thicker chain for a bike you worry about.
+
+[B] So the lock never becomes unbreakable. It just gets expensive enough to not be worth it.
+
+[A] Right. In other words, the security is an economic claim, not a logical one: breaking it costs more than the secret is worth.
+
+[A] Before the coda, one more thing the lock can do, because it's the part that matters most for money. So far the public part locks and the private part unlocks. What happens if you run it backwards?
+
+[B] Lock with the private exponent, unlock with the public one?
+
+[A] Try it with our numbers. Take the message seven, and raise it to the private exponent, twenty-seven, mod fifty-five. The result is some number that, when you raise it to the public exponent, three, gives back seven. Why does that work?
+
+[B] Because three times twenty-seven is the same as twenty-seven times three. Both are one more than a lap. So the order doesn't matter, and either exponent undoes the other.
+
+[A] Exactly. So anyone holding the public exponent can check a number I produced with my private one. And only I could have produced it. That's a digital signature. It doesn't hide anything. It proves who said it.
+
+[B] So it's like a wax seal. Anyone can look at it and see it matches, but only the owner of the stamp could have pressed it.
+
+[A] Good picture. Every software update, every secure website certificate, and every signed transaction in a system like Bitcoin leans on that move. One caveat: Bitcoin uses a cousin built on a different one-way street, curves instead of a plain clock. Same pattern, different arithmetic.
+
+[B] And I'm guessing real systems sign a short fingerprint of the message, not the whole thing.
+
+[A] Right, a hash of it, which is a fixed-size fingerprint that changes completely if even one letter changes. That's a topic for another day.
+
+[beat]
+
+[A] Third part. The coda: what breaks all of this. Both one-way streets, the clock exponent and the product of two primes, rest on a single assumption: that no fast method exists to run them backward on an ordinary computer. In nineteen ninety-four, Peter Shor showed that a quantum computer, a machine that manipulates quantum states and so can in a sense explore many possibilities at once, could factor large numbers and solve the clock-exponent problem quickly.
+
+[B] Quickly meaning what? Like, minutes?
+
+[A] Quickly meaning the steps grow gently with the number of digits, instead of exploding. In principle, hours or less, on a large enough machine. And that qualifier is the whole story. As of today, nobody has built a quantum computer anywhere near large or stable enough to run it on keys of real size. Estimates I've seen say you'd need millions of reliable components, and today's machines are far from that. I don't know when, or whether, we get there.
+
+[B] So why does anyone care now?
+
+[A] Because of harvest now, decrypt later. An adversary can record encrypted traffic today and store it. If a big quantum machine arrives in fifteen years, they unlock it then. If your secret needs to stay secret for twenty years, the clock is already running.
+
+[B] That's a sharp point. What's the fix?
+
+[A] A new family of one-way streets that, as far as anyone knows, quantum computers don't speed up. One leading approach is based on lattices, which are grids of points in very high dimensions, where finding the nearest grid point to a given spot is hard. In twenty-twenty-four the United States standards body, NIST, published its first standards for these, including a key-exchange method called ML-KEM. Browsers and big services have already begun rolling it out.
+
+[B] So it's the same story. Find something easy forward, hard backward, and build on it.
+
+[A] That's the pattern. Different clock, same street.
+
+[beat]
+
+[A] Time for the recap. Give me your version in plain words.
+
+[B] Okay. A one-way function is something easy to compute and very hard to undo. Raising a number to a power on a clock is one. Multiplying two big primes is another. Diffie-Hellman uses the clock one: each person picks a private exponent, sends the public result, and then both raise the other's result to their own exponent. They land on the same number because the order of multiplying exponents doesn't matter.
+
+[A] Right. One sharpening: the room hears the results, but undoing them means finding the exponent, which is the hard direction. Keep going.
+
+[B] RSA uses the primes. The public part is the product of two primes and a locking exponent. The private part is the unlocking exponent, which you can only work out if you know the totient, and that needs the primes. It works because a full lap of the totient does nothing, so the two exponents multiply to one more than a lap. And quantum computers break both, in theory, which is why people are switching to lattice-based methods.
+
+[A] That's correct, with one sharper point. Quantum computers break these only if they get big and reliable enough, and nobody knows when that happens. The switch is happening now because of data harvested today.
+
+[B] Okay. Easy to do, hard to undo, public lock, private key.
+
+[beat]
+
+[A] And that's the whole picture. Now the quiz. Five questions. Answer them in your own words, and focus on the why.
+
+[A] Question one. In the paint picture, why can two people end up with the same final color even though they mixed in a different order, and what makes the observer in the room unable to copy them?
+
+[A] Question two. Raising a number to a huge power on a clock is fast, but finding the exponent from the answer is hard. Why is the forward direction fast, and what does that have to do with the number of digits rather than the size of the number?
+
+[A] Question three. In the RSA example, why does raising the message to the locking exponent and then to the unlocking exponent give back the original message? Use the idea of laps around the clock.
+
+[A] Question four. Why does an eavesdropper who knows the public modulus, the locking exponent and the locked message still fail to find the unlocking exponent, and what single piece of information would let them succeed?
+
+[A] Question five. Why does a quantum computer threaten both Diffie-Hellman and RSA, and why is data recorded today already at risk even though no such machine exists yet?

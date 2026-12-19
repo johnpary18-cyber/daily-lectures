@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AM 006. Locks Everyone Can See: Diffie-Hellman, RSA and the Quantum Threat</title>
+      <description>How clock arithmetic gives a one-way street, letting two strangers agree on a secret in public (Diffie-Hellman), and how multiplying two primes gives RSA, a lock anyone can close and only the key holder can open. Then digital signatures and why quantum computers threaten both.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the paint picture, why can two people end up with the same final color even though they mixed in a different order, and what makes the observer in the room unable to copy them?
+2. Raising a number to a huge power on a clock is fast, but finding the exponent from the answer is hard. Why is the forward direction fast, and what does that have to do with the number of digits rather than the size of the number?
+3. In the RSA example, why does raising the message to the locking exponent and then to the unlocking exponent give back the original message? Use the idea of laps around the clock.
+4. Why does an eavesdropper who knows the public modulus, the locking exponent and the locked message still fail to find the unlocking exponent, and what single piece of information would let them succeed?
+5. Why does a quantum computer threaten both Diffie-Hellman and RSA, and why is data recorded today already at risk even though no such machine exists yet?</description>
+      <itunes:summary>How clock arithmetic gives a one-way street, letting two strangers agree on a secret in public (Diffie-Hellman), and how multiplying two primes gives RSA, a lock anyone can close and only the key holder can open. Then digital signatures and why quantum computers threaten both.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the paint picture, why can two people end up with the same final color even though they mixed in a different order, and what makes the observer in the room unable to copy them?
+2. Raising a number to a huge power on a clock is fast, but finding the exponent from the answer is hard. Why is the forward direction fast, and what does that have to do with the number of digits rather than the size of the number?
+3. In the RSA example, why does raising the message to the locking exponent and then to the unlocking exponent give back the original message? Use the idea of laps around the clock.
+4. Why does an eavesdropper who knows the public modulus, the locking exponent and the locked message still fail to find the unlocking exponent, and what single piece of information would let them succeed?
+5. Why does a quantum computer threaten both Diffie-Hellman and RSA, and why is data recorded today already at risk even though no such machine exists yet?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/006-public-key-crypto.mp3" length="7424589" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-006-public-key-crypto</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>00:20:37</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+    </item>
+    <item>
       <title>PM 005. Oil at Negative Thirty-Eight Dollars</title>
       <description>Why the price of oil for later is capped by today's price plus the cost of storage, and why a futures contract on its last day is a duty to take real barrels. Together they explain how the May 2020 WTI contract went below zero.
 

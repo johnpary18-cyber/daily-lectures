@@ -30,3 +30,4 @@ Add new topics here as they come up.
 | 3 | 2026-12-17 | afternoon | How the Fed enforces its rate: interest on reserves as a floor, reverse repo, the corridor, and the September 2019 repo spike (economics and money lane) | pending | |
 | 4 | 2026-12-18 | morning | Black-Scholes: option price as the cost of a replicating portfolio, delta hedging, the equation, implied volatility and the 1987 smile | pending | |
 | 5 | 2026-12-18 | afternoon | Negative oil, April 2020: cost of carry and contango, futures as a duty to take delivery, Cushing storage (markets and energy lane) | pending | |
+| 6 | 2026-12-19 | morning | Public-key cryptography: clock arithmetic as a one-way street, Diffie-Hellman, RSA, signatures, quantum threat | pending | |

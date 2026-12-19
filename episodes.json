@@ -73,5 +73,20 @@
    "In the worked example, the oil is worth twenty dollars next month but the only tank available costs sixty. What price would the holder accept to take the contract, and why does that number come out negative?",
    "On that same Monday, the contract for May was far below zero while the contract for June was around twenty dollars. Why did the ceiling rule from the first idea stop working for May, and why could a buyer with a futures position lose more than they put down?"
   ]
+ },
+ {
+  "number": 6,
+  "slug": "006-public-key-crypto",
+  "title": "Locks Everyone Can See: Diffie-Hellman, RSA and the Quantum Threat",
+  "series": "morning",
+  "date": "2026-12-19",
+  "summary": "How clock arithmetic gives a one-way street, letting two strangers agree on a secret in public (Diffie-Hellman), and how multiplying two primes gives RSA, a lock anyone can close and only the key holder can open. Then digital signatures and why quantum computers threaten both.",
+  "questions": [
+   "In the paint picture, why can two people end up with the same final color even though they mixed in a different order, and what makes the observer in the room unable to copy them?",
+   "Raising a number to a huge power on a clock is fast, but finding the exponent from the answer is hard. Why is the forward direction fast, and what does that have to do with the number of digits rather than the size of the number?",
+   "In the RSA example, why does raising the message to the locking exponent and then to the unlocking exponent give back the original message? Use the idea of laps around the clock.",
+   "Why does an eavesdropper who knows the public modulus, the locking exponent and the locked message still fail to find the unlocking exponent, and what single piece of information would let them succeed?",
+   "Why does a quantum computer threaten both Diffie-Hellman and RSA, and why is data recorded today already at risk even though no such machine exists yet?"
+  ]
  }
 ]
