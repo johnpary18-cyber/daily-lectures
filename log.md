@@ -33,3 +33,4 @@ Add new topics here as they come up.
 | 6 | 2026-12-19 | morning | Public-key cryptography: clock arithmetic as a one-way street, Diffie-Hellman, RSA, signatures, quantum threat | pending | |
 | 7 | 2026-12-19 | afternoon | Chapter 11 and the absolute priority rule: the creditor stampede and automatic stay, the bucket waterfall, plans, class votes and cramdown, equity as a call option, Jevic (law of money lane) | pending | |
 | 8 | 2026-12-20 | morning | The fast Fourier transform: polynomial multiplication in value form, roots of unity folding under squaring, divide and conquer to n log n, padding and wraparound, convolution in credit risk and option pricing | pending | |
+| 9 | 2026-12-20 | afternoon | Who really pays: tax incidence and tariffs (elasticity and the wedge, small vs large country, 2018-19 pass-through, washers and dryers; economics lane) | pending | |

@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>PM 009. Who Really Pays: Tax Incidence and Tariffs</title>
+      <description>A tax is a wedge, and the split between buyers and sellers is set by who can walk away (elasticity), not by who writes the check. Then tariffs: small versus large buyers, and what the 2018 to 2019 US tariffs did to prices, including washers and dryers.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A tax is placed on a product. Why does the final split between buyers and sellers not depend on whether the law says the buyer or the seller sends the payment, and what does decide the split?
+2. Suppose buyers of a product are very sensitive to price and sellers are not. Who bears most of a new tax on that product, and why? Explain using the idea of who can walk away.
+3. Why does a small country that imposes a tariff end up with its own buyers bearing all of it, while a very large buyer might get foreign exporters to bear part? What does the exporter's alternative have to do with it?
+4. Why does a tax cause deadweight loss, and why does doubling the tax more than double the loss? Describe what happens to the trades that no longer take place.
+5. In the washing machine example, why did the price of dryers rise even though dryers were not taxed? What does this say about who gains and who loses from a tariff on a competing product?</description>
+      <itunes:summary>A tax is a wedge, and the split between buyers and sellers is set by who can walk away (elasticity), not by who writes the check. Then tariffs: small versus large buyers, and what the 2018 to 2019 US tariffs did to prices, including washers and dryers.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. A tax is placed on a product. Why does the final split between buyers and sellers not depend on whether the law says the buyer or the seller sends the payment, and what does decide the split?
+2. Suppose buyers of a product are very sensitive to price and sellers are not. Who bears most of a new tax on that product, and why? Explain using the idea of who can walk away.
+3. Why does a small country that imposes a tariff end up with its own buyers bearing all of it, while a very large buyer might get foreign exporters to bear part? What does the exporter's alternative have to do with it?
+4. Why does a tax cause deadweight loss, and why does doubling the tax more than double the loss? Describe what happens to the trades that no longer take place.
+5. In the washing machine example, why did the price of dryers rise even though dryers were not taxed? What does this say about who gains and who loses from a tariff on a competing product?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/009-tariff-incidence.mp3" length="8213277" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-009-tariff-incidence</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:22:48</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+    </item>
+    <item>
       <title>AM 008. Folding the Circle: The Fast Fourier Transform</title>
       <description>Why multiplying polynomials is cheap in value form, how evenly spaced points on a circle fold in half when squared so the conversion becomes a repeated halving, and why that turns a trillion steps into twenty million. Ends with convolution in credit risk and option pricing.
 

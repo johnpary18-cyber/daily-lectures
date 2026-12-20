@@ -1,0 +1,255 @@
+[A] When a tariff gets announced, the news usually says some country will be "paying" it. But a tariff is collected in a very specific place. A ship docks, a customs officer looks at the paperwork, and the company that imported the goods hands the government a check. That company is American, or German, or whatever the importing country is. So who pays?
+
+[B] The importer. You just said so.
+
+[A] The importer writes the check. That's the legal answer. The economic answer, meaning who actually ends up poorer because of the tax, can be completely different. And economists have a name for the gap between the two.
+
+[B] Which is?
+
+[A] Incidence. Tax incidence just means who really bears the cost of a tax, as opposed to who sends in the payment. And the surprising result is that the person who writes the check often has very little to do with it.
+
+[beat]
+
+[A] So here's the plan. Two ideas today, and I'll build each one slowly. First, the core idea of incidence, using a tug of war: why a tax gets split between buyers and sellers, and what decides the split. Second, we take that and apply it to tariffs specifically, where there's an extra twist, because a country is a very large buyer. Then we'll look at what actually happened to prices in the American tariffs of twenty eighteen and twenty nineteen. I'm not going to throw jargon at you. Each term gets a plain meaning when it first shows up. And there are five questions at the end.
+
+[B] And you're not telling us whether tariffs are good.
+
+[A] No. That's a different question, with real arguments on both sides, and I'll lay those out near the end. Today is about mechanics. Who bears the cost, and why.
+
+[B] Okay. Start with the tug of war.
+
+[A] Right. Picture a tug of war over a rope, except the rope is a tax. On one side, the people buying a product. On the other, the people selling it. The tax shows up, and someone has to take the hit. Who loses the tug of war?
+
+[B] Whoever's weaker.
+
+[A] Close. But weaker in a very particular way. The loser is the side that has the harder time walking away. Think about it with a gas station on a desert highway. The nearest other station is two hours back. A tax gets added to every gallon. Who eats it?
+
+[B] The drivers. They can't go anywhere.
+
+[A] Right, because the alternative to paying is running out of fuel in the desert. Now flip it. A farmers market, twenty identical stands selling tomatoes, and a tax is slapped on every sale. Each farmer is one of twenty. If one farmer raised the price by the full tax, every customer would just walk ten feet.
+
+[B] So the farmers eat it.
+
+[A] Mostly, yes. The side that can easily leave, because they have good alternatives, doesn't bear the cost. The side that's stuck does. That's the whole intuition, and I want you to hold onto it. It isn't about who sends the check. It's about who has options.
+
+[B] Okay, but that's two stories. Is there a way to measure it?
+
+[A] There is, and that's where the precise version comes in. But first I want to show you what the tax actually does to a market, with numbers, because once you see the picture the formula is almost an afterthought.
+
+[B] Fine. Numbers.
+
+[A] Say a certain kind of steel bolt sells for a dollar a piece, and a hundred million of them sell each year. That's the starting point, the market with no tax. The dollar is the price where the number of bolts buyers want exactly matches the number sellers want to make. Economists call that the equilibrium, a fancy word for the resting point where nobody wants to change what they're doing.
+
+[B] And then the tax arrives.
+
+[A] A tax of ten cents per bolt, charged to the seller at the border. Now, think about what the seller experiences. They sell a bolt for some price, and then ten cents goes to the government. So from the seller's point of view, every price is ten cents worse than it looks. The tax drives a wedge between two numbers: what the buyer pays and what the seller keeps.
+
+[B] So the buyer pays more and the seller keeps less.
+
+[A] That's the wedge. The buyer's price goes up by something, the seller's take-home goes down by something, and those two somethings add up to exactly ten cents. The only question is how the ten cents splits.
+
+[B] Because the sellers can't just add ten cents to the sticker price.
+
+[A] They can try. But if they do, buyers buy fewer bolts, and the sellers lose sales. So the sellers have to weigh it. Raise the price a lot and lose customers, or raise it a little and absorb the tax themselves. And how that tradeoff goes depends on exactly the thing from the farmers market: how easily each side can walk away.
+
+[B] So how do you put a number on how easily someone walks away?
+
+[A] This is the key term of the whole episode, so I'll slow down. It's called elasticity. Elasticity means how much the amount you buy, or sell, changes when the price changes. Think of a rubber band. A very stretchy rubber band gives a lot when you pull on it. A stiff one barely moves. Demand elasticity asks, if the price goes up ten percent, how many percent fewer do buyers purchase? Supply elasticity asks, if the price goes up ten percent, how many percent more do sellers produce?
+
+[B] Okay, so elastic means stretchy. They respond a lot.
+
+[A] And inelastic means stiff. They barely respond. Salt is inelastic: if salt gets twenty percent more expensive, almost nobody buys much less salt. A particular brand of cereal is elastic: if it's twenty percent more expensive, a lot of people switch brands.
+
+[B] So elastic means they can walk away.
+
+[A] Exactly. Now, here's the picture that connects it. The side with the stiffer response, the one that's less elastic, takes more of the tax. Let me put that as a number, then I'll say it again in words. Suppose the elasticity of demand is one, meaning a ten percent price rise cuts purchases about ten percent. And suppose the elasticity of supply is three, meaning a ten percent price rise makes sellers want to make thirty percent more. The share of the tax that buyers bear is the elasticity of supply, divided by the sum of the elasticity of supply and the elasticity of demand.
+
+[B] Three over three plus one.
+
+[A] Three over four. Seventy five percent. So of the ten cents, buyers bear seven and a half, and sellers bear two and a half.
+
+[B] Wait. Why do the sellers, who have more flexibility, bear less?
+
+[A] Because supply being elastic means sellers can walk away easily. They're the stretchy side. If the price they keep drops, they just make a lot fewer bolts, or move their factory capacity to something else. They can threaten to leave, and that threat is what pushes the cost onto the buyers.
+
+[B] Okay. So the one who can threaten to leave wins.
+
+[A] Right. In other words, a tax lands hardest on whichever side finds it harder to change its behavior.
+
+[beat]
+
+[B] Let me try to say it back. The tax makes a wedge. Both sides get hurt a bit. But the side that can't easily switch gets hurt more.
+
+[A] That's it. And notice what's not in that sentence. Who writes the check.
+
+[B] Right. It doesn't matter if the importer sends the money.
+
+[A] Not at all, and this is one of the cleanest results in economics. If the law says sellers pay the ten cents, or the law says buyers pay the ten cents, the final prices end up exactly the same. The sticker price might be labeled differently, but the buyer ends up paying about seven and a half cents more and the seller about two and a half cents less. Why? Because the market adjusts until the wedge is in the right place.
+
+[B] That feels wrong. If I'm made to hand over the money, I'm the one who's out the money.
+
+[A] That's the intuition most people have, and it's tempting. So here's a way to see it. Suppose the law says buyers pay the ten cents. Now a buyer thinks, "a bolt costs me the sticker price plus ten cents, so I'll only pay the seller a lot less than before." Every buyer thinks that. So the price sellers can get drops. And the total outlay for buyers, sticker plus tax, ends up in the same place as before. The market undoes the label.
+
+[B] Huh. So the label is basically decoration.
+
+[A] For who bears the cost, yes. The label matters for other things, like how easy the tax is to collect. But not for the economics of who is poorer.
+
+[beat]
+
+[A] Before we move on, one more thing the wedge does, because it matters for tariffs. When the tax goes in, the number of bolts sold falls. Maybe from a hundred million down to ninety million. Those ten million bolts that no longer get traded were trades that would have made both sides better off. The buyer valued the bolt at a bit more than the price, the seller could make it for a bit less, and now the tax makes that trade not worth it.
+
+[B] So the government gets the ten cents on the ninety million that still sell.
+
+[A] Nine million dollars. Right. And the lost ten million trades are a pure loss. Nobody gets that value, not the government, not the buyer, not the seller. Economists call it deadweight loss. Deadweight means dead: it's value that simply vanishes.
+
+[B] How big is it?
+
+[A] Small for a small tax, and it grows faster than the tax does. A tax twice as large causes roughly four times as much of this vanished value. That's why economists usually prefer a low tax on a broad base to a high tax on one thing. But that's a side note. The main idea is the split.
+
+[B] Okay. That's idea one.
+
+[A] Idea one. The tax is a wedge, the cost gets split, and the split is decided by who can walk away, not by who writes the check. Now, tariffs.
+
+[B] What's different about a tariff? It's a tax on bolts. Same thing.
+
+[A] Almost the same. The twist is who the sellers are and who the buyers are. In the bolt example, I treated the market as one pool. But a tariff is a tax charged on goods crossing a border. So the sellers are foreign producers, and the buyers are domestic. And there are really two layers of buyers and sellers to think about.
+
+[B] Two layers.
+
+[A] Layer one: the foreign exporter, selling to a domestic importer. The exporter is the seller, the importer is the buyer. The tariff is paid at the border by the importer, but it's split between those two according to elasticities, the same tug of war. Layer two: the importer, who then sells the goods inside the country to businesses and shoppers. Again the cost is split, this time between the importer and the people downstream.
+
+[B] So the tax can get passed along, link by link.
+
+[A] Like a hot potato. And we're about to look at the first link, because that's where one of the most interesting ideas in trade comes from. It depends on how big the country is.
+
+[B] Big how?
+
+[A] Big as a buyer. Start with a small country. Think of a tiny island buying bolts on the world market. The world price of bolts is a dollar, set by the entire planet. Our island is so small that if it stopped buying bolts altogether, the world price wouldn't budge. So what does a foreign exporter do if the island puts a tariff on?
+
+[B] Sell somewhere else.
+
+[A] Right. They can just ship to the rest of the world at a dollar. They have an unlimited alternative. So the exporter says, take it or leave it, a dollar. That means the whole tariff is paid by the island's own buyers. In our terms, the exporter's supply to that island is infinitely elastic: they can walk away at no cost.
+
+[B] And then a big country is different.
+
+[A] Because a big country is a big chunk of the world's demand. If the country is a big enough buyer of something, a foreign exporter can't just walk away, because there isn't an equally good customer elsewhere. Imagine a producer of a specialized machine whose largest customer is that country. If the country adds a tariff, the producer has to choose. Lose a huge share of sales, or cut their own price to make up for part of the tariff.
+
+[B] So the exporter eats some of it.
+
+[A] And that's the twist. The foreign side pays part of the tariff, the cost shifts abroad, and the importing country gets a better deal on what it buys, in the sense that the price excluding the tariff goes down. Economists call this a terms of trade gain. Terms of trade just means the price of what you export compared with the price of what you import. If your import prices fall, your terms of trade improve.
+
+[B] So a big country can make foreigners pay.
+
+[A] In principle. And there's actually a classic result that says there's an optimal tariff, one that balances this gain against the deadweight loss. A tariff that makes foreigners cut their prices a bit, while only shrinking trade a little. Economists have known this for over a century. But the catch comes right after.
+
+[B] Which is?
+
+[A] The gain exists only if foreign exporters really do cut their prices. And if they don't, you get all of the loss and none of the gain. Also, the other country can respond with its own tariff, and then both sides are worse off. So the theory says a big country has the option. Whether it works is an empirical question. Did exporters lower prices or not?
+
+[B] And that's what happened with the twenty eighteen tariffs.
+
+[A] That's the test. And it's a good one, because it was a big, sudden, well documented episode.
+
+[beat]
+
+[A] So let me set it up. In twenty eighteen and twenty nineteen the United States raised tariffs on a large amount of imports, most prominently from China, but also on steel and aluminum from many countries, and on washing machines and solar panels earlier. Several research teams then went through the data. And the question was exactly the one we just built. When the tariff went on, did the price that foreign exporters charged at the border fall, which would mean foreigners were paying, or did it stay the same, which would mean American buyers were paying?
+
+[B] How do you measure that? You'd need the price before the tariff.
+
+[A] The customs data. Every import has a record of its value before the tariff gets added. So you can see whether the pre-tariff price changed. That's what makes this clean. The researchers could literally watch the exporter's price.
+
+[B] And?
+
+[A] One well known paper by Mary Amiti, Stephen Redding and David Weinstein found that the pre-tariff prices barely moved. In plain words, foreign exporters mostly did not cut their prices. So the tariff showed up almost one for one in what American importers paid. A second paper, by Pablo Fajgelbaum and coauthors, reached a very similar conclusion about the early rounds of tariffs.
+
+[B] So in theory the United States was a big buyer, but in practice...
+
+[A] In practice, for these goods in this period, the exporters held their prices. That's what the data says. In our language, the foreign supply was elastic enough, or alternatives existed, that exporters didn't have to bear it. There's a lot of detail and I'm sure some products were different, but that's the general finding, and it's become the standard reading.
+
+[B] I'm going to push back. A tariff is a few percent, an exporter's price could have moved a little and that's not noise.
+
+[A] It's a fair challenge, and the answer is that in some cases they did find small foreign price cuts, and other researchers disagree about size. I'd say the weight of the evidence is that the pass-through was high. High pass-through just means most of the tariff showed up in the price the importer paid. But I won't pretend it's a closed case. Something like currency movements also muddied the picture. China's currency weakened during that period, which made Chinese goods cheaper in dollars and could look like an exporter cutting prices when it was really an exchange rate.
+
+[B] So some of the foreign side's share came through the exchange rate, not through the exporters.
+
+[A] Possibly, yes. And that's a good example of why these studies are hard.
+
+[beat]
+
+[A] Now the second link. The importer got a higher cost. Did the shoppers see it?
+
+[B] Presumably they pay more.
+
+[A] That's the intuition. And here the evidence is more mixed. A study of washing machines is the best example, because the tariff was narrow and clean. Three economists, Aaron Flaaen, Ali Hortaçsu and Felix Tintelnot, looked at the tariffs on washing machines in twenty eighteen. Washing machine prices rose about twelve percent. And there's a surprise in the data too.
+
+[B] Dryers?
+
+[A] Dryers. Dryers weren't taxed, but their prices rose by about the same amount, because people buy washers and dryers as a pair, and the companies selling them saw they could raise prices on both. So the tariff didn't just raise the price of the taxed product. It raised the price of a product it didn't touch.
+
+[B] Why would the dryer makers do that? Nobody forced them.
+
+[A] Because the competition got weaker. When the imported washers get more expensive, the domestic makers face less pressure. They don't have to match the lower import price anymore. So they raise their own prices. And dryers go along with them, since they're sold as a set.
+
+[B] So the tariff is a gift to domestic producers.
+
+[A] It's a transfer to them. And this is the part of the picture people often skip. A tariff has three kinds of winners and losers. The government collects revenue on what still gets imported. Domestic producers get to raise prices on what they sell, because the competition got more expensive. And domestic buyers pay for both of those. That's why the washing machine study found that the cost per job created was very high. I'm fairly sure the headline number was several hundred thousand dollars per job, in higher prices to shoppers, for each manufacturing job added. I'd treat the exact figure loosely. But the logic is the point.
+
+[B] And the other side of it?
+
+[A] The arguments for tariffs aren't really about the price at the register. One argument is that you want industries at home for national security reasons, like steel for defense, and you accept a higher price for that. Another is leverage: use the threat of tariffs to bargain for better terms. A third is jobs concentrated in specific towns, where the loss from imports was real and the gains from cheap goods are spread thin. Critics reply that the same money could support those towns more directly, that retaliation hurts exporters, and that the costs of tariffs are in practice paid by households and businesses buying inputs. I'm going to leave it there. The mechanics are what I can tell you with confidence.
+
+[B] So the economic result is that who pays depends on who can walk away. And at the border, exporters could.
+
+[A] And apparently they mostly didn't have to. Their price held, so the tariff landed on the importers, and then partly on the shoppers.
+
+[beat]
+
+[B] Okay. I want to make sure I have the whole chain. Can I say it?
+
+[A] Go for it.
+
+[B] A tariff is a wedge. The cost splits based on who can walk away, not who writes the check. At the border, it's the exporter versus the importer. If the country is big, the exporter might have to cut the price. But in twenty eighteen they mostly didn't, so importers paid, and some of that got passed to shoppers.
+
+[A] That's right. Let me sharpen one piece. When you say importers paid and passed it on, remember that how much got passed on depends on the same tug of war again, at the next link. For a product with lots of substitutes, an importer can't raise prices without losing sales, so the importer eats more of it. For a product shoppers really need, the importer passes more along. It's the same rule, applied link after link.
+
+[B] So it's one idea, repeated.
+
+[A] Repeated at every handoff. That's what I'd want you to carry out of here.
+
+[beat]
+
+[A] One more thing, and it's an objection you might have raised. I said the label doesn't matter, that it doesn't matter who legally pays. Someone might push back and say, but surely it matters in practice.
+
+[B] I was about to. A seller who has to pay the tax up front has a cash flow problem. A buyer who gets a bill later doesn't.
+
+[A] Good. So there are real frictions, and they matter in the short run. Companies with thin margins can be squeezed hard right when the tax lands. But over a longer period, and this is the claim, the prices adjust until the split matches the elasticities. The label is a short run detail. The elasticities are the long run answer.
+
+[B] Okay. That's honest.
+
+[A] Let me also say what we did not cover. We left out retaliation, where the other side imposes tariffs on your exports, and we left out how a tariff can encourage exporters to reroute through a third country. Those are real, but they come on top of the core idea.
+
+[B] And the exchange rate part?
+
+[A] A stronger dollar can offset some of a tariff's effect on prices, because it makes all imports cheaper. That's one reason a tariff doesn't map neatly into a price increase. It's another layer. But the core picture holds.
+
+[beat]
+
+[A] Time for the recap. Give it a go.
+
+[B] Okay. A tax is a wedge between what buyers pay and what sellers keep. The split depends on elasticity, which is how easily each side can switch. The one with fewer options pays more. Who legally writes the check doesn't matter. Tariffs are the same, with exporters as sellers and importers as buyers. In twenty eighteen, exporters mostly didn't cut prices, so buyers inside the country bore most of it, and domestic producers raised their prices too.
+
+[A] That's very good. One correction. You said the one with fewer options pays more, and that's right, but I'd add one word: it's the side whose behavior responds less to price. Fewer options is the usual reason, but a person who simply doesn't care about price, like someone who must have a medicine, behaves the same way. And one addition. A big buyer can sometimes push the cost onto sellers, but whether it works is an empirical question, and in this episode's evidence, mostly it didn't.
+
+[B] Responds less to price. Got it.
+
+[A] Okay. Five questions. Take your time, say your answers out loud, and you can reply here in this session when you're ready.
+
+[A] Question one. A tax is placed on a product. Explain why the final split between buyers and sellers does not depend on whether the law says the buyer or the seller sends the payment, and what does decide the split.
+
+[A] Question two. Suppose buyers of a product are very sensitive to price, and sellers are not. Who bears most of a new tax on that product, and why? Explain it using the idea of who can walk away.
+
+[A] Question three. Why does a small country that imposes a tariff end up with its own buyers bearing all of it, while a very large buyer might get foreign exporters to bear part? What does the foreign exporter's alternative have to do with it?
+
+[A] Question four. Why does a tax cause deadweight loss, and why does doubling the tax more than double the loss? Describe what happens to the trades that no longer take place.
+
+[A] Question five. In the washing machine example, why did the price of dryers rise even though dryers were not taxed? What does this tell you about who gains and who loses from a tariff on a competing product?
