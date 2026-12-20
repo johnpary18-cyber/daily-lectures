@@ -103,5 +103,20 @@
       "Why is a share of stock in a heavily indebted company like a call option on the company's value, and why does that make shareholders want a risky project even when it creates no value on average?",
       "In the Jevic case, why did the settlement violate the priority rule, and why did the Supreme Court enforce the rule even though enforcing it might not have put money in the drivers' pockets?"
     ]
+  },
+  {
+    "number": 8,
+    "slug": "008-fft",
+    "title": "Folding the Circle: The Fast Fourier Transform",
+    "series": "morning",
+    "date": "2026-12-20",
+    "summary": "Why multiplying polynomials is cheap in value form, how evenly spaced points on a circle fold in half when squared so the conversion becomes a repeated halving, and why that turns a trillion steps into twenty million. Ends with convolution in credit risk and option pricing.",
+    "questions": [
+      "Why is multiplying two polynomials cheap when they are written as values at points, but expensive when they are written as coefficients? And why does a list of points fully describe a polynomial only if you have enough of them?",
+      "Why doesn't simply picking any convenient points make the conversion fast? What is special about points spaced evenly around a circle when you square them?",
+      "In the example with one plus two x plus three x squared plus four x cubed, why do the inputs one and negative one give two answers for the price of one set of sub-answers? Explain using the even and odd split.",
+      "Why does the total work come out as the number of points times the number of halvings, rather than the number of points squared? Describe what happens at each level of the splitting.",
+      "Why do we pad the inputs with zero coefficients before transforming, and what goes wrong if we use too few points? Use the idea of laps around the circle.\n"
+    ]
   }
 ]

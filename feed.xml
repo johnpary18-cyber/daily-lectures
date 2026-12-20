@@ -11,6 +11,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AM 008. Folding the Circle: The Fast Fourier Transform</title>
+      <description>Why multiplying polynomials is cheap in value form, how evenly spaced points on a circle fold in half when squared so the conversion becomes a repeated halving, and why that turns a trillion steps into twenty million. Ends with convolution in credit risk and option pricing.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Why is multiplying two polynomials cheap when they are written as values at points, but expensive when they are written as coefficients? And why does a list of points fully describe a polynomial only if you have enough of them?
+2. Why doesn't simply picking any convenient points make the conversion fast? What is special about points spaced evenly around a circle when you square them?
+3. In the example with one plus two x plus three x squared plus four x cubed, why do the inputs one and negative one give two answers for the price of one set of sub-answers? Explain using the even and odd split.
+4. Why does the total work come out as the number of points times the number of halvings, rather than the number of points squared? Describe what happens at each level of the splitting.
+5. Why do we pad the inputs with zero coefficients before transforming, and what goes wrong if we use too few points? Use the idea of laps around the circle.
+</description>
+      <itunes:summary>Why multiplying polynomials is cheap in value form, how evenly spaced points on a circle fold in half when squared so the conversion becomes a repeated halving, and why that turns a trillion steps into twenty million. Ends with convolution in credit risk and option pricing.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Why is multiplying two polynomials cheap when they are written as values at points, but expensive when they are written as coefficients? And why does a list of points fully describe a polynomial only if you have enough of them?
+2. Why doesn't simply picking any convenient points make the conversion fast? What is special about points spaced evenly around a circle when you square them?
+3. In the example with one plus two x plus three x squared plus four x cubed, why do the inputs one and negative one give two answers for the price of one set of sub-answers? Explain using the even and odd split.
+4. Why does the total work come out as the number of points times the number of halvings, rather than the number of points squared? Describe what happens at each level of the splitting.
+5. Why do we pad the inputs with zero coefficients before transforming, and what goes wrong if we use too few points? Use the idea of laps around the circle.
+</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/008-fft.mp3" length="7617405" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-008-fft</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>00:21:09</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+    </item>
+    <item>
       <title>PM 007. Buckets Under a Tap: Chapter 11, the Absolute Priority Rule and Jevic</title>
       <description>Why bankruptcy exists (a stampede of creditors destroys value), how a ranked waterfall of claims divides what is left, how plans, class votes and cramdown work, and why shareholders in a failing firm hold a call option and want risk. Ends with the Jevic case, where the Supreme Court enforced priority.
 

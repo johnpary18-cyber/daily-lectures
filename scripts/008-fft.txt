@@ -1,0 +1,247 @@
+[A] Here's a number problem. Take two numbers, each with a million digits, and multiply them the way you learned in school. Every digit of the top number meets every digit of the bottom number. That's a million times a million, a trillion little multiplications. A laptop would grind on that for a long while.
+
+[B] A trillion. Okay, so don't do it the school way.
+
+[A] Right. There's a method that does the same job in about twenty million steps. Fifty thousand times less work, and the answer is exactly the same. Today is how that works.
+
+[B] And it's not just for giant numbers, I assume.
+
+[A] No. The same trick runs your phone's audio, JPEG images, wireless signals, and a surprising amount of finance. It's called the fast Fourier transform, and it may be the most useful algorithm of the twentieth century.
+
+[beat]
+
+[A] So here's the roadmap. I'm not going to throw jargon at you. Each piece gets a plain meaning the first time it shows up, and a picture before any formula. Two ideas, built slowly. First, a different way of writing down a curve, so that multiplying becomes cheap. Second, a clever choice of points on a circle that makes switching between the two ways cheap too. Then a short stretch on where this shows up in finance. And five questions at the end.
+
+[B] Two ideas, a finance stretch, five questions. Go.
+
+[A] Let's start with what we're actually multiplying. A polynomial is just a sum of powers of a variable, each with a number in front. Like one plus two times x. The numbers in front are called coefficients. And the reason this matters for big integers is that a number is secretly a polynomial: the digits are the coefficients, and x is ten.
+
+[B] So one hundred twenty-three is one, plus two times ten, plus three times ten squared.
+
+[A] Exactly, read backwards. So multiplying numbers and multiplying polynomials are the same problem, give or take carrying. Let's multiply the simplest pair. One plus two x, times three plus four x. Walk it for me.
+
+[B] One times three is three. Then one times four x, and two x times three, that's four x plus six x, ten x. And two x times four x is eight x squared. So three, plus ten x, plus eight x squared.
+
+[A] Good. Now count the work. Every coefficient in the first met every coefficient in the second. Two times two, four multiplications. With a thousand coefficients each, a million multiplications. With a million each, a trillion. The work grows as the square of the size.
+
+[B] Right. Everyone meets everyone.
+
+[A] Exactly.
+
+[B] So what's the alternative?
+
+[A] Now here's the picture that changes things. Think about a straight line. How do you describe it? You could give a slope and an intercept, that's the coefficient description. Or you could just say, it passes through this point and that point. Two points pin down a line. Three points pin down a parabola. In general, a polynomial with a given number of coefficients is pinned down by exactly that many points on its graph.
+
+[B] Wait, so a list of points is a complete description? Nothing is lost?
+
+[A] Nothing is lost, as long as you have enough of them. Number of coefficients, number of points. We'll call the coefficient list the coefficient form, and the list of points the value form.
+
+[B] Okay. But why would I want points instead of coefficients?
+
+[A] Because in value form, multiplying is trivial. Think of logarithms. Multiplying big numbers is hard, but adding their logarithms is easy, and that's why slide rules worked. Value form does the same for polynomials. If I know what the first polynomial is at a certain input, and what the second is at the same input, then the product at that input is just those two numbers multiplied. One multiplication per point.
+
+[B] That feels too easy. Show me with numbers.
+
+[A] Take our pair. One plus two x, and three plus four x. Let's check them at three inputs: zero, one and two. The first one gives one, three, five. The second gives three, seven, eleven. Now multiply side by side. Three, twenty-one, fifty-five.
+
+[B] And the product polynomial we found was three plus ten x plus eight x squared. At zero, that's three. At one, three plus ten plus eight, twenty-one. At two, three plus twenty plus thirty-two, fifty-five.
+
+[A] It matches at every point. And notice we used three points, because the product has three coefficients, even though each input had only two. The product is bigger, so it needs more points to pin it down. Hold onto that, it comes back.
+
+[beat]
+
+[B] So the plan is: convert to points, multiply the points, convert back. That's easy work in the middle. But what does converting cost?
+
+[A] That's exactly the right worry, and it's where the plan falls apart if we're naive. To get the value of a polynomial at one input, you plug it in. With a million coefficients, that's about a million multiplications. And you need a million inputs. So converting costs a million times a million.
+
+[B] Which is the trillion again. So we've just moved the cost around.
+
+[A] Yes. The middle step is cheap, but the two conversions are as expensive as the thing we started with. Unless we choose the inputs cleverly. That's the whole second idea, and it's the reason this algorithm has a name.
+
+[B] Cleverly how? Aren't any points as good as any others?
+
+[A] For pinning down the polynomial, yes. For doing the arithmetic fast, no. And here's the picture. We're going to pick points that sit on a circle, spaced evenly, like the numbers on a clock face. And we're going to use a special property of how those points behave when you square them.
+
+[B] Points on a circle. We were using numbers on a line.
+
+[A] So I need to introduce one tool. A complex number is a point on a flat plane, where the horizontal direction is ordinary numbers and the vertical direction is a new kind of number, called the imaginary direction. The unit that points straight up is called i. The useful fact is what multiplication does. Multiplying by a complex number rotates a point around the center and stretches it. Multiplying by something on the circle of radius one only rotates.
+
+[B] So multiplying is turning the clock hand.
+
+[A] Exactly. Now take the number i itself. It sits one quarter turn from the right. Multiply by i again, you've turned another quarter, so you're pointing left, which is negative one. That means i squared is negative one. Another quarter, you're pointing down, that's negative i. Another, you're back to one. Four quarter turns, a full lap.
+
+[B] So one, i, negative one, negative i, and then back to one. Four points on the circle.
+
+[A] Those four are called the fourth roots of unity. A root of unity is a point that returns to exactly one after a certain number of turns. For four points, raise any of them to the fourth power, and you get one. For a million points, you space them evenly around the circle, so a million equal steps make exactly one lap.
+
+[B] Okay, but why are those points good? What's special?
+
+[A] Here's what's special. Square each of the four. One squared is one. i squared is negative one. Negative one squared is one. Negative i squared is negative one. What did we get?
+
+[B] One, negative one, one, negative one. Only two different answers.
+
+[A] Four points went in, two came out. Squaring folded the circle in half, because squaring doubles an angle, and doubling the angle of two opposite points lands them on the same spot. And the two survivors, one and negative one, are themselves the evenly spaced points for a two-point circle.
+
+[B] So the set shrinks by half every time, and keeps its nice shape.
+
+[A] That's the key. Hold that, because here's what it buys us.
+
+[beat]
+
+[A] Take any polynomial. Split its terms into two piles: the ones with even powers of x, and the ones with odd powers. Pull one x out of the odd pile. Then the whole polynomial can be written as an even-pile polynomial, evaluated at x squared, plus x times an odd-pile polynomial, also evaluated at x squared. Let's test on a real one. One plus two x plus three x squared plus four x cubed.
+
+[B] Even powers are the one and the three x squared. Odd ones are two x and four x cubed.
+
+[A] Even pile in terms of y, where y is x squared, is one plus three y. The odd pile, after pulling out one x, is two plus four y. So the original equals one plus three x squared, plus x times two plus four x squared. Check at x equals one. Even pile gives four, odd pile gives six. Four plus one times six is ten. And the original at one is one plus two plus three plus four, ten.
+
+[B] Okay. Same polynomial, written as two smaller ones. Each half the size.
+
+[A] And look at what the inputs have to be. Each smaller polynomial is evaluated at x squared. And x squared, for our evenly spaced points, only takes half as many different values. So instead of evaluating one big polynomial at four points, we evaluate two half-sized polynomials at two points each.
+
+[B] So the work splits into two smaller copies of the same problem.
+
+[A] Same problem, half the size, and you can split again. That strategy has a name: divide and conquer. Break a problem into smaller copies of itself, solve those, and combine. Let's do the combining on our four points. The evenly spaced inputs are one, i, negative one, negative i. Their squares are one and negative one. So I need the even pile at one and negative one, and the odd pile at one and negative one.
+
+[B] Even pile, one plus three y. At one, four. At negative one, negative two. Odd pile, two plus four y. At one, six. At negative one, negative two.
+
+[A] Now combine. The original at one is the even value plus one times the odd value. Four plus six, ten. We did that. What about at negative one? Negative one squared is also one, so it uses the same even and odd values. But now the multiplier x is negative one. So it's four minus six, negative two.
+
+[B] Check: one minus two plus three minus four. Negative two. Yes.
+
+[A] That's the trick inside the trick. Two inputs, one and negative one, share the same square. So their even and odd values are shared, and each costs only one extra multiplication and then a plus or a minus. Two answers for the price of one set of sub-answers.
+
+[B] And i and negative i do the same thing.
+
+[A] Do it. You're the combiner.
+
+[B] The square of i is negative one. So I use the even value at negative one, negative two, and the odd value at negative one, negative two. At i, it's negative two, plus i times negative two. Negative two minus two i. At negative i, the sign flips, negative two plus two i.
+
+[A] And if you plug i into the original, one plus two i minus three minus four i, you get exactly negative two minus two i.
+
+[B] Huh. So it really is the same answer, just reached by a shortcut.
+
+[A] Exactly. No approximation. Just reorganized arithmetic.
+
+[B] Huh. Nothing lost.
+
+[A] Nothing.
+
+[beat]
+
+[B] Okay, so how much does this actually save? You said the work halves each time, but you still have two half-sized problems.
+
+[A] Good, let's count it properly. Say you have some number of points, and call the work for that size the cost. The cost of the big problem is two half-sized problems, plus the work of combining, and combining is about one step per point. Now look at how the splitting unfolds. First you have one problem of size a million. Then two of size half a million. Then four of a quarter million. Keep going.
+
+[B] Until the pieces are size one.
+
+[A] How many times can you halve a million before you reach one?
+
+[B] About twenty. Two to the twentieth is a million-ish.
+
+[A] Twenty levels. At every level, the combining work across all the pieces adds up to about a million steps, because the pieces get smaller exactly as fast as they multiply. So twenty levels, a million steps each. Twenty million. That's what's meant by n log n: the number of points, times the number of times you can halve it.
+
+[B] So the log is just counting halvings.
+
+[A] That's all it is. Compare to a million times a million. That gap is fifty thousand to one, and it gets bigger as the problem grows. The school method gets four times worse every time you double the size. This one gets a bit more than twice as bad.
+
+[B] That's a real gap. So who figured this out?
+
+[A] Here's the story. In nineteen sixty-five, two researchers, James Cooley and John Tukey, published the algorithm. A big push came from the problem of detecting underground nuclear tests from seismic vibrations, where the data was huge and the old method was too slow. And then people noticed that Gauss had worked out essentially the same trick around eighteen-oh-five, for computing the orbit of an asteroid, and never published it in a way anyone used. I think that's about right on the dates, though the details of who knew what are murky.
+
+[B] So it sat unused for a century and a half.
+
+[A] Until computers made n squared too painful. Anyway, back to the algorithm.
+
+[beat]
+
+[A] There's a piece we've skipped, and it's the conversion back. We went from coefficients to points. After multiplying points, we have the product in value form and need coefficients again.
+
+[B] Is that a whole new algorithm?
+
+[A] Almost no. It turns out the reverse trip is the same procedure, with the points walking the circle the opposite way, followed by dividing everything by the number of points. Same speed. So the full pipeline is three steps. Transform both to value form, multiply point by point, transform back.
+
+[B] Total cost, two forward trips, one backward, all n log n, and a middle step that's only n.
+
+[A] Right. And now the thing I told you to hold onto. How many points do we need?
+
+[B] Enough for the product. The product has more coefficients than either input.
+
+[A] Exactly. Suppose both inputs have four coefficients. The product has seven. But the circle algorithm wants a nice size, so we round up to eight points. We pad the inputs with zero coefficients out to eight. Why does that matter? What if we only used four points?
+
+[B] We'd not have enough information to pin down seven coefficients?
+
+[A] That's the first half of it. The sharper picture is this. On a four-point circle, one lap is four steps. So the point x to the fourth is the same as x to the zero. Everything wraps. The fourth power lands back on top of the constant term. Any term past the third power gets folded onto the lower ones.
+
+[B] So the high terms don't vanish, they wrap around and pile on top of the low ones.
+
+[A] Like a spiral staircase seen from above. Several floors look like one floor. Eight points leaves room for all seven terms with no overlap. So we always pad, to at least as many points as the product has coefficients.
+
+[B] Okay. That makes the padding feel like a requirement, not a quirk.
+
+[A] It is. Now let me say the whole idea again in one plain sentence. In other words, to multiply, switch to a form where multiplying is trivial, and pick the switching points on a circle so that squaring folds them in half, which lets the switch itself be done in a fast, repeated halving.
+
+[B] Folding in half. Halving again and again. Got it.
+
+[beat]
+
+[A] So far we've been multiplying. But the number list you get after the forward trip has a second meaning, and it's the reason the algorithm shows up everywhere.
+
+[B] Go on.
+
+[A] Think of a musical chord. Your ear gets one wiggling pressure wave, but it hears several steady notes inside it. A prism does the same for light: one white beam goes in, a rainbow comes out. Fourier's idea, from about eighteen-oh-seven, is that any wiggle can be built by adding up steady, evenly rotating waves of different speeds. The transform is the machine that tells you how much of each speed is hiding inside.
+
+[B] So the points on the circle are the speeds.
+
+[A] Right. A wave that makes one turn over your whole recording, or two turns, or three, are exactly those evenly spaced circle points. The numbers coming out of the transform say how strong each is. The name for this is the discrete Fourier transform, and the fast version is just the fast way to compute it. One clarification, since people mix these up: the transform is the definition and the answer. The fast Fourier transform is only a faster route to the same numbers.
+
+[B] So it's not a different transform. It's the same answer without the waste.
+
+[A] Exactly. And for audio that's how you throw away what a listener can't hear and compress a song. For images, same thing in two directions.
+
+[B] Okay, but I'm here for finance. Where does it come in?
+
+[A] Two places. First, adding up random things. Suppose you own two loans, and each might lose nothing, or a hundred, or two hundred, with some probabilities. The question is, what's the chance your total loss is exactly some amount? You have to combine every pair. First loan loses a hundred, second loses two hundred, and so on, and you add up the probabilities of every combination that gives the same total. That's the school multiplication pattern again.
+
+[B] Every outcome of the first meets every outcome of the second.
+
+[A] Exactly. This pattern is called convolution: combine two lists so that every entry of one meets every entry of the other, grouped by their total. It's literally polynomial multiplication, where the probabilities are the coefficients and the loss amount is the power. So for a portfolio of many independent loans, you can transform each loss distribution, multiply point by point, and transform back. Insurers and credit risk people use this.
+
+[B] Wait, independent. Does that matter?
+
+[A] A lot. The shortcut works because for independent losses, the chance of a given pair is the product of the individual chances. If losses move together in a crisis, which they do, that product rule is false, and this tool alone isn't enough. That's a real limit.
+
+[B] So it's fast, but only for the right assumption.
+
+[A] The second place is option pricing. Remember Black-Scholes, where we had a formula for one option? Now suppose you want prices for a whole row of strike prices at once, using a model more flexible than Black-Scholes. A method from the late nineteen-nineties, by Carr and Madan, writes the price as a wave sum, and the fast Fourier transform spits out the price at every strike in a single pass. It's how a trading desk calibrates a model to hundreds of quotes without waiting.
+
+[B] So one pass gives the whole smile.
+
+[A] Roughly, yes. The shared idea in all of these is the same. Find the form where the hard operation becomes trivial, pay a small fee to travel there and back, and make that fee small with a clever geometry.
+
+[beat]
+
+[A] Time for the recap. Give me your version in plain words.
+
+[B] Okay. Multiplying polynomials the normal way is slow, because every coefficient meets every other. But a polynomial can also be described by its values at enough points, and in that form, multiplying is one multiplication per point. The problem was that converting between the two forms is also slow, unless you choose the points as evenly spaced spots on a circle. Squaring those points folds the circle in half, so a polynomial splits into an even half and an odd half, each half the size, and you keep splitting. That's about twenty levels for a million points, and each level costs about a million steps.
+
+[A] That's right. One sharpening on the last part. The reason each level costs only about one step per point is the plus and minus trick: two inputs that are opposites share the same square, so they share the same sub-answers. That's why combining is cheap, and that's where the speed actually comes from.
+
+[B] And you pad with zeros so the high terms don't wrap onto the low ones.
+
+[A] Yes. And the reverse trip is the same machine run backward. Good.
+
+[B] Pick the right form, pay a small toll, and halve repeatedly.
+
+[beat]
+
+[A] That's the picture. Now the quiz. Five questions. Answer them in your own words, and focus on the why.
+
+[A] Question one. Why is multiplying two polynomials cheap when they are written as values at points, but expensive when they are written as coefficients? And why does a list of points fully describe a polynomial only if you have enough of them?
+
+[A] Question two. Why doesn't simply picking any convenient points make the conversion fast? What is special about points spaced evenly around a circle when you square them?
+
+[A] Question three. In the example with one plus two x plus three x squared plus four x cubed, why do the inputs one and negative one give two answers for the price of one set of sub-answers? Explain using the even and odd split.
+
+[A] Question four. Why does the total work come out as the number of points times the number of halvings, rather than the number of points squared? Describe what happens at each level of the splitting.
+
+[A] Question five. Why do we pad the inputs with zero coefficients before transforming, and what goes wrong if we use too few points? Use the idea of laps around the circle.
