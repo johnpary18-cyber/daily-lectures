@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AM 010. Walking in the Fog: Markov Chain Monte Carlo</title>
+      <description>How to sample from a distribution you can measure at any point but never total up: the Metropolis walker, why only ratios matter, and why balanced traffic gives the right proportions. Then step size, correlated samples, burn-in, stuck chains, and a Bayesian look at a fund's Sharpe ratio.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Why does the Metropolis walker never need the normalizing constant of the distribution it is sampling from? Explain using the acceptance rule.
+2. Why does the walker sometimes step to a lower spot instead of only moving uphill? What would the walker's visits look like if it never did?
+3. In the three island example, why does equal traffic between each pair of islands mean the proportions one sixth, two sixths and three sixths do not change? Use the picture of connected tanks.
+4. Why does a tiny step size and a huge step size both give poor results, even though they fail in opposite ways? What does each do to the acceptance rate and to the progress of the walker?
+5. Why can a chain look perfectly stable and still give a wrong answer, and how does starting several chains from scattered places help you notice?</description>
+      <itunes:summary>How to sample from a distribution you can measure at any point but never total up: the Metropolis walker, why only ratios matter, and why balanced traffic gives the right proportions. Then step size, correlated samples, burn-in, stuck chains, and a Bayesian look at a fund's Sharpe ratio.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. Why does the Metropolis walker never need the normalizing constant of the distribution it is sampling from? Explain using the acceptance rule.
+2. Why does the walker sometimes step to a lower spot instead of only moving uphill? What would the walker's visits look like if it never did?
+3. In the three island example, why does equal traffic between each pair of islands mean the proportions one sixth, two sixths and three sixths do not change? Use the picture of connected tanks.
+4. Why does a tiny step size and a huge step size both give poor results, even though they fail in opposite ways? What does each do to the acceptance rate and to the progress of the walker?
+5. Why can a chain look perfectly stable and still give a wrong answer, and how does starting several chains from scattered places help you notice?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/010-mcmc.mp3" length="7041549" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-010-mcmc</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:duration>00:19:33</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+    </item>
+    <item>
       <title>PM 009. Who Really Pays: Tax Incidence and Tariffs</title>
       <description>A tax is a wedge, and the split between buyers and sellers is set by who can walk away (elasticity), not by who writes the check. Then tariffs: small versus large buyers, and what the 2018 to 2019 US tariffs did to prices, including washers and dryers.
 

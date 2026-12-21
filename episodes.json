@@ -133,5 +133,20 @@
    "Why does a tax cause deadweight loss, and why does doubling the tax more than double the loss? Describe what happens to the trades that no longer take place.",
    "In the washing machine example, why did the price of dryers rise even though dryers were not taxed? What does this say about who gains and who loses from a tariff on a competing product?"
   ]
+ },
+ {
+  "number": 10,
+  "slug": "010-mcmc",
+  "title": "Walking in the Fog: Markov Chain Monte Carlo",
+  "series": "morning",
+  "date": "2026-12-21",
+  "summary": "How to sample from a distribution you can measure at any point but never total up: the Metropolis walker, why only ratios matter, and why balanced traffic gives the right proportions. Then step size, correlated samples, burn-in, stuck chains, and a Bayesian look at a fund's Sharpe ratio.",
+  "questions": [
+   "Why does the Metropolis walker never need the normalizing constant of the distribution it is sampling from? Explain using the acceptance rule.",
+   "Why does the walker sometimes step to a lower spot instead of only moving uphill? What would the walker's visits look like if it never did?",
+   "In the three island example, why does equal traffic between each pair of islands mean the proportions one sixth, two sixths and three sixths do not change? Use the picture of connected tanks.",
+   "Why does a tiny step size and a huge step size both give poor results, even though they fail in opposite ways? What does each do to the acceptance rate and to the progress of the walker?",
+   "Why can a chain look perfectly stable and still give a wrong answer, and how does starting several chains from scattered places help you notice?"
+  ]
  }
 ]

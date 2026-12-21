@@ -1,0 +1,221 @@
+[A] Here's a problem that sounds impossible. I hand you a landscape. At any single spot, I can tell you the height. But I will never tell you the total volume under it, and you are not allowed to compute it. Your job is to produce random points that land in each region exactly in proportion to how much landscape sits there.
+
+[B] So I can measure the height anywhere, but I can't add it all up.
+
+[A] Right. And that is the exact situation inside almost every serious Bayesian model, including the ones people use to estimate volatility and risk.
+
+[B] Okay, so how do you sample from something you can't total up?
+
+[A] You send a walker out. A very simple walker, with a very simple rule. And after enough steps, where the walker has been is a fair picture of the whole landscape. This idea was cooked up at Los Alamos in the early nineteen fifties, to study how a pile of molecules behaves. Today it is called Markov chain Monte Carlo.
+
+[beat]
+
+[A] Here's the roadmap. I'm not going to throw jargon at you. I'll give each term a plain meaning the first time it shows up, and a picture before any formula. Two ideas. First, the walker's rule, and why that rule produces the right proportions. Second, how the walker goes wrong in practice, and how you tell. Then a short stretch on a finance example. And five questions at the end.
+
+[B] Walker's rule, walker's failures, finance, five questions.
+
+[A] Let's start with why we are stuck in the first place. In Bayesian statistics, you start with a prior, which is what you believed about some unknown quantity before seeing data. Then you see data, and you multiply the prior by the likelihood, which is how probable that data would be under each possible value of the unknown. The product is the posterior, your updated belief.
+
+[B] So the posterior is prior times likelihood.
+
+[A] Almost. It is proportional to that product. To turn the product into a real probability distribution, you have to divide by its total, so everything adds up to one. That total is called the normalizing constant. And for anything beyond toy models, nobody can compute it. It is a sum over every possible value of every unknown, all at once.
+
+[B] Why is it so hard? A computer can add up a lot of numbers.
+
+[A] Think about a grid. Say you have a model with one hundred unknown quantities. And you want just ten grid points for each. That's ten to the hundred points to add up. There are only about ten to the eighty atoms in the observable universe. So no.
+
+[B] Okay. That's not hard, that's absurd.
+
+[A] Exactly. And you might ask, why not just throw darts? Pick random points uniformly, keep each one with a probability proportional to its height.
+
+[B] Yeah, why not? That sounds simple.
+
+[A] Because of what happens in many dimensions. Suppose the interesting region covers just a tenth of the range in each unknown. In one unknown, a tenth of your darts land there. In a hundred unknowns, the fraction is one tenth to the power of a hundred. You would throw darts until the sun burned out and never hit.
+
+[B] So the interesting region is a tiny speck of a huge box.
+
+[A] Right. And a walker never has that problem, because once it's in the speck, it proposes steps from inside the speck.
+
+[A] Exactly. So here's the picture. Imagine a mountain range in thick fog. You are standing on it. You can read an altimeter, so you know your height right here, and you can test the height at a spot one step away. But you cannot see the range, and you cannot know its total size. Now suppose I want you to wander in such a way that the amount of time you spend in any region is proportional to how high that region is. Tall ridges get lots of visits, low valleys get few.
+
+[B] Why would that be useful? What do I do with the wandering?
+
+[A] Because the places you visited are your samples. Want the average of something? Average it over your visits. Want the probability that an unknown is above some level? Count the fraction of visits above that level. The wandering turns every hard integral into counting.
+
+[B] Huh. So the fog and the altimeter are the situation, and counting visits is the payoff.
+
+[beat]
+
+[A] Now the rule. By the way, the name has two halves. Monte Carlo means estimating something by using random draws. And a Markov chain is a walk where the next step depends only on where you stand right now, not on how you got here. So the name just says: random draws, produced by a forgetful walk.
+
+[B] A walk with no memory. Okay.
+
+[A] Here's what the walker does, one step at a time. First, propose a random nearby spot. Second, compare the height there with the height where you stand. If the new spot is higher, step there. Always. If it's lower, step there only sometimes: flip a weighted coin, where the chance of stepping equals the new height divided by the current height. Otherwise, stay put, and count the spot you're on again.
+
+[B] Wait, why ever step downhill? If I only go up, I just climb to the peak and sit there.
+
+[A] That's the whole trick. If you only climbed, you'd be doing optimization, you'd find the top of the tallest hill. But we don't want the top, we want the whole shape. The downhill steps are what let the walker leave a summit and visit the slopes, in the right proportion.
+
+[B] And the weighted coin makes it proportional. A spot half as tall gets stepped on half as often.
+
+[A] Roughly, yes. Let's check that with real numbers, because this is the part to trust only after seeing it work. Three islands in a row. Call them the first, second and third island. Their heights are one, two and three. Those aren't probabilities, they don't add up to one, they add up to six. That's the whole point: we pretend we don't know the total.
+
+[B] So the true probabilities would be one sixth, two sixths, three sixths.
+
+[A] Right, and the walker should end up visiting them in those proportions. Here's the walker's setup. From any island, it picks a neighbor to propose, left or right, each with probability one half. If the proposal falls off the end of the chain, the walker simply stays. Now, you do some work. Suppose the walker stands on the third island. What is the chance it moves to the second?
+
+[B] Okay. Half the time it proposes the second island. The height there is two, here is three, so the coin chance is two over three. Half times two thirds is one third.
+
+[A] One third. And the other two thirds of the time it stays, either because the coin said no, or because it proposed falling off the end. Now from the second island, to the third?
+
+[B] Half the time it proposes the third. That's uphill, so always accepted. One half.
+
+[A] And from the second to the first?
+
+[B] Half for proposing it, then the height is one over two, so a half chance. A quarter.
+
+[A] Good. And from the first to the second is half, because it's uphill. Now watch what happens. Count the traffic between the first and second island, if the walker is spread across the islands in the proportions one sixth, two sixths, three sixths. Traffic from the first to the second is the chance it's on the first, one sixth, times the chance of moving, one half. That's one twelfth.
+
+[B] And the other way, second to first, is two sixths times a quarter. That's two twenty-fourths. One twelfth.
+
+[A] The same.
+
+[beat]
+
+[A] The same, and that is not a coincidence. Same check for the second and third island. Two sixths times one half is one sixth. And three sixths times one third is one sixth. Equal again. So the traffic flowing in each direction between any two islands is exactly balanced.
+
+[B] Okay, but why does balanced traffic mean the proportions don't change? Balanced between each pair feels like a different thing.
+
+[A] Good push. Picture water in three connected tanks, with pipes between each pair. If, at every pipe, the water flowing left exactly matches the water flowing right, then every tank gains as much as it loses. Nothing sloshes. The levels stay put. And that's what we want, a distribution that, once reached, stays reached. This is called detailed balance: for every pair of spots, the chance of being at the first and moving to the second equals the chance of being at the second and moving to the first.
+
+[B] So the one sixth, two sixths, three sixths is the level the tanks settle at.
+
+[A] Yes. Now here's the beautiful part, the part that answers your worry about the unknown total. Look at what the coin actually used. Only a ratio of two heights. The height here, over the height there. If I had told you the heights were ten, twenty and thirty instead, the ratios would be identical, and the walker would behave identically. The total, whatever it is, cancels out of the ratio.
+
+[B] That's why you never need the normalizing constant.
+
+[A] That's why. You only need the landscape up to any constant multiple. Which is exactly what Bayes gives you for free, prior times likelihood.
+
+[B] So the thing we couldn't compute never shows up.
+
+[A] Never. Let me say it formally, and then plainly. The Metropolis rule says: from the current spot, propose a new spot. Accept with probability equal to the smaller of one, and the target height at the new spot divided by the target height at the current spot. This assumes the proposal is symmetric, meaning proposing a move from here to there is as likely as proposing the move back. If it isn't symmetric, there's a correction factor, called the Hastings correction, but the idea is the same. Detailed balance then holds, so the target distribution is the one that stays still.
+
+[B] So in other words?
+
+[A] In other words, if you only ever compare heights, and you let the coin favor higher ground without banning lower ground, the walker's visits end up matching the landscape, and the total never matters.
+
+[beat]
+
+[A] A quick bit of history, since it's too good to skip. The paper appeared in nineteen fifty-three, from a group at Los Alamos, and the problem was the behavior of a fluid of interacting particles. The landscape there was the energy of the whole arrangement of molecules, with low-energy arrangements being more likely. They could compute the energy of any arrangement, but not the total over all arrangements. Same fog. Who deserves the credit among the authors is still argued about, so I'll leave it at that. And it took statisticians until about nineteen ninety to widely realize this solved their problem too.
+
+[B] Forty years of fog.
+
+[A] More or less. Alright, that's idea one. The rule, and why it gives the right proportions. Now the part where it goes wrong, because it does go wrong.
+
+[B] Go on. I assume the answer is not just run it longer.
+
+[A] Partly it is, but let's see why. First question for you. In our rule, the walker proposes a nearby spot. How near is a design choice. That's called the step size. What do you think happens if the step is tiny?
+
+[B] Then the new spot is almost the same height, so the coin almost always says yes.
+
+[A] Right. Almost every proposal is accepted. Sounds great. But?
+
+[B] But it barely moves. It takes baby steps.
+
+[A] Exactly. And here's the cost, which connects to something from the random walk episode. A walker taking small steps in random directions doesn't travel in proportion to the number of steps, it travels in proportion to the square root of the number of steps. To cross a region that is one hundred step-widths across, you don't need a hundred steps, you need about ten thousand.
+
+[B] Ouch. The square root works against you.
+
+[A] Now flip it. Suppose the step is huge.
+
+[B] Then most proposals land in some random far-off spot, probably in a valley, low height, so the coin ratio is tiny. Rejected, rejected, rejected. The walker sits still for ages.
+
+[A] Yes. Tiny steps: always accepted, but no progress. Huge steps: bold, but almost always rejected. Neither gives you many genuinely new looks at the landscape. So there's a sweet spot in between. For a walker like this in a high-dimensional landscape, a classic result says to aim for accepting roughly one proposal in four. I'd treat that as a rule of thumb, not a law.
+
+[B] So you tune the step size until about a quarter of proposals get accepted.
+
+[beat]
+
+[A] Right. Now the cost of this, and this is the thing that quietly bites people. The samples are not independent. Each point is a small step away from the last one. Imagine polling people, but each person you ask just copies the answer of the person before them, with small changes. A thousand such answers aren't worth a thousand independent opinions.
+
+[B] So how many are they worth?
+
+[A] That has a name. The effective sample size is the number of truly independent samples your correlated chain is worth. If the chain's points remember where they were for about twenty steps, then ten thousand steps are worth something like five hundred independent draws. Honest reports of MCMC give that number, not the raw count.
+
+[B] And if I forget, I'd think I had twenty times more evidence than I really do.
+
+[A] And your error bars come out far too narrow. That's a real hazard. Now a second hazard. Where does the walker start?
+
+[B] Wherever I put it. Probably somewhere random.
+
+[A] And random might be a terrible spot, way out in a low-height region, where the landscape is nearly flat nothingness. The early steps are the walker finding its way to where the action is, and they don't represent the landscape at all. So you throw them away. That's called burn-in. The first stretch of the chain is discarded.
+
+[B] How do I know when it's burned in? I can't just see the landscape.
+
+[A] That's the difficulty, and it leads to the third hazard, the nastiest. Picture two mountains with a wide, deep valley between them. The walker starts on the left mountain. To cross to the right mountain, it needs a run of downhill steps in a row, each one of which is rarely accepted. It might never cross in your whole run. And the chain would look perfectly calm, wandering happily around the left mountain, with no sign that a second mountain exists.
+
+[B] So the walker thinks the world is one mountain. And the results are confidently wrong.
+
+[A] Confidently wrong, exactly. So here's the standard defense. You start several walkers at very different places. If they all end up wandering the same region, and their averages agree, that's good evidence. If they disagree, you know something's off. It can't prove convergence, no test can, but it catches many failures.
+
+[B] More than one walker. So disagreement is the alarm.
+
+[A] That's the practical craft. Tune the step size, watch the effective sample size, throw out burn-in, run several chains from scattered starts. And in very high dimensions, the field has moved on to smarter walkers, where the proposal uses the slope of the landscape to take long, sensible steps instead of blind ones. It's called Hamiltonian Monte Carlo, and it's what most modern software runs, but the logic of accepting and rejecting is the same.
+
+[beat]
+
+[beat]
+
+[A] Now the finance stretch. Suppose you're evaluating a fund. You have twenty-four months of returns. You want to ask a clean question: what's the probability that this manager's true Sharpe ratio is above one half? The Sharpe ratio is the average excess return over a safe rate, divided by the volatility. It measures reward per unit of risk.
+
+[B] And true means the underlying skill, not what happened in the sample.
+
+[A] Right. The unknowns are the fund's true average return and its true volatility. You start with a prior. Maybe you think most funds have a modest average return and nobody has a Sharpe ratio of five. Then you use a fat-tailed model for monthly returns, because real returns have occasional big surprises, bigger than a bell curve allows. With a bell curve and a conveniently matching prior, there are tidy formulas. With the fat-tailed model, there's no tidy formula, and the normalizing constant is a monster.
+
+[B] So fog.
+
+[A] Fog. So you run the walker. Each point it visits is a pair: a plausible average return, and a plausible volatility. For each pair, you compute the Sharpe ratio. After discarding burn-in and checking that several chains agree, you have, let's say, a few thousand effectively independent pairs. And the answer to your question is simply: what fraction of those pairs have a Sharpe ratio above one half?
+
+[B] That's it? Just count?
+
+[A] Just count. Say you have four thousand pairs, and twelve hundred of them have a Sharpe ratio above one half. What's your answer?
+
+[B] Twelve hundred over four thousand. Thirty percent.
+
+[A] Right. Given your prior and your model, there's a thirty percent chance. And notice what you get beyond a single number. You get the whole spread of your uncertainty. With only twenty-four months of data, it will be wide. The posterior will say loud and clear that the manager's true Sharpe could plausibly be anywhere from negative to above one.
+
+[B] And a point estimate would hide that.
+
+[A] It would. Twenty-four months is a short time to know anything about a fund. One honest caveat, though. The answer depends on the prior and the model. MCMC gives you the right answer to the question you wrote down. It doesn't tell you whether you wrote down the right question.
+
+[B] Okay, so the walker is accurate, but only about the map you hand it.
+
+[A] Well put.
+
+[beat]
+
+[A] Time for the recap. Give me your version in plain words.
+
+[B] Okay. Some problems give you a landscape you can measure at any point, but you can't total it up. So you send out a walker. It proposes a nearby spot, always steps if it's higher, and steps with a weighted coin if it's lower. The coin chance is the ratio of heights. That makes the traffic between any two spots balance, so the walker's visits match the landscape, and the unknown total cancels because only ratios matter. Then, in practice, you tune the step so about a quarter of moves are accepted, you discard the early burn-in, and you remember the samples are correlated, so there are fewer real samples than steps. And you use several walkers so you catch a chain stuck on one mountain.
+
+[A] That's close. One sharpening. The ratio rule is what makes the traffic balance, but what makes it work in the long run is that the walker keeps moving and can reach everywhere. If the walker could never cross between two regions, the balance would be true but the visits would still be wrong, because it would never get to one of them. That's the stuck-on-one-mountain failure in formal clothes.
+
+[B] So balance says where the walker settles, and being able to reach everywhere says it actually gets there.
+
+[A] Yes. Exactly. And the one-line version of the whole episode?
+
+[B] If you can only compare heights, wander so that you favor higher ground without forbidding lower ground, and count where you've been.
+
+[beat]
+
+[A] That's the picture. Now the quiz. Five questions. Answer them in your own words, and focus on the why.
+
+[A] Question one. Why does the Metropolis walker never need the normalizing constant of the distribution it is sampling from? Explain using the acceptance rule.
+
+[A] Question two. Why does the walker sometimes step to a lower spot instead of only moving uphill? What would the walker's visits look like if it never did?
+
+[A] Question three. In the three island example, why does equal traffic between each pair of islands mean the proportions one sixth, two sixths and three sixths do not change? Use the picture of connected tanks.
+
+[A] Question four. Why does a tiny step size and a huge step size both give poor results, even though they fail in opposite ways? What does each do to the acceptance rate and to the progress of the walker?
+
+[A] Question five. Why can a chain look perfectly stable and still give a wrong answer, and how does starting several chains from scattered places help you notice?
