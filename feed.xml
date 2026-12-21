@@ -11,6 +11,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>PM 011. Right Trades, Dead Fund: Long-Term Capital Management</title>
+      <description>How a convergence trade turns a twenty-cent price gap into a business through leverage, and why a hundred-odd supposedly independent bets turned out to be one bet on calm markets. The 1998 Russian default, margin calls and forced selling, and what the New York Fed actually did on September 23.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the on-the-run versus off-the-run example, why does the convergence trade need leverage to be worth doing, and why does that same leverage mean the trade can be right and still destroy the fund?
+2. A hedge fund holds ten bets, each with the same swings. Using the portfolio volatility idea, explain why the benefit of diversification shrinks as the correlation between the bets rises, and what happens when the correlation reaches one.
+3. LTCM held very little Russian debt. Explain how the Russian default still caused its trades to lose money, and why the losses hit many different trades at once.
+4. Explain the feedback loop between margin calls, forced selling and falling prices. Why does this make a loss bigger than the original price move?
+5. The popular story says the Fed bailed out Long-Term Capital Management. What actually happened on September 23, 1998, and why did the fund's positions turn out to be mostly right even though the fund failed?</description>
+      <itunes:summary>How a convergence trade turns a twenty-cent price gap into a business through leverage, and why a hundred-odd supposedly independent bets turned out to be one bet on calm markets. The 1998 Russian default, margin calls and forced selling, and what the New York Fed actually did on September 23.
+
+Quiz (reply in that episode's Daily Lecture chat):
+1. In the on-the-run versus off-the-run example, why does the convergence trade need leverage to be worth doing, and why does that same leverage mean the trade can be right and still destroy the fund?
+2. A hedge fund holds ten bets, each with the same swings. Using the portfolio volatility idea, explain why the benefit of diversification shrinks as the correlation between the bets rises, and what happens when the correlation reaches one.
+3. LTCM held very little Russian debt. Explain how the Russian default still caused its trades to lose money, and why the losses hit many different trades at once.
+4. Explain the feedback loop between margin calls, forced selling and falling prices. Why does this make a loss bigger than the original price move?
+5. The popular story says the Fed bailed out Long-Term Capital Management. What actually happened on September 23, 1998, and why did the fund's positions turn out to be mostly right even though the fund failed?</itunes:summary>
+      <enclosure url="https://johnpary18-cyber.github.io/daily-lectures/episodes/011-ltcm.mp3" length="8137389" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-lectures-011-ltcm</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <itunes:duration>00:22:36</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+    </item>
+    <item>
       <title>AM 010. Walking in the Fog: Markov Chain Monte Carlo</title>
       <description>How to sample from a distribution you can measure at any point but never total up: the Metropolis walker, why only ratios matter, and why balanced traffic gives the right proportions. Then step size, correlated samples, burn-in, stuck chains, and a Bayesian look at a fund's Sharpe ratio.
 

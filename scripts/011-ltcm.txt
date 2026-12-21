@@ -1,0 +1,207 @@
+[A] In the summer of nineteen ninety-eight, a hedge fund in Greenwich, Connecticut was holding about a hundred and twenty-five billion dollars of positions. It had a few billion dollars of its own money underneath them. Among its partners were two men who had just won the Nobel Prize in economics. And within a few weeks, the Federal Reserve Bank of New York had to call the biggest banks on Wall Street into a conference room to keep it from collapsing.
+
+[B] So the Nobel Prize winners lost everything?
+
+[A] Almost. And the interesting part is not that they were wrong about the math. Most of their math was fine. It's that they were right about each trade and still got destroyed. That's today's episode: Long-Term Capital Management.
+
+[B] Right about each trade, and still destroyed. How?
+
+[A] That's the whole question. Two ideas today. First, the convergence trade, which is how a fund makes real money from a tiny price gap, and why the only way to make that gap worth chasing is borrowing enormous amounts. Second, what goes wrong when you add up many bets that look independent, and in a crisis turn out to be one bet. I'm not going to throw jargon at you. Each term gets a plain meaning when it first shows up. And there are five questions at the end.
+
+[B] And you're not telling us the fund was stupid.
+
+[A] No. Stupid is the lazy explanation. The real one is more useful.
+
+[beat]
+
+[A] Let's start with the picture. Imagine two nearly identical houses, same street, same builder, same floor plan. One sells for five hundred thousand dollars. The identical one next door is listed at five hundred and ten thousand, only because its listing photos are better. You'd expect that gap to disappear eventually.
+
+[B] So buy the cheap one, sell the expensive one.
+
+[A] Right, and you can't literally sell a house you don't own, but in financial markets you can. It's called short selling: you borrow the thing, sell it today, and later buy it back to return it. You profit if the price falls. So now you hold the cheap one and you are short the expensive one. If the gap closes, you win. And notice what you don't care about. You don't care whether house prices in general go up or down, because you own one and owe the other. If the whole street rises by ten percent, you gain on one house and lose the same amount on the other.
+
+[B] So you're betting only on the gap.
+
+[A] Only on the gap. That's what a convergence trade is: you find two things that should be worth nearly the same, buy the cheap one, short the expensive one, and wait for the prices to converge. Think of a rubber band stretched between the two prices. You're not guessing which way the band moves. You're betting it snaps back.
+
+[B] Okay, but what were the actual things? Not houses.
+
+[A] Bonds, mostly. Here's the cleanest example. The US Treasury sells thirty-year bonds. Every so often it issues a brand new one. The newest one is called the on-the-run bond. The one from a few months ago is the off-the-run bond. Same borrower, the US government, same promise to pay, and almost the same maturity. But the new one is the one everybody trades, so it's easy to sell quickly, and people pay a little extra for that convenience. So the on-the-run bond sells at a slightly higher price than the off-the-run bond, even though the cash flows are nearly identical.
+
+[B] Wait, so the extra is just for being easy to sell?
+
+[A] Yes. Economists call that a liquidity premium. Liquidity just means how fast and cheaply you can sell something without moving its price. And here's the thing. As the new bond ages, it becomes off-the-run too, and the premium fades. So the gap closes on a schedule. You can nearly see it coming.
+
+[B] How big is the gap?
+
+[A] That's the problem. It's tiny. Let's use round numbers. Say you buy the off-the-run bond for a hundred dollars and short the on-the-run bond at a hundred dollars and twenty cents. When the gap closes, you collect about twenty cents on every hundred dollars. That's a fifth of one percent.
+
+[B] That's nothing. You'd make more in a savings account.
+
+[A] Exactly, and that's the catch. A fifth of one percent on your own money is not worth getting out of bed for. So what do you do?
+
+[B] Make the bet bigger.
+
+[A] You make it much bigger, by borrowing. And here's how the borrowing works, because it matters. You buy the bond and immediately hand it to a bank as collateral, which is just something the lender can keep if you don't pay. In exchange, the bank lends you most of the purchase price. That kind of loan, secured by the very bond you bought, is called a repo. The bank only lends you slightly less than the bond is worth. The shortfall is called the haircut, and it is the part you must cover with your own cash.
+
+[B] So the haircut is basically your own stake.
+
+[A] Right. Say the haircut is four percent. That means for a hundred dollars of bonds, you put in four dollars of your own money and borrow ninety-six. Now do the math on the twenty cents. You put in four dollars and make twenty cents. That's five percent on your own money. Do that with a trade this safe, repeated many times a year, and you have a real business.
+
+[B] Hold on. Let me check. Twenty cents on four dollars. That's one twentieth. Five percent.
+
+[A] Good. Now flip it. Leverage is the word for this: using borrowed money so that your position is much larger than your own stake. Here the ratio is a hundred to four, so twenty-five to one. And leverage is a magnifying glass that works in both directions. If the gap closes by twenty cents, you gain five percent. If the gap widens by one dollar, you lose a quarter of your money. If it widens by four dollars, you are wiped out.
+
+[B] So it only takes the gap getting bigger by four percent of the bond's price.
+
+[A] In this simple setup, yes. And that is not supposed to happen, because you picked two things that are nearly identical. But remember what you're really betting on. You're betting the gap closes eventually. You are not betting it closes before you run out of money.
+
+[beat]
+
+[A] There's a famous line about this, usually credited to Keynes, though nobody is sure he actually said it: the market can stay irrational longer than you can stay solvent. Solvent just means you still have more assets than debts. That's the trap in this strategy. Being right about where the price ends up is not the same as surviving until it gets there.
+
+[B] But if the gap is predictable, why would it widen at all?
+
+[A] Good, hold that question. We'll come back to it in the second half, because it's the one that matters. First let me tell you who these people were, because it explains why anyone trusted them with this.
+
+[B] Go.
+
+[A] The founder was John Meriwether. He had run a bond arbitrage group at Salomon Brothers in the nineteen eighties, a team of mathematically minded traders who made a lot of money doing exactly these convergence trades. Arbitrage just means profiting from a price gap between similar things without taking a bet on the overall market direction. He left Salomon after a scandal at the firm, and in nineteen ninety-four he started his own fund, Long-Term Capital Management, and brought much of that team along. He also brought in Myron Scholes and Robert Merton, two academics whose work on option pricing we covered back in the Black-Scholes episode. Scholes and Merton shared the Nobel Prize in nineteen ninety-seven.
+
+[B] So the pedigree was real.
+
+[A] Very real. And so were the early returns. After fees, investors earned roughly twenty percent or more in the first partial year, about forty percent in each of the next two years, and still double digits in nineteen ninety-seven. I'll hedge on the exact figures, but those are the ballpark. The money flooded in. By the start of nineteen ninety-eight, the fund had about four and a half billion dollars of its own capital, and, as I said, over a hundred billion dollars in positions. That's the twenty-five to one we just computed.
+
+[B] And that's all from tiny gaps like our twenty cents.
+
+[A] Many tiny gaps, in many markets: Treasuries, mortgage bonds, the swap market, Italian and Danish government bonds, even stocks. There's a famous stock example. Royal Dutch and Shell were two listed shares that were really claims on one combined business, split sixty and forty. Their prices sometimes drifted away from that ratio, so the fund bought the cheaper one and shorted the pricier one. Same idea, same rubber band.
+
+[B] Okay. Before we get to what went wrong, one thing. The fund's whole pitch was that it was safe. How did they measure safe?
+
+[A] That's the second idea, so let's start fresh.
+
+[beat]
+
+[A] Here's the problem the fund had to solve. It held hundreds of these trades. Each one individually had a small chance of a big loss. But the partners didn't want to lose sleep over each one. They wanted a single number that said, in a bad month, how much could we lose across everything? The answer was something called value at risk. In plain words, value at risk is a loss figure with a confidence level attached: it says, with ninety-nine percent confidence, we will not lose more than this much in a day or a week. It's a way to compress hundreds of positions into one number a risk manager can read.
+
+[B] And how do you get that number?
+
+[A] By combining the risks of the individual trades. And here's where the picture matters. Imagine a restaurant with ten tables, and each table has a ten percent chance of a customer complaining on any given night. If complaints at each table are independent, one table having a bad night tells you nothing about another. Then the chance that all ten tables complain on the same night is ten percent, multiplied by itself ten times. One chance in ten billion.
+
+[B] So never, basically.
+
+[A] Never. Now suppose all ten tables share one kitchen, and the complaint is really about the kitchen. If the kitchen has a bad night, every table complains together. Then the chance that all ten complain on the same night is not one in ten billion. It's ten percent. Once a week, roughly.
+
+[B] Same ten tables. Same ten percent each.
+
+[A] Same ten tables. And the only difference is whether they share a cause. That's what the word correlation means: how much two things move together. Zero correlation means they move independently. Perfect correlation means they move in lockstep. And diversification, spreading your bets across many things, only helps to the extent that the things are not correlated.
+
+[beat]
+
+[B] Okay, so is there a formula for how much it helps?
+
+[A] Yes, and I'll walk through it in words. Suppose you hold the same amount in each of a certain number of bets, and every bet has the same volatility, meaning how much its value typically swings, and every pair of bets has the same correlation. Then the volatility of the whole portfolio equals the volatility of one bet, times the square root of this: one divided by the number of bets, plus the correlation times one minus one divided by the number of bets.
+
+[B] That's a mouthful. Say it with numbers.
+
+[A] Ten bets. If correlation is zero, the inside is one tenth, plus zero. The square root of one tenth is about zero point three two. So the whole portfolio swings only about a third as much as one bet. Diversification is working beautifully. Now if the correlation is one half, the inside is one tenth plus one half times nine tenths. That's zero point one plus zero point four five, which is zero point five five, with a square root of about zero point seven four. So now you only cut the swings by about a quarter. And if the correlation is one, the inside is one tenth plus nine tenths, which is exactly one, the square root is one, and the portfolio swings exactly as much as a single bet. Ten bets, no benefit at all.
+
+[B] So as the correlation goes up, diversification just disappears.
+
+[A] In other words, adding more bets only helps if they don't share a hidden cause. And here's the part that has to be said carefully. In calm times, LTCM's trades really were close to independent. A bond gap in Italy and a stock gap between Royal Dutch and Shell don't have much to do with each other. The fund measured the correlations from its own history, and the history said they were low. So the formula said the whole portfolio was far less risky than any one piece.
+
+[B] And then?
+
+[A] And then there was a hidden kitchen.
+
+[beat]
+
+[B] Wait, what was the kitchen? What's the one thing all those trades had in common?
+
+[A] Good question, and it's a subtle one. The trades did not share an economic cause. They shared a human one. Every one of them was a bet that something unusual and hard to sell would become less unusual. In other words, each trade was secretly the same bet: that investors would stay calm and keep paying for a safe, liquid asset only a little more than for a riskier or slower one. Short the liquid thing, long the illiquid thing. That's the pattern in the on-the-run example, and in many of their others.
+
+[B] So when people panic and want only the liquid stuff.
+
+[A] Every gap widens at once. Every rubber band stretches further, together, because the cause is a change in how scared people are. Now let me walk you through what happened, in order.
+
+[B] Setup first, please.
+
+[A] The setup: it's the summer of nineteen ninety-eight. LTCM has about four and a half billion in capital, after returning more than two billion to investors the year before, which actually pushed the leverage higher. It has hundreds of positions. In August, Russia, which had been borrowing heavily in its own currency, the ruble, announced on August seventeenth that it would let the currency fall and stop paying some of its domestic debts. Now, LTCM didn't own a lot of Russian bonds. That's a thing people often get wrong. The fund had only a small exposure.
+
+[B] So why did it matter?
+
+[A] Because of what it told everybody else. Russia defaulting on debt in its own currency was a shock. Investors around the world suddenly looked at all the risky and hard-to-sell things they owned and thought, I want the safest, easiest thing, and I want it now. Everyone ran to Treasuries, especially the new, liquid ones. The premium for liquidity jumped. And the gaps LTCM was betting on started to widen. Not one gap. All of them.
+
+[B] So the rubber bands stretched instead of snapping back.
+
+[A] They stretched. And now watch what leverage does. Every day the fund lost money on paper. Lenders, seeing the losses, demanded more collateral, which is called a margin call. To meet the calls, the fund had to sell something. But selling meant selling positions into the exact market panic that was hurting those positions. The fund in August alone lost more than forty percent of its capital, about two billion dollars. Remember our simple setup, where four dollars of your own money backs a hundred dollars of bonds. Lose a few dollars on the gap, and most of your stake is gone.
+
+[B] Okay, but why couldn't they just wait it out? You said the gaps close on a schedule.
+
+[A] Because waiting needs capital, and they were running out of it. And there's a second thing. The other firms on Wall Street could see what LTCM held. Banks that had lent to it, or that had traded with it, understood that if the fund were forced to liquidate, the price drops would hit anyone holding similar positions. So some of them began trading ahead of the fund, selling similar things to protect themselves. Nobody had to be malicious. Each one was just protecting itself, and the effect was to push prices against the fund even faster.
+
+[B] That's the theater fire. Everyone heads for the same door.
+
+[A] That's exactly it. The exits are each fine, one at a time. The problem is that everyone rushes the same one. In the language of risk, this is called a crowded trade: lots of money piled into the same position, so that when one holder has to sell, the price falls on all of them. Which means the history LTCM measured, calm times when nobody was rushing, no longer described the world once the rush started.
+
+[beat]
+
+[A] By the middle of September, the fund's capital was down to a few hundred million dollars against well over a hundred billion of positions. If it failed outright, its creditors would seize the collateral and dump it on the market all at once. And remember the derivatives, contracts like swaps, where the fund owed and was owed money across dozens of banks. The notional value, meaning the face amount the contracts were based on, was over a trillion dollars. Now notional is not the amount at risk. That's another thing people get wrong. But it meant that a messy failure would leave a tangle of unsettled trades across a great many firms at a moment when markets were already seizing up.
+
+[B] So that's when the Fed stepped in.
+
+[A] Here's where the popular story is oversimplified. People say the Fed bailed out LTCM. It didn't put in any money. What the Federal Reserve Bank of New York did was convene a meeting. On September twenty-third, it brought together the heads of the major banks and brokerages, and a group of fourteen firms agreed to put in a bit over three and a half billion dollars of fresh capital. In return, they took roughly ninety percent ownership of the fund. The original partners were left with a small fraction of what they'd had, and their funds were essentially wiped out.
+
+[B] So it was a rescue of the fund, but paid for by the banks.
+
+[A] Paid for by the banks, with the Fed as the host. And I'll say it plainly: whether that was the right call is still argued about. One side says the rescue prevented a disorderly fire sale in the middle of a global panic. The other says it taught the market that big firms will be saved, which encourages more risk. Both sides have a point, and I won't pick one. What isn't debated is that the firms that put money in were later repaid, because the positions were wound down in an orderly way over the following year or so, and the gaps eventually did close.
+
+[B] Wait. So the trades were right.
+
+[A] Many of them were. And that's the most unsettling part of the story. The rubber bands did snap back. The fund just wasn't around to collect, because it had been forced to sell before they did.
+
+[beat]
+
+[B] Okay, so why did the model not see this coming? They had Nobel Prize winners.
+
+[A] Let me take that one in two pieces, because it's not that the winners did bad math. First, the models were built from history, and the history simply didn't include a world with Russia, a global flight to safety, and a crowd of copycat funds all unwinding at once. The fund's own risk figures implied that a loss as large as the one in August should essentially never happen in the lifetime of the universe. Which, for a risk figure, is a sign the measuring tool broke, not that the universe got unlucky.
+
+[B] So the number was precise but the assumption underneath it was wrong.
+
+[A] In other words, the model measured risk inside the world it had seen, and the danger was that the world could change. Economists sometimes call this the difference between risk, where you know the odds, and uncertainty, where you don't. Second piece: the fund treated liquidity, meaning your ability to keep holding and keep funding a position, as if it were a constant. It isn't. It's the thing that vanishes first in a crisis, and it vanishes for everyone at once.
+
+[B] Is that just an LTCM thing, though? Or does it keep happening?
+
+[A] It keeps happening, and I'd say that's the bigger pattern. In the two thousand and seven quant quake, a number of equity funds with similar strategies were forced to sell at the same time, and strategies that were supposed to be independent lost together. In two thousand and eight, the same thing happened across the whole financial system. The recurring shape is the same: a trade that looks safe and independent because it's measured in calm times, held by many people at once, with borrowed money on top. I think it's too early to say we've learned it permanently. The details change each time, the shape doesn't.
+
+[B] So what should a smart person take away from it? That leverage is bad?
+
+[A] Not quite, and this is where I'd correct the lazy lesson. Leverage isn't bad. It's what turned a twenty-cent gap into a business. The lesson is more specific. It's that leverage converts a question of whether you're right into a question of whether you survive until you're right. And the thing that determines survival is not your average case, it's what happens to your funding when everyone else is also in trouble.
+
+[beat]
+
+[A] Let me pull it together, and I'll ask you to do the summary this time.
+
+[B] Okay. A convergence trade is buying something cheap and shorting something nearly identical but pricier, and betting the gap closes. The gaps are tiny, so you have to borrow a lot, which is leverage, to make it worth doing. That makes you very sensitive to the gap widening even briefly. And the risk model assumed the hundreds of trades were independent, so diversification would protect them. But they all depended on people staying calm, so in a panic they all went wrong together, and the fund ran out of money before the gaps closed.
+
+[A] That's almost all of it. One sharpening. You said the trades all went wrong together. The sharper version is why: every trade was a bet on the same hidden thing, which was stable funding and calm investors. And the loss didn't come only from the price moves. It came from the fact that the price moves forced the fund to sell, which made the price moves worse. That feedback loop is the real engine.
+
+[B] So it wasn't just prices going against them. It was prices going against them, forcing sales.
+
+[A] Right. A loss that makes you sell, which causes more loss. That's the part a simple volatility number can't capture.
+
+[beat]
+
+[B] Got it.
+
+[A] Good. Here are your five questions. Take your time with them.
+
+[A] One. In the on-the-run versus off-the-run example, why does the convergence trade need leverage to be worth doing, and why does that same leverage mean the trade can be right and still destroy the fund?
+
+[A] Two. A hedge fund holds ten bets, each with the same swings. Using the portfolio volatility idea, explain why the benefit of diversification shrinks as the correlation between the bets rises, and what happens when the correlation reaches one.
+
+[A] Three. LTCM held very little Russian debt. Explain how the Russian default still caused its trades to lose money, and why the losses hit many different trades at once.
+
+[A] Four. Explain the feedback loop between margin calls, forced selling and falling prices. Why does this make a loss bigger than the original price move?
+
+[A] Five. The popular story says the Fed bailed out Long-Term Capital Management. What actually happened on September twenty-third, nineteen ninety-eight, and why did the fund's positions turn out to be mostly right even though the fund failed?
