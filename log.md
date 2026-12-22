@@ -5,6 +5,7 @@ The nightly run reads this before choosing a topic and appends to it after every
 ## Requests (one-off; take before the backlog, delete when made)
 
 ## Listener feedback (standing)
+- 2026-12-22: PAUSED. JP asked to stop new episodes until he catches up and takes the quizzes on episodes 1 to 11. Both scheduled tasks (morning and afternoon) are disabled on claude.ai. Do not make a new episode until he says to resume; then re-enable both tasks and remove this line.
 - 2026-12-16: especially interested in economics and markets, energy trading in particular.
 - 2026-12-16: voices are now Heart (`af_heart`) and Michael (`am_michael`) for both series, roles swapping by series. Pacing rebuilt from Huberman Lab, Money Stuff and Lemonade Stand: slower speed (about 188 words a minute instead of 197), quicker handoffs, lopsided turns with short reactions, `[beat]` pauses (see CLAUDE.md, "Pacing and delivery").
 - 2026-12-16: setup. Wants about 20 minutes, lecture-style, on finance, quant, CS, economics and the law of money. Wants more intuition than a textbook: a picture or analogy before each formal idea, plain-language definitions of terms, and a one-sentence restatement after (see CLAUDE.md, "The listener"). We will correct after a few episodes.
