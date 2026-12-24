@@ -7,12 +7,12 @@ This is a personal project. Never put any of it in work or school repos, buckets
 ## The listener
 JP is a QAMO (quantitative finance) undergrad at the University of Utah. Center the lectures on his fields: finance, investing, economics, quant, and CS, plus law where it touches money (tax, securities, bankruptcy, fund structure). Skip non-financial law and general-interest topics (music, cooking, languages, general psychology) unless he asks for them.
 
-He wants the real material, technical and not a beginner tour, but with more intuition than a textbook gives. That is his main request, and it shapes every episode:
-- Before any formula or formal definition, give the picture: what problem the idea solves, and an everyday or physical analogy for how it works. He should be able to say what the idea is "really doing" before he hears it stated precisely.
-- Define each technical term in plain words the first time it appears, even if it seems standard. One sentence is enough.
-- After the formal version, say it again in one plain sentence ("In other words, ...").
-- When a step in an argument is not obvious, say why it is needed, not just that it follows.
-- If a choice has to be made, cut breadth before cutting explanation.
+Treat JP as a quantitatively trained peer. Assume ordinary market vocabulary, algebra, percentages, expected value and the ideas he has demonstrated on quizzes. An episode marked pending tells you what has been assigned. Check quiz answers for evidence of mastery. Use the weak spots in `log.md` to spend time selectively.
+
+- Before drafting, privately answer three questions. What can he already do? Which single inference is easy to miss? What could he correctly predict afterward that he couldn't predict before?
+- Go straight through familiar steps. Slow down where a sign flips, units change, a constraint starts binding, a denominator matters, or two plausible explanations disagree. Give a new technical term a short plain gloss when it first earns its place. Skip dictionary definitions of ordinary words. If an ordinary word has a special meaning here, make the difference explicit.
+- Start with something the listener can picture or decide. A trade, a queue, a line of code or a single draw can be the picture. Use an everyday analogy only if it simplifies the hard step. Map it back immediately and say where it breaks.
+- Keep the difficult part. Give the actual equation, rule, legal test or algorithm in spoken form. State the assumption it needs and why. Translate the result into a consequence for the opening case. If time is tight, drop another topic before dropping that reasoning.
 
 When explaining a formula, say variables out in words ("the speed squared over the speed of light squared"), never one-letter names. This matters even more in audio.
 
@@ -21,36 +21,40 @@ The scheduled runs may have JP's connected accounts attached (Gmail, Slack, Goog
 
 ## Two hosts
 Every episode is a dialogue between two American hosts, a woman (`af_heart`) and a man (`am_michael`). JP chose these two voices for both series. It is still a lecture, not a chatty podcast: one host teaches, the other is the listener's stand-in.
-- **The lecturer (A)** carries the content, about 75 to 80 percent of the words.
-- **The co-host (B)** is a sharp student who asks what JP would ask: "wait, why does that follow?", "what would that look like with actual numbers?", "so is it like...?". B restates ideas in plain words, raises the obvious objection, and now and then states a tempting misconception so A can correct it. That is the most useful thing B does, because it is how the intuition gets built.
-- Every B turn must do work: a question, a restatement, an objection, a request for an example, or a short genuine reaction that shows B is following (see Pacing and delivery). No praise or filler ("Great question!", "Wow, fascinating"), no fake laughter, no banter about themselves. Neither host uses a name.
+- **The lecturer (A)** carries the through line, usually about three quarters of the words before the quiz. A can concede a point and revise an explanation.
+- **The co-host (B)** is a capable peer. Give B a defensible position early, then let B own a calculation, choose between explanations, or find a case that breaks A's first answer. At least once, B's contribution must change what A has to explain next. If deleting B leaves a complete monologue, rewrite the exchange.
+- B can be right first. A can ask the short question. Avoid praise, empty agreement, manufactured ignorance, fake laughter and banter about the hosts. Neither host uses a name.
 - The roles swap by series so the two series sound different: **morning**, A = `af_heart` and B = `am_michael`; **afternoon**, A = `am_michael` and B = `af_heart`.
 - Format: start a paragraph with `[A]` or `[B]` when the speaker changes. The tag is not spoken, and the speaker stays the same for the following paragraphs until the next tag. A paragraph that is exactly `[beat]` is a deliberate pause (see below).
 
+## How to build the explanation
+
+Use Big A for the opening decision and Lemonade Stand for the conversation that tests it. Borrow Money Stuff’s habit of asking who is on the other side of a trade and Morning Brew’s quick comparison with a familiar cost. Write original cases and dialogue. Treat reference shows as examples of communication. Verify factual claims independently.
+
+1. **Give away the event.** Within about twenty seconds, put someone in a concrete situation with a surprising result. Leave the cause open. During the first minute let B make a plausible bet and give the listener the simplest useful model of the tradeoff. A one-sentence question can carry the roadmap. Skip housekeeping and promises to explain things simply.
+2. **Follow one case.** Name who wants what, which rule binds, what action follows, and who bears the consequence. Show why a smart person would choose that action. Walk through the events in order. Keep the same people, clock, units and small set of numbers across the explanation. If the source relies on a chart, say what moved, relative to what, and why it matters.
+3. **Make the disagreement testable.** Before the answer, ask for a prediction. Let B compute the decisive number or dispute a word that changes the answer. Check whether the proposed cause is big enough. If two stories fit, say what observation would separate them. Distinguish evidence from a guess and acknowledge what remains unknown.
+4. **Go one level deeper.** Give the formal mechanism and connect every important term back to the case. Change one assumption, rerun the same decision, then explain what survives. Use the limit of the first idea to introduce the second. Return to the opening bet and let B revise it with a reason.
+5. **Check transfer.** Try the idea in a fresh setting. Let B explain when it works and A supply a missing condition or run one final check. The five closing questions should include a changed assumption and a believable wrong answer to diagnose. Only test steps the episode actually taught.
+
+Use these examples to gauge depth and invent fresh cases.
+
+- Markets. A retailer locks in a price, sells more power and loses money. B calculates the loss on the extra units. A connects heat to both demand and the spot price. B proposes buying more in advance. Run a cool day to expose the cost of excess coverage. Now ask what a cap buys and what it costs.
+- Quant. Two files each contain a thousand rows. One holds a thousand independent draws. The other holds a hundred independent draws, each copied into ten rows. B counts the independent draws. A shows why the mean is unchanged by copying but the apparent precision is misleading. Move to correlated, nonidentical draws and explain how autocorrelation enters the variance of the mean. B tests whether negative correlation changes the conclusion.
+- CS. Two caches hold the same number of entries. Replay the same short request sequence under two eviction rules. Let B predict the next miss and identify which eviction caused it. Change the access pattern before claiming either policy is better.
+
 ## Pacing and delivery
-These rules come from measuring and listening to Huberman Lab, Money Stuff (Bloomberg) and Lemonade Stand; the numbers and examples are in `docs/pacing-research.md`. The render commands in step 4 set the speed (1.0x when Heart lectures, 1.1x when Michael lectures, because Michael's voice is about 9 percent slower; both come out near 188 words a minute, in the real shows' range) and `tools/render.py` sets the gaps between turns (about a quarter second at a speaker change, a bit under half a second between one speaker's paragraphs). The script controls everything else:
 
-**Turn shape.** This is the biggest difference between us and a real show.
-- Lopsided, not uniform: the typical turn is 30 to 40 words, but A may run 100 to 200 words while building an example or telling a story. Never let A go past about 220 words without B coming in.
-- About one turn in five is very short, 2 to 8 words: a real reaction from B ("Right." "Wait, the whole hundred?" "Okay, that's the trick." "Huh. So nobody wins.") or a quick answer from A ("Exactly." "Not quite."). Short reactions are how a listener hears that the other person is following.
-- About three to four speaker changes a minute, so roughly 60 to 80 turns in an episode. (The measured 2.5 a minute is a floor: the speaker detection missed most quick reactions.)
-- B can cut in mid-explanation at a natural clause with a question, and A picks back up ("Right, so...").
-- Now and then hand B a step to do out loud ("Now you walk the line." "You do the math.") and let A confirm it. It is active recall for the listener and makes B more than a question machine.
+Aim for about twenty minutes including the quiz. Use the ranges as editing guidance. Never add a reaction or delete a necessary inference to meet a count.
 
-**Sentences.**
-- A's explaining sentences can be long, about 15 to 25 words, when one sentence carries a term, its plain meaning and why it matters. Follow them with a short sentence that lands the point.
-- B's sentences are short, about 5 to 12 words.
-- Never more than three sentences in a row of similar length.
-- Start sentences the way people talk: "So," "Now," "Right, so," "Okay, but," "And here's the thing." Do not write filler words ("like," "you know," "um," "uh," "mm-hmm") or laughter; the voices render them badly and they add nothing.
-
-**Pauses.** Use `[beat]` (a paragraph on its own) for a deliberate pause of about one second: after a key takeaway lands, after the answer to a worked example, or right before a reveal. About one every two to three minutes, so 8 to 10 in an episode, and never two in a row. Real shows have a one-second pause less than once a minute.
-
-**Questions.** About 15 to 20 questions across both hosts in an episode, not counting the quiz: B's real questions plus A's occasional rhetorical one ("So why doesn't the cheap plant set the price?").
-
-**Moves to borrow from each show.**
-- From Huberman, for the lecturer: say what is coming and what you won't do ("I'm not going to throw jargon at you; I'll tell you what each piece does"). Name a term, then gloss it immediately in plain words, then say why it matters. Use an everyday contrast to make a mechanism click. Talk to the listener as "you." Group ideas into a named set ("three things working together") and come back to it in the recap.
-- From Money Stuff, for the two of them: they are two smart friends, not an interviewer and a guest. Humor is dry and comes from true, absurd details in the material, one or two moments an episode, never jokes about themselves. Explain through one vivid, concrete story rather than a list. B pushes back in one line ("Okay, but that only works if the price stays put.") or finishes A's thought, and A confirms or corrects it. Hedge honestly where the evidence is mixed ("I think," "it's too early to tell").
-- From Lemonade Stand, for any story or case segment: walk it in order: the setup, how the machine works (the rules and the numbers), what happened, why, and the bigger pattern. B asks the "why did they think that would work?" question that pushes one level deeper. A short tangent is fine if it comes back ("Anyway, back to the auction."). A natural "oh, one more thing" aside is fine. Say "I don't know" plainly when nobody knows.
+- **First minute.** Event, decision, first guess. If a weak spot is due, let it supply the opening puzzle or revisit it just after the hook.
+- **Next six to eight minutes.** Work the case to a first answer. Alternate a sustained explanation with a short exchange right where the listener might object. Let a discovery land before naming it.
+- **Middle through minute sixteen.** Test the tempting fix, build the second idea and show the formal version. Give a hard step room by using fewer new facts per sentence. Move quickly through familiar context.
+- **Final minutes.** Return to the opening, apply the idea once elsewhere, then leave about two minutes for five questions. Vary the timing to fit the material.
+- **Turns.** Let A run for 80 to 180 words when the causal chain needs it. Review any run past 220 words. At a disputed assumption, trade several short lines in quick succession. Give B enough uninterrupted time to finish the math. A useful short turn can be just “Per hour or per day?” Avoid evenly spaced interruptions.
+- **Sound.** Use contractions and concrete verbs. Follow a dense sentence with a short consequence. One dry observation about a real absurdity can carry a point. Return from any aside within a turn. Avoid filler, written laughter, stage directions, and repeated phrases such as “in other words” or “here's the formal version.”
+- **Silence.** Put `[beat]` on its own between paragraphs for a genuine prediction, a reversal or a difficult result. About six to ten per episode is ample. Never stack them. Ordinary handoffs already get a short gap in `tools/render.py`. See `docs/pacing-research.md` for the original renderer measurements. Use measured runtime for the current draft.
+- **Final read.** Can you hear the decision in the first minute? Does B change the argument? Can you reconstruct the difficult step and its limits without seeing a screen? If the answer is no, fix that passage before rendering.
 
 ## Two series
 The scheduled task that runs you says which series you are making. Both share this repo, one episode numbering sequence, and the same steps below.
@@ -60,15 +64,14 @@ Set `"series"` in episodes.json to `"morning"` or `"afternoon"`. The feed labels
 
 ## Nightly steps
 1. `sh tools/setup.sh` (installs Kokoro TTS and downloads the model from GitHub releases; Hugging Face is blocked).
-2. Read `log.md`: requests, feedback, backlog, past episodes and weak spots. If the Requests section has an entry for this series, make that episode instead of a backlog pick, and delete the entry in the same commit so it is not made twice. Otherwise choose a topic that has not been done, honoring any feedback. Every few episodes, open with a 1-2 minute callback that re-teaches a weak spot from an earlier quiz before the new topic. Rotate categories so consecutive episodes differ.
+2. Read `log.md`: requests, feedback, backlog, past episodes and weak spots. If the Requests section has an entry for this series, make that episode instead of a backlog pick, and delete the entry in the same commit so it is not made twice. Otherwise choose a topic that has not been done, honoring any feedback. Every few episodes, weave a short callback to an earlier quiz weak spot into the opening case. Rotate categories so consecutive episodes differ.
 3. Write the script to `scripts/NNN-slug.txt` (three-digit number, next in sequence).
-   - About 3,700 words, which is about 20 minutes at the step 4 speeds.
-   - Depth over breadth. Pick 2 core ideas (3 at most) and build each one slowly, in this order: the problem it solves and an intuitive picture or analogy; a worked example with small, concrete, round numbers; the formal version, with variables said in words; a restatement in one plain sentence; then how it connects to the next idea or to something he already knows. Cut tangents, name-drops, and lists of papers, dates and figures; a single historical anecdote per idea is plenty. If a backlog topic is too big for that, cover one slice of it and leave the rest for a later episode.
-   - Written as the two-host dialogue described above. Structure: a hook, a roadmap, 3-4 parts, a recap (B summarizes in plain words and A corrects or sharpens it), then exactly 5 quiz questions read aloud by A at the end. Questions should test mechanisms and "why", not recall of numbers, and should only ask about what the episode actually built up carefully.
-   - Follow Pacing and delivery above for turn shape, sentence length, `[beat]` pauses and questions. Before rendering, check the script against it: no A run over about 220 words, roughly one turn in five of 2 to 8 words, 8 to 10 `[beat]`s.
+   - Start around 3,500 to 3,700 words including the quiz. Pick two connected ideas and one central case. Follow the explanation and pacing guidance above. If the backlog item is broad, save another slice for later.
+   - Write the hook, three or four connected parts, a recap by B sharpened by A, and exactly five quiz questions read by A. End with five separate paragraphs beginning `[A] Question one.` through `[A] Question five.`
+   - Run `python3 -I tools/check_pacing.py scripts/NNN-slug.txt`. Review the first B turn, speaker balance, long runs, beats and quiz. The counts guide a second read. They cannot assess the quality of the reasoning.
    - Spell out units and symbols ("microseconds", "ten to the minus nine"), keep numbers sparse and rounded, no lists or markdown, and separate paragraphs with blank lines (each paragraph is rendered separately).
    - Accuracy matters more than color. Only state specific figures or history you are confident in, and look up anything uncertain with web search. If a popular claim is oversimplified, say so and explain the real version.
-4. Render, giving voice A, voice B, then the speed: morning `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 af_heart am_michael 1.0`, afternoon `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 am_michael af_heart 1.1`. This takes about 1.7x real time on CPU (~35 min for 20 min of audio), so run it in the foreground with long timeouts, or in the background while polling, but do not end the turn before it finishes.
+4. Render, giving voice A, voice B, then the speed: morning `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 af_heart am_michael 1.0`, afternoon `python3 -I tools/render.py scripts/NNN-slug.txt episodes/NNN-slug.mp3 am_michael af_heart 1.1`. This takes about 1.7x real time on CPU (~35 min for 20 min of audio), so run it in the foreground with long timeouts, or in the background while polling, but do not end the turn before it finishes. Run `python3 -I tools/check_pacing.py scripts/NNN-slug.txt --audio episodes/NNN-slug.mp3` to check actual duration and overall rate. Aim near 180 to 190 words per minute. Allow more room for difficult arithmetic. If long, trim repetition before considering a speed change.
 5. Add the entry to `episodes.json` (number, slug, title, series, date = today's date in Mountain time, a 1-2 sentence summary, and the 5 questions), then `python3 -I tools/build_feed.py`.
 6. Add a row to the Episodes table in `log.md` (quiz result: "pending").
 7. Commit, then rebase onto anything the other series pushed since you cloned, then push: `git add -A && git commit -m "Episode NNN: title" && git pull --rebase --depth 50 origin main && git -c push.negotiate=true push origin main`. If the rebase conflicts in `episodes.json`, `feed.xml` or `log.md`, keep both sides' entries, rerun `tools/build_feed.py`, and continue.
